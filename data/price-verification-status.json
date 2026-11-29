@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-11-29T02:17:28.271Z",
+  "generatedAt": "2026-11-29T10:41:01.543Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26423,
+  "stationsWithUnknownPrice": 26427,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26423,
+  "catalogStations": 26427,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5862,
+      "total": 5863,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5862,
+      "unknownPrices": 5863,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5535,
+      "total": 5536,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5535,
+      "unknownPrices": 5536,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3824,
+      "total": 3826,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3824,
+      "unknownPrices": 3826,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,19 +1385,19 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5862,
+      "stationsToVerify": 5863,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5535,
+      "stationsToVerify": 5536,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3824,
+      "stationsToVerify": 3826,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26423,
-    "remainingOutsideQueue": 26323,
+    "totalUnknown": 26427,
+    "remainingOutsideQueue": 26327,
     "operatorsInQueue": 1
   }
 }

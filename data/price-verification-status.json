@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T10:41:01.543Z",
+  "generatedAt": "2026-11-29T18:55:26.275Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26427,
+  "stationsWithUnknownPrice": 26430,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26427,
+  "catalogStations": 26430,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1087,
+      "total": 1089,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1087,
+      "unknownPrices": 1089,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "operator": "ACCIONA Recarga",
-      "total": 555,
+      "total": 556,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 555,
+      "unknownPrices": 556,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1087,
+      "stationsToVerify": 1089,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1439,7 +1439,7 @@
     },
     {
       "operator": "ACCIONA Recarga",
-      "stationsToVerify": 555,
+      "stationsToVerify": 556,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26427,
-    "remainingOutsideQueue": 26327,
+    "totalUnknown": 26430,
+    "remainingOutsideQueue": 26330,
     "operatorsInQueue": 1
   }
 }

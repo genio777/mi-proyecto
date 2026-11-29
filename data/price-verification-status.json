@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T21:13:19.387Z",
+  "generatedAt": "2026-11-29T02:17:28.271Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26421,
+  "stationsWithUnknownPrice": 26423,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26421,
+  "catalogStations": 26423,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -153,10 +153,10 @@
     },
     {
       "operator": "REMO SUSTAINABLE MOBILITY S.L",
-      "total": 204,
+      "total": 205,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 204,
+      "unknownPrices": 205,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -217,10 +217,10 @@
     },
     {
       "operator": "MOEVE COMMERCIAL, SAU",
-      "total": 126,
+      "total": 127,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 126,
+      "unknownPrices": 127,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1493,7 +1493,7 @@
     },
     {
       "operator": "REMO SUSTAINABLE MOBILITY S.L",
-      "stationsToVerify": 204,
+      "stationsToVerify": 205,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26421,
-    "remainingOutsideQueue": 26321,
+    "totalUnknown": 26423,
+    "remainingOutsideQueue": 26323,
     "operatorsInQueue": 1
   }
 }

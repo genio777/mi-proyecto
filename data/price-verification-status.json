@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-11-29T18:55:26.275Z",
+  "generatedAt": "2026-11-30T01:11:45.001Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26430,
+  "stationsWithUnknownPrice": 26451,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26430,
+  "catalogStations": 26451,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5863,
+      "total": 5869,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5863,
+      "unknownPrices": 5869,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5536,
+      "total": 5537,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5536,
+      "unknownPrices": 5537,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3826,
+      "total": 3830,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3826,
+      "unknownPrices": 3830,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -41,10 +41,10 @@
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1061,
+      "total": 1062,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1061,
+      "unknownPrices": 1062,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -57,10 +57,10 @@
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "total": 589,
+      "total": 590,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 589,
+      "unknownPrices": 590,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,18 +81,18 @@
     },
     {
       "operator": "ACCIONA Recarga",
-      "total": 556,
+      "total": 558,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 556,
+      "unknownPrices": 558,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "ELECTROMAPS SL",
-      "total": 538,
+      "total": 541,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 538,
+      "unknownPrices": 541,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -105,10 +105,10 @@
     },
     {
       "operator": "PLENOIL, S.L.",
-      "total": 379,
+      "total": 380,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 379,
+      "unknownPrices": 380,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -161,10 +161,10 @@
     },
     {
       "operator": "MAKSU ESPAÑA SL",
-      "total": 198,
+      "total": 200,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 198,
+      "unknownPrices": 200,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,19 +1385,19 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5863,
+      "stationsToVerify": 5869,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5536,
+      "stationsToVerify": 5537,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3826,
+      "stationsToVerify": 3830,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1409,7 +1409,7 @@
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1061,
+      "stationsToVerify": 1062,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1421,7 +1421,7 @@
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "stationsToVerify": 589,
+      "stationsToVerify": 590,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1439,13 +1439,13 @@
     },
     {
       "operator": "ACCIONA Recarga",
-      "stationsToVerify": 556,
+      "stationsToVerify": 558,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "ELECTROMAPS SL",
-      "stationsToVerify": 538,
+      "stationsToVerify": 541,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1457,7 +1457,7 @@
     },
     {
       "operator": "PLENOIL, S.L.",
-      "stationsToVerify": 379,
+      "stationsToVerify": 380,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1499,7 +1499,7 @@
     },
     {
       "operator": "MAKSU ESPAÑA SL",
-      "stationsToVerify": 198,
+      "stationsToVerify": 200,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     }
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26430,
-    "remainingOutsideQueue": 26330,
+    "totalUnknown": 26451,
+    "remainingOutsideQueue": 26351,
     "operatorsInQueue": 1
   }
 }

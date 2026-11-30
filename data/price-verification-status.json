@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-11-30T01:11:45.001Z",
+  "generatedAt": "2026-11-30T09:58:34.753Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26451,
+  "stationsWithUnknownPrice": 26477,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26451,
+  "catalogStations": 26477,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5869,
+      "total": 5872,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5869,
+      "unknownPrices": 5872,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5537,
+      "total": 5541,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5537,
+      "unknownPrices": 5541,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3830,
+      "total": 3840,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3830,
+      "unknownPrices": 3840,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -73,10 +73,10 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "total": 569,
+      "total": 572,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 569,
+      "unknownPrices": 572,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -161,10 +161,10 @@
     },
     {
       "operator": "MAKSU ESPAÑA SL",
-      "total": 200,
+      "total": 201,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 200,
+      "unknownPrices": 201,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -209,26 +209,26 @@
     },
     {
       "operator": "Atlante Iberia S.L.",
-      "total": 133,
+      "total": 135,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 133,
+      "unknownPrices": 135,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "MOEVE COMMERCIAL, SAU",
-      "total": 127,
+      "total": 128,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 127,
+      "unknownPrices": 128,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Consejo Insular de la Energía de Gran Canaria",
-      "total": 104,
+      "total": 105,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 104,
+      "unknownPrices": 105,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1192,6 +1192,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "DRIVECO ESPAÑA S.L.",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "AJUNTAMENT D'OS DE BALAGUER",
       "total": 2,
       "verifiedPrices": 0,
@@ -1312,14 +1320,6 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "DRIVECO ESPAÑA S.L.",
-      "total": 1,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 1,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "JANEIRO RANILLA SUMINISTROS ALTOLEON, S.L.",
       "total": 1,
       "verifiedPrices": 0,
@@ -1385,19 +1385,19 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5869,
+      "stationsToVerify": 5872,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5537,
+      "stationsToVerify": 5541,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3830,
+      "stationsToVerify": 3840,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1433,7 +1433,7 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "stationsToVerify": 569,
+      "stationsToVerify": 572,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1499,7 +1499,7 @@
     },
     {
       "operator": "MAKSU ESPAÑA SL",
-      "stationsToVerify": 200,
+      "stationsToVerify": 201,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     }
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26451,
-    "remainingOutsideQueue": 26351,
+    "totalUnknown": 26477,
+    "remainingOutsideQueue": 26377,
     "operatorsInQueue": 1
   }
 }

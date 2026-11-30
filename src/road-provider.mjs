@@ -95,7 +95,7 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
   const sourceRows=sources.map(p=>axis(sourceIndices,p)),targetRows=targets.map(p=>axis(targetIndices,p));
   return {points,sourceIndices,targetIndices,sourceRows,targetRows,path:'/table/v1/driving/'+points.map(p=>p[1]+','+p[0]).join(';')+'?sources='+sourceIndices.join(';')+'&destinations='+targetIndices.join(';')+'&annotations=distance,duration&radiuses='+points.map(()=>snapRadiusMetres).join(';')};
  }
- async function tableBlock(sources,targets,signal,pendingMetrics,pendingInvalid,retry=true){
+ async function tableBlock(sources,targets,signal,pendingMetrics,pendingInvalid,retry=true,requiredEdges=null){
   const output=sources.map(()=>targets.map(()=>null));
   const goodSources=sources.map((point,i)=>({point,i})).filter(x=>!invalidPoints.has(pointKey(x.point))&&!pendingInvalid.has(pointKey(x.point)));
   const goodTargets=targets.map((point,i)=>({point,i})).filter(x=>!invalidPoints.has(pointKey(x.point))&&!pendingInvalid.has(pointKey(x.point)));
@@ -110,7 +110,7 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
    const index=match?Number(match[1]):-1;
    if(!retry||!Number.isSafeInteger(index)||index<0||index>=query.points.length)throw failure('No se pudo localizar una coordenada en la carretera. La matriz no se ha completado; revisa las paradas.');
    pendingInvalid.add(pointKey(query.points[index]));
-   return tableBlock(sources,targets,signal,pendingMetrics,pendingInvalid,false);
+   return tableBlock(sources,targets,signal,pendingMetrics,pendingInvalid,false,requiredEdges);
   }
   if(data.code==='NoTable')return output;
   if(data.code!=='Ok')throw failure('El servicio no confirmó la matriz de carreteras.');
@@ -120,7 +120,10 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
   if(data.sources!==undefined&&(!Array.isArray(data.sources)||data.sources.length!==query.sourceIndices.length)||data.destinations!==undefined&&(!Array.isArray(data.destinations)||data.destinations.length!==query.targetIndices.length))throw failure('Los puntos de la matriz de carreteras están incompletos.');
   for(let a=0;a<goodSources.length;a++)for(let b=0;b<goodTargets.length;b++){
    const row=query.sourceRows[a],column=query.targetRows[b];
-   const metric=validateMetric(data.distances[row][column],data.durations[row][column]);
+   const key=edgeKey(goodSources[a].point,goodTargets[b].point);
+   let metric;
+   try{metric=validateMetric(data.distances[row][column],data.durations[row][column]);}
+   catch(error){if(!requiredEdges||requiredEdges.has(key))throw error;continue;}
    output[goodSources[a].i][goodTargets[b].i]=snappedAway(data.sources?.[row])||snappedAway(data.destinations?.[column])?null:metric;
   }
   return output;
@@ -139,12 +142,13 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
    }
    if(!missing)return output;
    const unique=new Set([...sources,...targets].map(pointKey)),pendingMetrics=new Map(),pendingInvalid=new Set();
+   const requiredEdges=Array.isArray(options.requiredPairs)?new Set(options.requiredPairs.map(([from,to])=>edgeKey(from,to))):null;
    const sourceSize=unique.size<=50?sources.length:Math.min(25,sources.length),targetSize=unique.size<=50?targets.length:Math.min(25,targets.length);
    for(let a=0;a<sources.length;a+=sourceSize)for(let b=0;b<targets.length;b+=targetSize){
     const from=sources.slice(a,a+sourceSize),to=targets.slice(b,b+targetSize);
     if(from.every(p=>to.every(q=>metricCache.has(edgeKey(p,q))||invalidPoints.has(pointKey(p))||invalidPoints.has(pointKey(q)))))continue;
-    const result=await tableBlock(from,to,signal,pendingMetrics,pendingInvalid);
-    for(let x=0;x<from.length;x++)for(let y=0;y<to.length;y++)pendingMetrics.set(edgeKey(from[x],to[y]),result[x][y]);
+    const result=await tableBlock(from,to,signal,pendingMetrics,pendingInvalid,true,requiredEdges);
+    for(let x=0;x<from.length;x++)for(let y=0;y<to.length;y++){const key=edgeKey(from[x],to[y]);if(!requiredEdges||requiredEdges.has(key))pendingMetrics.set(key,result[x][y]);}
    }
    check(signal);
    // A failed or cancelled block never publishes part of this transaction to

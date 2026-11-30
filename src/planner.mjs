@@ -130,11 +130,11 @@ export async function planTrip({origin,destinations,stations,vehicle,batteryKwh,
  const points=[origin,...destinations];for(const p of points)if(!Array.isArray(p)||p.length!==2||!p.every(Number.isFinite)||Math.abs(p[0])>90||Math.abs(p[1])>180)throw new PlanningError('Coordenadas no válidas.','INVALID_INPUT');
  const control=plannerControl(signal,deadlineMs,yieldIntervalMs);
  let logicalRequests=0,roadQueries=0;
- const query=async(method,args)=>{
+ const query=async(method,args,options={})=>{
   control.check();
   if(logicalRequests>=maxRoadRequests)throw new PlanningError('Cálculo incompleto: se alcanzó el presupuesto de consultas de carretera. No se ha demostrado que la ruta sea imposible.','SEARCH_INCOMPLETE');
   logicalRequests++;
-  return control.run(activeSignal=>method.call(provider,...args,{signal:activeSignal}));
+  return control.run(activeSignal=>method.call(provider,...args,{...options,signal:activeSignal}));
  };
  try{
   control.check();
@@ -176,16 +176,16 @@ export async function planTrip({origin,destinations,stations,vehicle,batteryKwh,
   // <=50-point matrices, instead of one request for each of its 69 origins.
   if(typeof provider.matrix==='function'){
    const storeTable=(batch,table,required=null)=>{
-    if(!Array.isArray(table)||table.length!==batch.length||table.some(row=>!Array.isArray(row)||row.length!==batch.length||row.some(cell=>!validMetric(cell))))throw new PlanningError('La matriz de carreteras está incompleta o contiene valores inválidos.','ROUTING_SERVICE');
-    // Commit only after validating the entire response; undefined never means no road.
-    for(let i=0;i<batch.length;i++)for(let j=0;j<batch.length;j++){const key=edgeKey(batch[i],batch[j]);if((!required||required.has(key))&&!metricCache.has(key))metricCache.set(key,table[i][j]);}
+    if(!Array.isArray(table)||table.length!==batch.length||table.some(row=>!Array.isArray(row)||row.length!==batch.length))throw new PlanningError('La matriz de carreteras está incompleta o contiene valores inválidos.','ROUTING_SERVICE');
+    // Only edges the planner may use must have a verified metric or an explicit no-road result.
+    for(let i=0;i<batch.length;i++)for(let j=0;j<batch.length;j++){const key=edgeKey(batch[i],batch[j]);if(required&&(!required.has(key)||metricCache.has(key)))continue;if(!validMetric(table[i][j]))throw new PlanningError('La matriz de carreteras está incompleta o contiene valores inválidos.','ROUTING_SERVICE');if(!metricCache.has(key))metricCache.set(key,table[i][j]);}
    };
    const sharedPoints=[...new Map(stages.flatMap(stage=>stage.nodes).map(node=>[pointKey(node.point),node.point])).values()];
    if(sharedPoints.length<=maxMatrixPoints){
-    // Short multi-stage journeys share a single directed matrix. Stage-specific nodes still
-    // enforce the mandatory destinations; this only combines the road-data request.
-    const needsTable=stages.some(stage=>stage.nodes.slice(0,-1).some((from,index)=>stage.nodes.slice(1).some((to,targetIndex)=>index!==targetIndex+1&&haversine(from.point,to.point)<=maxRange+EPS&&!metricCache.has(edgeKey(from.point,to.point)))));
-    if(needsTable){onProgress('Comprobando carreteras de todas las etapas · matriz 1…');const table=await query(provider.matrix,[sharedPoints,sharedPoints]);roadQueries++;storeTable(sharedPoints,table);await control.yield();}
+    // Short multi-stage journeys share one request for only the directed edges usable by the planner.
+    const sharedRequiredPairs=[];
+    for(const stage of stages)for(let i=0;i<stage.nodes.length;i++)for(let j=0;j<stage.nodes.length;j++){const from=stage.nodes[i].point,to=stage.nodes[j].point,key=edgeKey(from,to);if(i!==j&&haversine(from,to)<=maxRange+EPS&&!metricCache.has(key))sharedRequiredPairs.push([from,to]);}
+    if(sharedRequiredPairs.length){const sharedRequired=new Set(sharedRequiredPairs.map(([from,to])=>edgeKey(from,to)));onProgress('Comprobando carreteras de todas las etapas · matriz 1…');const table=await query(provider.matrix,[sharedPoints,sharedPoints],{requiredPairs:sharedRequiredPairs});roadQueries++;storeTable(sharedPoints,table,sharedRequired);await control.yield();}
    }
    for(let stageIndex=0;stageIndex<stages.length;stageIndex++){
     const nodes=stages[stageIndex].nodes,unique=[...new Map(nodes.map(node=>[pointKey(node.point),node.point])).values()],required=new Set();
@@ -194,7 +194,9 @@ export async function planTrip({origin,destinations,stations,vehicle,batteryKwh,
     const load=async(batch)=>{
      if(!batch.some(a=>batch.some(b=>missing(a,b))))return;
      onProgress('Comprobando carreteras de la etapa '+(stageIndex+1)+' · matriz '+(roadQueries+1)+'…');
-     const table=await query(provider.matrix,[batch,batch]);roadQueries++;
+     const requiredPairs=[];
+     for(const from of batch)for(const to of batch)if(required.has(edgeKey(from,to))&&!metricCache.has(edgeKey(from,to)))requiredPairs.push([from,to]);
+     const table=await query(provider.matrix,[batch,batch],{requiredPairs});roadQueries++;
      storeTable(batch,table,required);
      await control.yield();
     };

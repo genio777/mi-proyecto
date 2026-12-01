@@ -115,6 +115,13 @@ for(const [label,transform]of [
  });
 }
 
+test('invalid unneeded matrix cells are omitted and never poison required road metrics',async()=>{
+ const source=point(1),target=point(2),{provider,calls}=fixtureProvider((_input,data)=>({...data,distances:[[1000]],durations:[[null]]}));
+ assert.deepEqual(await provider.matrix([source],[target],{requiredPairs:[]}),[[undefined]]);
+ await assert.rejects(()=>provider.matrix([source],[target],{requiredPairs:[[source,target]]}),isRoutingError);
+ assert.equal(calls.length,2,'an omitted unneeded cell must not be cached as an inaccessible road');
+});
+
 test('an invalid later matrix cell cannot poison the cache with an earlier valid cell',async()=>{
  const {provider,calls}=fixtureProvider((_input,data,count)=>count===1?{...data,distances:[data.distances[0],[NaN,...data.distances[1].slice(1)]]}:data);
  await assert.rejects(()=>provider.matrix([point(1),point(2)],[point(3),point(4)]),isRoutingError);

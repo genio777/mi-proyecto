@@ -123,7 +123,13 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
    const key=edgeKey(goodSources[a].point,goodTargets[b].point);
    let metric;
    try{metric=validateMetric(data.distances[row][column],data.durations[row][column]);}
-   catch(error){if(!requiredEdges||requiredEdges.has(key))throw error;continue;}
+   catch(error){
+    if(!requiredEdges)throw error;
+    // A malformed required cell cannot be trusted as a road edge. Isolate it
+    // as unavailable so other verified alternatives can still form a route.
+    if(requiredEdges.has(key))output[goodSources[a].i][goodTargets[b].i]=null;
+    continue;
+   }
    output[goodSources[a].i][goodTargets[b].i]=snappedAway(data.sources?.[row])||snappedAway(data.destinations?.[column])?null:metric;
   }
   return output;

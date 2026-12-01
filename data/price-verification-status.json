@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T23:18:22.366Z",
+  "generatedAt": "2026-12-01T11:57:36.940Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26486,
+  "stationsWithUnknownPrice": 26507,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26486,
+  "catalogStations": 26507,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -25,34 +25,34 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3847,
+      "total": 3848,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3847,
+      "unknownPrices": 3848,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1089,
+      "total": 1090,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1089,
+      "unknownPrices": 1090,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1062,
+      "total": 1078,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1062,
+      "unknownPrices": 1078,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 750,
+      "total": 751,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 750,
+      "unknownPrices": 751,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -217,18 +217,18 @@
     },
     {
       "operator": "MOEVE COMMERCIAL, SAU",
-      "total": 128,
+      "total": 129,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 128,
+      "unknownPrices": 129,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Consejo Insular de la Energía de Gran Canaria",
-      "total": 105,
+      "total": 106,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 105,
+      "unknownPrices": 106,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1397,25 +1397,25 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3847,
+      "stationsToVerify": 3848,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1089,
+      "stationsToVerify": 1090,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1062,
+      "stationsToVerify": 1078,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 750,
+      "stationsToVerify": 751,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26486,
-    "remainingOutsideQueue": 26386,
+    "totalUnknown": 26507,
+    "remainingOutsideQueue": 26407,
     "operatorsInQueue": 1
   }
 }

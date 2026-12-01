@@ -116,7 +116,7 @@ for(const [label,transform]of [
 }
 
 test('invalid unneeded cells are omitted and invalid required cells do not abort other routes',async()=>{
- const source=point(1),goodTarget=point(2),badTarget=point(3),{provider,calls}=fixtureProvider((_input,data)=>({...data,durations:[[data.durations[0][0],null]]}));
+ const source=point(1),goodTarget=point(2),badTarget=point(3),{provider,calls}=fixtureProvider((_input,data)=>({...data,durations:data.durations.map(row=>row.map((value,index)=>row.length===1||index===1?null:value))}));
  assert.deepEqual(await provider.matrix([source],[badTarget],{requiredPairs:[]}),[[undefined]]);
  const pairs=[[source,goodTarget],[source,badTarget]];
  assert.deepEqual(await provider.matrix([source],[goodTarget,badTarget],{requiredPairs:pairs}),[[metric(source,goodTarget),null]]);

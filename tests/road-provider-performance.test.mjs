@@ -115,11 +115,12 @@ for(const [label,transform]of [
  });
 }
 
-test('invalid unneeded matrix cells are omitted and never poison required road metrics',async()=>{
- const source=point(1),target=point(2),{provider,calls}=fixtureProvider((_input,data)=>({...data,distances:[[1000]],durations:[[null]]}));
- assert.deepEqual(await provider.matrix([source],[target],{requiredPairs:[]}),[[undefined]]);
- await assert.rejects(()=>provider.matrix([source],[target],{requiredPairs:[[source,target]]}),isRoutingError);
- assert.equal(calls.length,2,'an omitted unneeded cell must not be cached as an inaccessible road');
+test('invalid unneeded cells are omitted and invalid required cells do not abort other routes',async()=>{
+ const source=point(1),goodTarget=point(2),badTarget=point(3),{provider,calls}=fixtureProvider((_input,data)=>({...data,durations:[[data.durations[0][0],null]]}));
+ assert.deepEqual(await provider.matrix([source],[badTarget],{requiredPairs:[]}),[[undefined]]);
+ const pairs=[[source,goodTarget],[source,badTarget]];
+ assert.deepEqual(await provider.matrix([source],[goodTarget,badTarget],{requiredPairs:pairs}),[[metric(source,goodTarget),null]]);
+ assert.equal(calls.length,2,'the invalid unneeded cell is not cached; the malformed required cell is isolated');
 });
 
 test('an invalid later matrix cell cannot poison the cache with an earlier valid cell',async()=>{

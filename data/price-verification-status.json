@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-01T20:19:46.249Z",
+  "generatedAt": "2026-12-02T10:39:19.460Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26513,
+  "stationsWithUnknownPrice": 26517,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26513,
+  "catalogStations": 26517,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5875,
+      "total": 5876,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5875,
+      "unknownPrices": 5876,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1090,
+      "total": 1091,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1090,
+      "unknownPrices": 1091,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 247,
+      "total": 248,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 247,
+      "unknownPrices": 248,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -200,7 +200,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "BONPREU, S.A.U.",
+      "operator": "Atlante Iberia S.L.",
       "total": 136,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -208,11 +208,11 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Atlante Iberia S.L.",
-      "total": 135,
+      "operator": "BONPREU, S.A.U.",
+      "total": 136,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 135,
+      "unknownPrices": 136,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5875,
+      "stationsToVerify": 5876,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1090,
+      "stationsToVerify": 1091,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 247,
+      "stationsToVerify": 248,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26513,
-    "remainingOutsideQueue": 26413,
+    "totalUnknown": 26517,
+    "remainingOutsideQueue": 26417,
     "operatorsInQueue": 1
   }
 }

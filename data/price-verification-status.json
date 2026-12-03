@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T10:39:19.460Z",
+  "generatedAt": "2026-12-03T12:54:35.540Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26517,
+  "stationsWithUnknownPrice": 26522,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26517,
+  "catalogStations": 26522,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -17,18 +17,18 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5543,
+      "total": 5544,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5543,
+      "unknownPrices": 5544,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3848,
+      "total": 3849,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3848,
+      "unknownPrices": 3849,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -49,10 +49,10 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 751,
+      "total": 752,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 751,
+      "unknownPrices": 752,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -73,10 +73,10 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "total": 572,
+      "total": 573,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 572,
+      "unknownPrices": 573,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -417,10 +417,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 24,
+      "total": 25,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 24,
+      "unknownPrices": 25,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1391,13 +1391,13 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5543,
+      "stationsToVerify": 5544,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3848,
+      "stationsToVerify": 3849,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1415,7 +1415,7 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 751,
+      "stationsToVerify": 752,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1433,7 +1433,7 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "stationsToVerify": 572,
+      "stationsToVerify": 573,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26517,
-    "remainingOutsideQueue": 26417,
+    "totalUnknown": 26522,
+    "remainingOutsideQueue": 26422,
     "operatorsInQueue": 1
   }
 }

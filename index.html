@@ -4,33 +4,50 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
 <meta name="theme-color" content="#0b7a3e"/>
-<link rel="manifest" href="./assets/manifest-BTe8HPRf.webmanifest?v=c84c2cf"/>
+<link rel="manifest" href="./assets/manifest-BTe8HPRf.webmanifest?v=ea83c7a"/>
 <title>Carga Gratis España Jpaz</title>
-  <script type="module" crossorigin src="./assets/index-DWUkOdfd.js?v=c84c2cf"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DWVIGCv7.css?v=c84c2cf">
+  <script type="module" crossorigin src="./assets/index-CP5kZmrh.js?v=ea83c7a"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DpWIZ_Uw.css?v=ea83c7a">
 </head>
 <body>
 <div id="root"><p style="font-family:system-ui;padding:24px">Cargando Carga Gratis España Jpaz…</p></div>
 <script>
 (function(){
  var errors=[];
- function showError(message){
-   errors.push(message);
+ function record(message){
+   if(errors.length<4)errors.push(String(message).replace(/\s+/g,' ').slice(0,240));
+ }
+ function showError(){
    var root=document.getElementById('root');
-   if(!root || !root.textContent.includes('Cargando Carga Gratis España Jpaz')) return;
+   // React owns its mounted tree, including its own recovery screen. Waiting
+   // one turn before this check also gives its error boundary time to commit.
+   if(!root || /^(ready|recovery)$/.test(root.getAttribute('data-app-state')||'') || root.querySelector('main') || root.querySelector('[data-app-recovery]'))return;
    root.innerHTML='';
    var box=document.createElement('div');
+   box.setAttribute('data-app-recovery','bootstrap');
    box.style.cssText='padding:24px;font:15px/1.5 system-ui;color:#17221b;max-width:760px;margin:auto';
-   var h=document.createElement('h2');h.textContent='CargaGratis no ha podido iniciarse';box.appendChild(h);
-   var p=document.createElement('p');p.textContent='Diagnóstico: '+errors.join(' | ');box.appendChild(p);
-   var q=document.createElement('p');q.textContent='Dirección: '+location.href;box.appendChild(q);
-   var b=document.createElement('button');b.textContent='Reintentar sin caché';b.style.cssText='padding:12px;border:0;border-radius:8px;background:#08783d;color:white';
-   b.onclick=function(){location.replace(location.pathname+'?recarga='+Date.now())};box.appendChild(b);
+   var h=document.createElement('h1');h.textContent='No se ha podido abrir Carga Gratis';h.tabIndex=-1;box.appendChild(h);
+   var p=document.createElement('p');p.setAttribute('role','alert');p.textContent='No se han podido cargar los recursos necesarios para abrir la aplicación. Comprueba la conexión y vuelve a intentarlo.';box.appendChild(p);
+   var q=document.createElement('p');q.textContent='Tus datos guardados no se borran al reintentar. En Android, comprueba que Chrome y Android System WebView estén actualizados.';box.appendChild(q);
+   var b=document.createElement('button');b.type='button';b.textContent='Reintentar';b.style.cssText='padding:12px;border:0;border-radius:8px;background:#08783d;color:white';
+   b.onclick=function(){location.replace(location.pathname+location.search+(location.search?'&':'?')+'recarga='+Date.now()+location.hash)};box.appendChild(b);
+   var details=document.createElement('details'),summary=document.createElement('summary'),diagnostic=document.createElement('p');
+   details.style.marginTop='16px';summary.textContent='Ver diagnóstico';diagnostic.textContent=errors.join(' | ')||'La aplicación no ha confirmado su inicio.';details.appendChild(summary);details.appendChild(diagnostic);box.appendChild(details);
    root.appendChild(box);
+   h.focus();
  }
- window.addEventListener('error',function(e){if(e.target && e.target!==window){var url=e.target.src||e.target.href||e.target.tagName||'recurso desconocido';errors.push('No se ha cargado: '+url);return;}showError((e.message||'Error JavaScript')+' · '+(e.filename||'')+':'+(e.lineno||''));},true);
- window.addEventListener('unhandledrejection',function(e){showError(String(e.reason));});
- setTimeout(function(){var r=document.getElementById('root');if(r&&r.textContent.includes('Cargando Carga Gratis España Jpaz'))showError('La aplicación no ha iniciado en 12 segundos. '+(errors.length?'Recursos fallidos: '+errors.join(' | '):'No se ha detectado un recurso fallido; comprueba que el JavaScript principal se ejecute.'));},12000);
+ function failed(message){record(message);setTimeout(showError,0);}
+ window.addEventListener('error',function(e){
+   if(e.target && e.target!==window){
+     var url=e.target.src||e.target.href||e.target.tagName||'recurso desconocido';
+     record('No se ha cargado: '+String(url).split('/').pop().split('?')[0]);
+     if(e.target.tagName==='SCRIPT')setTimeout(showError,0);
+     return;
+   }
+   failed(e.message||'Error JavaScript al iniciar la aplicación');
+ },true);
+ window.addEventListener('unhandledrejection',function(e){failed(e.reason&&e.reason.message?e.reason.message:'Error al preparar la aplicación');});
+ setTimeout(function(){record('La aplicación no ha confirmado su inicio en 12 segundos.');showError();},12000);
 })();
 </script>
 </body>

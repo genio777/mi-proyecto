@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-04T09:03:00.349Z",
+  "generatedAt": "2026-12-04T10:24:02.052Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26529,
+  "stationsWithUnknownPrice": 26535,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26529,
+  "catalogStations": 26535,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5876,
+      "total": 5877,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5876,
+      "unknownPrices": 5877,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5545,
+      "total": 5546,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5545,
+      "unknownPrices": 5546,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3852,
+      "total": 3854,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3852,
+      "unknownPrices": 3854,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -377,10 +377,10 @@
     },
     {
       "operator": "ELECSUM FOTOVOLTAICA, S.L.U.",
-      "total": 30,
+      "total": 31,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 30,
+      "unknownPrices": 31,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -400,6 +400,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "Charging Together Norte SL",
+      "total": 26,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 26,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Electrica Sollerense SA",
       "total": 25,
       "verifiedPrices": 0,
@@ -409,14 +417,6 @@
     },
     {
       "operator": "CHARG-ELECTRA SPAIN SL",
-      "total": 25,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 25,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "Charging Together Norte SL",
       "total": 25,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -776,14 +776,6 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ADURIZ ENERGIA SLU",
-      "total": 4,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 4,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "FASTNED ESPAÑA, S.L.",
       "total": 4,
       "verifiedPrices": 0,
@@ -801,6 +793,14 @@
     },
     {
       "operator": "SISTEMAS DE RIEGO SOLAR S.L.",
+      "total": 4,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 4,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "ADURIZ ENERGIA SLU",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1385,19 +1385,19 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5876,
+      "stationsToVerify": 5877,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5545,
+      "stationsToVerify": 5546,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3852,
+      "stationsToVerify": 3854,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -2572,7 +2572,7 @@
       "city": "Aguilar de la Frontera",
       "province": "14",
       "address": "Av. de Córdoba, 94, 14920 Aguilar de la",
-      "connector": "Tipo2, CHAdeMO, CCS",
+      "connector": "Tipo2, CCS, CHAdeMO",
       "powerKw": 50,
       "latitude": 37.525061,
       "longitude": -4.654201,
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26529,
-    "remainingOutsideQueue": 26429,
+    "totalUnknown": 26535,
+    "remainingOutsideQueue": 26435,
     "operatorsInQueue": 1
   }
 }

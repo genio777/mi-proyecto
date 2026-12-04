@@ -1,5 +1,5 @@
 import { test as base, expect } from '@playwright/test';
-import { routeResponse } from './helpers/osrm.mjs';
+import { routeResponse, publicRoadEndpoints } from './helpers/osrm.mjs';
 
 // Synthetic fixtures exercise UI contracts. They are never distributed as real chargers.
 const chargers = [
@@ -161,7 +161,7 @@ test('international city search loads a published country shard with visible sou
 });
 
 test('fast mode admits 400 kW CCS despite a saved ceiling and rejects Zoe AC charging', async ({ page }) => {
-  await page.route('https://router.project-osrm.org/**', route => json(route, routeResponse(route.request().url())));
+  await page.route(publicRoadEndpoints, route => json(route, routeResponse(route.request().url())));
   await tab(page, 'viaje');
   await page.locator('.powerSelector select').selectOption('50');
   await page.getByRole('button', { name: 'Más rápido', exact: true }).click();
@@ -181,7 +181,7 @@ test('fast mode admits 400 kW CCS despite a saved ceiling and rejects Zoe AC cha
 
 test('three international destinations show each arrival and road-service failures clear the route', async ({ page }) => {
   let fail = false;
-  await page.route('https://router.project-osrm.org/**', route => fail
+  await page.route(publicRoadEndpoints, route => fail
     ? json(route, { code: 'NoRoute', routes: [] }) : json(route, routeResponse(route.request().url())));
   await tab(page, 'viaje');
   await page.getByRole('button', { name: '3 destinos', exact: true }).click();
@@ -209,7 +209,7 @@ test('three international destinations show each arrival and road-service failur
 
 test('a planned stop distinguishes unknown data from a manual price estimate', async ({ page }, testInfo) => {
   test.setTimeout(60_000);
-  await page.route('https://router.project-osrm.org/**', route => json(route, routeResponse(route.request().url())));
+  await page.route(publicRoadEndpoints, route => json(route, routeResponse(route.request().url())));
   await tab(page, 'viaje');
   await page.getByRole('button', { name: 'Más rápido', exact: true }).click();
   await page.getByLabel('Origen', { exact: true }).fill('48.8, 2.3');

@@ -30,6 +30,8 @@ jobs:
       - run: npm run build
       - run: npm run validate:build
       - name: Preparar Android y permisos GPS
+        env:
+          CARGAGRATIS_ANDROID_TEST_INSTALL: '1'
         run: node scripts/prepare-android.mjs
       - name: Verificar datos incluidos en el APK
         run: |
@@ -39,12 +41,62 @@ jobs:
           grep -q 'android.permission.ACCESS_COARSE_LOCATION' android/app/src/main/AndroidManifest.xml
       - name: Compilar APK de depuración
         run: cd android && chmod +x gradlew && ./gradlew assembleDebug
+      - name: Verificar firma e identidad del APK compilado
+        run: |
+          set -euo pipefail
+          CARGAGRATIS_SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}"
+          test -d "$CARGAGRATIS_SDK_ROOT/build-tools"
+          CARGAGRATIS_TOOLS_VERSION=$(
+            for candidate in "$CARGAGRATIS_SDK_ROOT"/build-tools/*; do
+              tool_version="${candidate##*/}"
+              if [[ "$tool_version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && -x "$candidate/apksigner" && -x "$candidate/aapt" ]]; then
+                printf '%s\n' "$tool_version"
+              fi
+            done | sort -V | tail -n 1
+          )
+          test -n "$CARGAGRATIS_TOOLS_VERSION"
+          CARGAGRATIS_TOOLS="$CARGAGRATIS_SDK_ROOT/build-tools/$CARGAGRATIS_TOOLS_VERSION"
+          CARGAGRATIS_COMPILED_APK=android/app/build/outputs/apk/debug/app-debug.apk
+          mkdir -p android-test-results
+          "$CARGAGRATIS_TOOLS/apksigner" verify --verbose --print-certs "$CARGAGRATIS_COMPILED_APK" | tee android-test-results/apk-signature.txt
+          "$CARGAGRATIS_TOOLS/aapt" dump badging "$CARGAGRATIS_COMPILED_APK" > android-test-results/apk-badging.txt
+          "$CARGAGRATIS_TOOLS/aapt" dump xmltree "$CARGAGRATIS_COMPILED_APK" AndroidManifest.xml > android-test-results/apk-manifest.txt
+          (cd android/app/build/outputs/apk/debug && sha256sum app-debug.apk) > android-test-results/SHA256SUMS.txt
+          python3 - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+          version = json.loads(Path('package.json').read_text())['version']
+          major, minor, patch = map(int, version.split('.'))
+          version_code = major * 10000 + minor * 100 + patch
+          app_id = f'es.cargagratis.app.pruebas.v{version_code}'
+          badging = Path('android-test-results/apk-badging.txt').read_text()
+          package = next(line for line in badging.splitlines() if line.startswith('package:'))
+          fields = dict(re.findall(r"(\w+)='([^']*)'", package))
+          assert fields['name'] == app_id, 'El APK no tiene la identidad paralela esperada'
+          assert fields['versionCode'] == str(version_code), 'versionCode incorrecto en el APK'
+          assert fields['versionName'] == version, 'versionName incorrecto en el APK'
+          manifest = Path('android-test-results/apk-manifest.txt').read_text()
+          authorities = re.findall(r'android:authorities[^=\n]*="([^"]+)"', manifest)
+          assert app_id + '.fileprovider' in authorities, 'FileProvider no resuelve la identidad del APK'
+          print(f'APK verificado: {app_id}, versión {version}/{version_code}, FileProvider independiente')
+          PY
       - name: Habilitar aceleración del emulador
         run: |
           test -e /dev/kvm || { echo '::error::No hay KVM para ejecutar las pruebas Android'; exit 1; }
           sudo chmod a+rw /dev/kvm
+      - name: Recuperar APK anterior para comprobar instalación sin pérdida de datos
+        run: |
+          set -euo pipefail
+          PREVIOUS_TEST_APK="$RUNNER_TEMP/cargagratis-previous.apk"
+          curl --fail --silent --show-error --location --retry 2 --connect-timeout 15 --max-time 90 \
+            --output "$PREVIOUS_TEST_APK" \
+            https://github.com/genio777/mi-proyecto/releases/download/v0.1.4-pruebas-movil/CargaGratis-Jpaz-0.1.4-pruebas.apk
+          printf '%s  %s\n' 62d5cbb1e4696a4bc34665a40085219dd1be8209800caff5ba75ff8968361423 "$PREVIOUS_TEST_APK" | sha256sum --check --strict
       - name: Ejecutar aplicación real en Android 35
         uses: reactivecircus/android-emulator-runner@v2
+        env:
+          CARGAGRATIS_ANDROID_PREVIOUS_APK: ${{ runner.temp }}/cargagratis-previous.apk
         with:
           api-level: 35
           arch: x86_64

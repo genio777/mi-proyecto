@@ -46,7 +46,7 @@ export function prepareLocationQuery(raw) {
   if (/\b(?:A|AP|N|E|SE|H|HU|CA|MA|CO|EX|CM|CL|CV|M)-?\d+[\w-]*\b.*\b(?:km|kil[oó]metro|p\.?k\.?)\s*\d+/i.test(q)) throw Error('No hay coordenadas verificadas para '+q+'. Introduce latitud, longitud.');
   if (/^\d{3,8}$/.test(q)) throw Error('El código postal necesita país o localidad: por ejemplo, «10115, Alemania» o «28013, España».');
   const segments = q.split(',').map(s => s.trim()).filter(Boolean);
-  let country = countries.get(normalizeCountry(segments.at(-1))) || '';
+  let country = countries.get(normalizeCountry(segments[segments.length - 1])) || '';
   let query = country && segments.length > 1 ? segments.slice(0, -1).join(', ') : q;
   // Also accept country names after a postcode/address without a comma.
   if (!country) {
@@ -151,8 +151,16 @@ export function createGeocoder({fetchFn = (...args) => fetch(...args), storage =
 
 let serviceConfig;
 async function configuredEndpoint() {
-  serviceConfig ||= fetch('./geocoding-config.json', {cache:'no-cache', signal:AbortSignal.timeout(4000)})
-    .then(response => response.ok ? response.json() : null).catch(() => null);
+  if (!serviceConfig) {
+    // Older Android WebViews have AbortController, but not AbortSignal.timeout.
+    // Keep the same bounded configuration lookup and release its timer on every
+    // outcome, including a synchronous fetch failure or an invalid JSON body.
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 4000);
+    serviceConfig = Promise.resolve().then(() => fetch('./geocoding-config.json', {cache:'no-cache', signal:controller.signal}))
+      .then(response => response.ok ? response.json() : null).catch(() => null)
+      .finally(() => clearTimeout(timeout));
+  }
   const config = await serviceConfig;
   return typeof config?.photonEndpoint === 'string' ? config.photonEndpoint : DEFAULT_GEOCODING_ENDPOINT;
 }

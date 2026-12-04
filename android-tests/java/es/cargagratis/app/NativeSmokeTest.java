@@ -7,13 +7,20 @@ import static org.junit.Assert.fail;
 
 import android.content.Context;
 import android.accessibilityservice.AccessibilityService;
+import android.accessibilityservice.AccessibilityServiceInfo;
+import android.app.UiAutomation;
+import android.os.ParcelFileDescriptor;
 import android.os.SystemClock;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.view.accessibility.AccessibilityWindowInfo;
 import android.webkit.WebView;
 import androidx.test.core.app.ActivityScenario;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 import androidx.test.platform.app.InstrumentationRegistry;
 import java.io.File;
 import java.io.FileInputStream;
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
@@ -58,6 +65,9 @@ public class NativeSmokeTest {
             "(() => { const notice = document.querySelector('.legalNotice'); return !!notice && notice.textContent.includes('gratuita') && notice.textContent.includes('responsabilidad del usuario') && notice.textContent.includes('el autor no asume responsabilidad'); })()");
         awaitCondition("El aviso debe preceder al mapa en el documento",
             "(() => { const notice = document.querySelector('.legalNotice'), map = document.querySelector('#map'); return !!notice && !!map && !!(notice.compareDocumentPosition(map) & Node.DOCUMENT_POSITION_FOLLOWING); })()");
+        clickButton("nav", "mapa");
+        awaitCondition("Pulsar Mapa debe mostrar y enfocar el recuadro en la pantalla del móvil",
+            "(() => { const map = document.querySelector('#map'); if (!map) return false; const r = map.getBoundingClientRect(); const visible = Math.max(0, Math.min(r.bottom, innerHeight) - Math.max(r.top, 0)); return r.height > 0 && visible >= Math.min(r.height, innerHeight) * 0.8 && document.activeElement === map; })()");
     }
 
     @Test(timeout = 90000)
@@ -279,10 +289,62 @@ public class NativeSmokeTest {
         return null;
     }
 
-    private void closeShareChooser() {
-        // The resolver is a system overlay and may not be the active accessibility root.
-        // Android logs and the returning WebView state are more reliable than package probing.
-        assertTrue("No se pudo cerrar el selector nativo de compartir",
-            InstrumentationRegistry.getInstrumentation().getUiAutomation().performGlobalAction(AccessibilityService.GLOBAL_ACTION_BACK));
+    private void closeShareChooser() throws Exception {
+        UiAutomation automation = InstrumentationRegistry.getInstrumentation().getUiAutomation();
+        AccessibilityServiceInfo service = automation.getServiceInfo();
+        int originalFlags = service.flags;
+        service.flags |= AccessibilityServiceInfo.FLAG_RETRIEVE_INTERACTIVE_WINDOWS;
+        automation.setServiceInfo(service);
+        long deadline = SystemClock.elapsedRealtime() + 15000;
+        String appPackage = InstrumentationRegistry.getInstrumentation().getTargetContext().getPackageName();
+        String lastWindows = "sin ventanas", foreground = "sin ventana enfocada";
+        boolean backSent = false;
+        try {
+            do {
+                boolean chooser = false;
+                StringBuilder windows = new StringBuilder();
+                for (AccessibilityWindowInfo window : automation.getWindows()) {
+                    AccessibilityNodeInfo root = window.getRoot();
+                    if (root == null) continue;
+                    String pkg = String.valueOf(root.getPackageName());
+                    if (windows.length() < 500) windows.append(pkg).append(":focused=").append(window.isFocused()).append(';');
+                    chooser |= root.isVisibleToUser() && window.isFocused() && (pkg.equals("com.android.intentresolver") || pkg.equals("com.google.android.intentresolver"));
+                    root.recycle();
+                }
+                lastWindows = windows.toString();
+                // A resumed Activity may not own a window yet. Back must wait
+                // for the resolver's actual window focus, including overlays.
+                foreground = focusedWindow(automation);
+                chooser |= foreground.matches(".*\\bcom\\.(?:android|google\\.android)\\.intentresolver/[A-Za-z0-9_.$]*ChooserActivity(?:Launcher)?\\b.*");
+                if (!backSent && chooser) {
+                    System.out.println("Selector real antes de Atrás: " + lastWindows + " " + foreground);
+                    assertTrue("No se pudo cerrar el selector nativo de compartir", automation.performGlobalAction(AccessibilityService.GLOBAL_ACTION_BACK));
+                    backSent = true;
+                } else if (backSent && !chooser && foreground.contains(appPackage + "/") && scenario.getState() == androidx.lifecycle.Lifecycle.State.RESUMED) {
+                    // A paused WebView can answer JavaScript. Wait for the
+                    // Activity/window to return before the next test can start.
+                    System.out.println("Aplicación reanudada tras compartir: " + foreground);
+                    return;
+                }
+                SystemClock.sleep(200);
+            } while (SystemClock.elapsedRealtime() < deadline);
+            fail((backSent ? "La aplicación no recuperó el foco después de compartir. " : "No se observó la ventana del selector; no se pulsa Atrás. ") + "Ventanas: " + lastWindows + "; foco: " + foreground);
+        } finally {
+            service.flags = originalFlags;
+            automation.setServiceInfo(service);
+        }
+    }
+
+    private String focusedWindow(UiAutomation automation) throws Exception {
+        String line;
+        int characters = 0;
+        try (BufferedReader reader = new BufferedReader(new InputStreamReader(new ParcelFileDescriptor.AutoCloseInputStream(automation.executeShellCommand("dumpsys window")), StandardCharsets.UTF_8))) {
+            while ((line = reader.readLine()) != null && characters < 131072) {
+                characters += line.length();
+                String bounded = line.trim().substring(0, Math.min(400, line.trim().length()));
+                if (line.contains("mCurrentFocus=")) return bounded;
+            }
+        }
+        return "sin ventana enfocada";
     }
 }

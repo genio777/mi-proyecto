@@ -38,7 +38,7 @@ export function describeCatalog(catalog, now = Date.now()) {
     rate_budget_wait:'esperando al siguiente intervalo de consultas',
     cached:'inventario conservado en caché'
   };
-  const reveState = Object.hasOwn(reveStates,reveMetadata?.status) ? reveStates[reveMetadata.status] : 'estado de sincronización no indicado';
+  const reveState = Object.prototype.hasOwnProperty.call(reveStates,reveMetadata?.status) ? reveStates[reveMetadata.status] : 'estado de sincronización no indicado';
   const lastReveSuccess = date(reveMetadata?.lastSuccess);
   const reveHistory = lastReveSuccess === 'fecha desconocida' ? 'sin fecha de importación REVE correcta confirmada' : 'última importación REVE correcta: '+lastReveSuccess;
   let reveExpiry = '';

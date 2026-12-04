@@ -262,3 +262,52 @@ test('path chunk boundaries share their junction without losing or duplicating a
  assert.equal(result.km,50);
  assert.deepEqual(result.coordinates,points);
 });
+
+test('network failure switches to the alternate endpoint and keeps the working endpoint',async()=>{
+ const calls=[],events=[];
+ const provider=createRoadProvider({baseUrl:'https://primary.example',fallbackUrls:['https://backup.example'],minIntervalMs:0,onFallback:event=>events.push(event),fetchImpl:async input=>{
+  calls.push(new URL(input).hostname);
+  if(calls.length===1)throw new TypeError('Network failure');
+  return response(routeData(input));
+ }});
+ assert.equal((await provider.route(point(1),point(2))).km,1);
+ assert.equal((await provider.route(point(2),point(3))).km,1);
+ assert.deepEqual(calls,['primary.example','backup.example','backup.example']);
+ assert.equal(events.length,1);
+});
+test('a NoRoute response is checked using the alternate configured endpoint',async()=>{
+ const calls=[];
+ const provider=createRoadProvider({baseUrl:'https://primary.example',fallbackUrls:['https://backup.example'],minIntervalMs:0,fetchImpl:async input=>{
+  calls.push(new URL(input).hostname);
+  return calls.length===1?response({code:'NoRoute'}):response(routeData(input));
+ }});
+ assert.equal((await provider.route(point(1),point(2))).km,1);
+ assert.deepEqual(calls,['primary.example','backup.example']);
+});
+test('HTTP 429 does not trigger a retry through another endpoint',async()=>{
+ let requests=0;
+ const provider=createRoadProvider({baseUrl:'https://primary.example',fallbackUrls:['https://backup.example'],minIntervalMs:0,fetchImpl:async()=>{requests++;return response({},429);}});
+ await assert.rejects(()=>provider.route(point(1),point(2)),error=>isRoutingError(error)&&/limitado/.test(error.message));
+ assert.equal(requests,1);
+});
+test('an alternate endpoint can provide a missing distance matrix',async()=>{
+ const calls=[];
+ const provider=createRoadProvider({baseUrl:'https://primary.example',fallbackUrls:['https://backup.example'],minIntervalMs:0,fetchImpl:async input=>{
+  calls.push(new URL(input).hostname);
+  const data=tableData(input);
+  if(calls.length===1)delete data.distances;
+  return response(data);
+ }});
+ assert.deepEqual(await provider.matrix([point(1)],[point(2)]),[[metric(point(1),point(2))]]);
+ assert.deepEqual(calls,['primary.example','backup.example']);
+});
+test('a hung primary endpoint is abandoned before the alternate request',async()=>{
+ const calls=[];
+ const provider=createRoadProvider({baseUrl:'https://primary.example',fallbackUrls:['https://backup.example'],timeoutMs:10,minIntervalMs:0,fetchImpl:async input=>{
+  calls.push(new URL(input).hostname);
+  if(calls.length===1)return new Promise(()=>{});
+  return response(routeData(input));
+ }});
+ assert.equal((await provider.route(point(1),point(2))).km,1);
+ assert.equal(calls.length,2);
+});

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T12:54:35.540Z",
+  "generatedAt": "2026-12-04T08:16:12.569Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26522,
+  "stationsWithUnknownPrice": 26529,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26522,
+  "catalogStations": 26529,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -17,26 +17,26 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5544,
+      "total": 5545,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5544,
+      "unknownPrices": 5545,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3849,
+      "total": 3852,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3849,
+      "unknownPrices": 3852,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1091,
+      "total": 1092,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1091,
+      "unknownPrices": 1092,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 248,
+      "total": 249,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 248,
+      "unknownPrices": 249,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -153,10 +153,10 @@
     },
     {
       "operator": "REMO SUSTAINABLE MOBILITY S.L",
-      "total": 205,
+      "total": 206,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 205,
+      "unknownPrices": 206,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1391,19 +1391,19 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5544,
+      "stationsToVerify": 5545,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3849,
+      "stationsToVerify": 3852,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1091,
+      "stationsToVerify": 1092,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 248,
+      "stationsToVerify": 249,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1493,7 +1493,7 @@
     },
     {
       "operator": "REMO SUSTAINABLE MOBILITY S.L",
-      "stationsToVerify": 205,
+      "stationsToVerify": 206,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26522,
-    "remainingOutsideQueue": 26422,
+    "totalUnknown": 26529,
+    "remainingOutsideQueue": 26429,
     "operatorsInQueue": 1
   }
 }

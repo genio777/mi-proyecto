@@ -296,7 +296,9 @@ public class NativeSmokeTest {
         service.flags |= AccessibilityServiceInfo.FLAG_RETRIEVE_INTERACTIVE_WINDOWS;
         automation.setServiceInfo(service);
         long deadline = SystemClock.elapsedRealtime() + 15000;
-        String lastWindows = "sin ventanas", foreground = "sin actividad";
+        String appPackage = InstrumentationRegistry.getInstrumentation().getTargetContext().getPackageName();
+        String lastWindows = "sin ventanas", foreground = "sin ventana enfocada";
+        boolean backSent = false;
         try {
             do {
                 boolean chooser = false;
@@ -310,33 +312,39 @@ public class NativeSmokeTest {
                     root.recycle();
                 }
                 lastWindows = windows.toString();
-                if (!chooser) foreground = foregroundActivity(automation);
+                // A resumed Activity may not own a window yet. Back must wait
+                // for the resolver's actual window focus, including overlays.
+                foreground = focusedWindow(automation);
                 chooser |= foreground.matches(".*\\bcom\\.(?:android|google\\.android)\\.intentresolver/[A-Za-z0-9_.$]*ChooserActivity(?:Launcher)?\\b.*");
-                if (chooser) {
+                if (!backSent && chooser) {
                     System.out.println("Selector real antes de Atrás: " + lastWindows + " " + foreground);
                     assertTrue("No se pudo cerrar el selector nativo de compartir", automation.performGlobalAction(AccessibilityService.GLOBAL_ACTION_BACK));
+                    backSent = true;
+                } else if (backSent && !chooser && foreground.contains(appPackage + "/") && scenario.getState() == androidx.lifecycle.Lifecycle.State.RESUMED) {
+                    // A paused WebView can answer JavaScript. Wait for the
+                    // Activity/window to return before the next test can start.
+                    System.out.println("Aplicación reanudada tras compartir: " + foreground);
                     return;
                 }
                 SystemClock.sleep(200);
             } while (SystemClock.elapsedRealtime() < deadline);
-            fail("No se observó un selector de compartir en primer plano; no se pulsa Atrás. Ventanas: " + lastWindows + "; actividad: " + foreground);
+            fail((backSent ? "La aplicación no recuperó el foco después de compartir. " : "No se observó la ventana del selector; no se pulsa Atrás. ") + "Ventanas: " + lastWindows + "; foco: " + foreground);
         } finally {
             service.flags = originalFlags;
             automation.setServiceInfo(service);
         }
     }
 
-    private String foregroundActivity(UiAutomation automation) throws Exception {
-        String fallback = "sin actividad reanudada", line;
+    private String focusedWindow(UiAutomation automation) throws Exception {
+        String line;
         int characters = 0;
-        try (BufferedReader reader = new BufferedReader(new InputStreamReader(new ParcelFileDescriptor.AutoCloseInputStream(automation.executeShellCommand("dumpsys activity activities")), StandardCharsets.UTF_8))) {
+        try (BufferedReader reader = new BufferedReader(new InputStreamReader(new ParcelFileDescriptor.AutoCloseInputStream(automation.executeShellCommand("dumpsys window")), StandardCharsets.UTF_8))) {
             while ((line = reader.readLine()) != null && characters < 131072) {
                 characters += line.length();
                 String bounded = line.trim().substring(0, Math.min(400, line.trim().length()));
-                if (line.contains("topResumedActivity")) return bounded;
-                if (line.contains("mResumedActivity")) fallback = bounded;
+                if (line.contains("mCurrentFocus=")) return bounded;
             }
         }
-        return fallback;
+        return "sin ventana enfocada";
     }
 }

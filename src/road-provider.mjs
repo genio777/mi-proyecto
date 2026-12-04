@@ -30,16 +30,19 @@ function combinedControl(signals,deadline){
  }
  return {signal:controller.signal,cleanup:()=>{if(timer)clearTimeout(timer);for(const [signal,abort]of listeners)signal.removeEventListener('abort',abort);}};
 }
-export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://router.project-osrm.org',timeoutMs=30000,minIntervalMs=1000,snapRadiusMetres=1000,maxAcceptedSnapMetres=250,maxRequests=20,signal:defaultSignal,deadline:defaultDeadline}={}) {
+export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://router.project-osrm.org',fallbackUrls=[],onFallback=()=>{},timeoutMs=30000,minIntervalMs=1000,snapRadiusMetres=1000,maxAcceptedSnapMetres=250,maxRequests=20,signal:defaultSignal,deadline:defaultDeadline}={}) {
  const routeCache=new Map(),pathCache=new Map(),metricCache=new Map(),invalidPoints=new Set();
  const stats={requests:0,cacheHits:0,isolatedPoints:0};
+ const endpoints=[...new Set([baseUrl,...fallbackUrls].map(url=>String(url).trim().replace(/\/+$/,'')))].filter(url=>/^https:\/\//i.test(url));
+ if(!endpoints.length)throw failure('No hay un servidor de rutas HTTPS configurado.');
+ let preferred=endpoints[0];
  if(!Number.isFinite(timeoutMs)||timeoutMs<=0||!Number.isFinite(minIntervalMs)||minIntervalMs<0||!(maxRequests===Infinity||Number.isSafeInteger(maxRequests)&&maxRequests>=0))throw failure('Configuración del servicio de rutas no válida.');
  async function operation(options,run){
   const control=combinedControl([defaultSignal,options?.signal],options?.deadline??defaultDeadline);
   try{check(control.signal);const result=await raceAbort(Promise.resolve().then(()=>run(control.signal)),control.signal);check(control.signal);return result;}
   finally{control.cleanup();}
  }
- async function performRequest(urlPath,signal){
+ async function performRequest(endpoint,urlPath,signal){
   check(signal);
   if(stats.requests>=maxRequests)throw new PlanningError('Cálculo incompleto: se alcanzó el presupuesto de consultas por carretera. Reduce el itinerario o vuelve a intentarlo.','ROUTING_BUDGET');
   const control=combinedControl([signal],Date.now()+timeoutMs);
@@ -48,7 +51,7 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
    response=await raceAbort(Promise.resolve().then(()=>{
     check(control.signal);
     stats.requests++;
-    return fetchImpl(baseUrl+urlPath,{signal:control.signal,headers:{Accept:'application/json',...(typeof window==='undefined'?{'User-Agent':'CargaGratisEspanaJpaz/1.0 (https://github.com/genio777/mi-proyecto)'}:{})}});
+    return fetchImpl(endpoint+urlPath,{signal:control.signal,headers:{Accept:'application/json',...(typeof window==='undefined'?{'User-Agent':'CargaGratisEspanaJpaz/1.0 (https://github.com/genio777/mi-proyecto)'}:{})}});
    }),control.signal);
    check(signal);
    if(response.status===429)throw failure('El servicio de rutas ha limitado las consultas. Espera antes de volver a calcular.');
@@ -66,15 +69,36 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
    throw failure('No se pudo conectar con el servicio de rutas.');
   }finally{control.cleanup();}
  }
- async function request(urlPath,signal){
+ async function requestOnce(endpoint,urlPath,signal){
   const pending=requestQueue.then(async()=>{
    check(signal);
    const delay=Math.max(0,lastRequestAt+minIntervalMs-Date.now());
    if(delay)await raceAbort(new Promise(resolve=>setTimeout(resolve,delay)),signal);
-   check(signal);lastRequestAt=Date.now();return performRequest(urlPath,signal);
+   check(signal);lastRequestAt=Date.now();return performRequest(endpoint,urlPath,signal);
   });
   requestQueue=pending.catch(()=>{});
   return raceAbort(pending,signal);
+ }
+ async function request(urlPath,signal,accept=()=>true){
+  const ordered=[preferred,...endpoints.filter(endpoint=>endpoint!==preferred)];
+  let rejected=null,lastError=null;
+  for(let i=0;i<ordered.length;i++){
+   check(signal);const endpoint=ordered[i];
+   if(i){try{onFallback({from:ordered[i-1],to:endpoint,reason:lastError?.message||'La respuesta anterior no confirmó la carretera.'});}catch{}}
+   try{
+    const data=await requestOnce(endpoint,urlPath,signal);check(signal);
+    if(accept(data)){preferred=endpoint;return data;}
+    rejected=data;lastError=null;
+   }catch(error){
+    check(signal);
+    // These public endpoints share usage limits. Never fail over to evade a 429.
+    if(error?.code!=='ROUTING_SERVICE'||/limitado las consultas|HTTP 429/i.test(error.message))throw error;
+    lastError=error;
+   }
+  }
+  if(lastError)throw failure((ordered.length>1?'No se pudo completar la consulta con los servidores configurados. ':'')+lastError.message);
+  if(rejected!==null)return rejected;
+  throw failure('Ningún servidor confirmó la consulta de carretera.');
  }
  const validatePoints=points=>{if(!Array.isArray(points)||!points.every(validPoint))throw failure('Coordenadas de carretera no válidas.');};
  const snappedAway=waypoint=>waypoint&&(!Number.isFinite(waypoint.distance)||waypoint.distance<0||waypoint.distance>maxAcceptedSnapMetres);
@@ -104,7 +128,7 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
   if(query.points.length>50)throw failure('El bloque de carretera supera el límite de coordenadas.');
   // A colocated pair requires no driving and no invented positive distance.
   if(query.points.length===1){for(const a of goodSources)for(const b of goodTargets)output[a.i][b.i]={km:0,minutes:0};return output;}
-  const data=await request(query.path,signal);check(signal);
+  const data=await request(query.path,signal,data=>data.code!=='Ok'||(Array.isArray(data.distances)&&Array.isArray(data.durations)));check(signal);
   if(data.code==='NoSegment'){
    const match=typeof data.message==='string'&&data.message.match(/^Could not find a matching segment for coordinate (\d+)\b/);
    const index=match?Number(match[1]):-1;
@@ -172,7 +196,7 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
    if(!full&&metricCache.has(edgeKey(from,to))){stats.cacheHits++;return metricCache.get(edgeKey(from,to));}
    if(invalidPoints.has(pointKey(from))||invalidPoints.has(pointKey(to)))return null;
    if(pointKey(from)===pointKey(to))return {km:0,minutes:0,coordinates:full?[from,to]:undefined};
-   const data=await request('/route/v1/driving/'+[from,to].map(p=>p[1]+','+p[0]).join(';')+'?overview='+(full?'full':'false')+(full?'&geometries=geojson':'')+'&radiuses='+snapRadiusMetres+';'+snapRadiusMetres,signal);check(signal);
+   const data=await request('/route/v1/driving/'+[from,to].map(p=>p[1]+','+p[0]).join(';')+'?overview='+(full?'full':'false')+(full?'&geometries=geojson':'')+'&radiuses='+snapRadiusMetres+';'+snapRadiusMetres,signal,data=>data.code==='Ok'&&!(data.waypoints?.some(snappedAway)));check(signal);
    if(['NoRoute','NoSegment'].includes(data.code)){routeCache.set(key,null);return null;}
    if(data.code!=='Ok')throw failure('El servicio no confirmó la ruta por carretera.');
    if(data.waypoints!==undefined&&(!Array.isArray(data.waypoints)||data.waypoints.length!==2))throw failure('Respuesta de carretera incompleta.');
@@ -191,7 +215,7 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
    for(let start=0;start<points.length-1;start+=49){
     const part=points.slice(start,start+50);
     if(part.every(p=>pointKey(p)===pointKey(part[0]))){for(let i=1;i<part.length;i++)legs.push({km:0,minutes:0});coordinates.push(...(coordinates.length?part.slice(1):part));continue;}
-    const data=await request('/route/v1/driving/'+part.map(p=>p[1]+','+p[0]).join(';')+'?overview=full&geometries=geojson&steps=false&continue_straight=false&radiuses='+part.map(()=>snapRadiusMetres).join(';'),signal);check(signal);
+    const data=await request('/route/v1/driving/'+part.map(p=>p[1]+','+p[0]).join(';')+'?overview=full&geometries=geojson&steps=false&continue_straight=false&radiuses='+part.map(()=>snapRadiusMetres).join(';'),signal,data=>data.code==='Ok'&&!(data.waypoints?.some(snappedAway)));check(signal);
     if(data.code==='NoRoute')return null;
     if(data.code==='NoSegment')throw failure('No se pudo localizar una parada en la carretera; el itinerario no está completo.');
     if(data.code!=='Ok')throw failure('El servicio no confirmó el itinerario por carretera.');

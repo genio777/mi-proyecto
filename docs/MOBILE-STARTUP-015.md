@@ -14,6 +14,8 @@ Esta reproducción demuestra el defecto de compatibilidad; no identifica la vers
 
 La prueba con el catálogo real también reprodujo una cancelación involuntaria: si el catálogo nacional terminaba de llegar durante una búsqueda internacional, se abortaba la descarga del país. La recepción nacional ya no cancela esa búsqueda independiente; ambas publicaciones se combinan mediante actualizaciones funcionales. El aviso de búsqueda vacía se deriva de los registros actuales y del radio, sin reutilizar un recuento capturado antes de cargar España. Dos pruebas con respuestas retenidas cubren esos órdenes de llegada; la prueba original con datos reales de Moscú conserva sus aserciones.
 
+El titular precisó que veía los menús, pero ningún recuadro. La inspección a 390 × 844 mostró el mapa existente a 1.878 px del inicio y comprobó que la pestaña «Mapa» no acercaba el recuadro. Esa acción ahora abre la pestaña, desplaza la vista al mapa y lo enfoca. El inicio conserva el aviso legal visible, sin desplazamiento automático. Dos pruebas móviles y la prueba de arranque Android comprueban este acceso directo.
+
 ## Recuperación y APK
 
 La aplicación cuenta con una pantalla de recuperación para errores de renderizado y efectos. Permite reintentar y exportar una copia JSON de los datos personales sin borrarlos. El diagnóstico previo a React también contempla recursos que no llegan a cargar y una raíz vacía.

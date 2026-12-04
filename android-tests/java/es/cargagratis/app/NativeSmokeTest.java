@@ -65,6 +65,9 @@ public class NativeSmokeTest {
             "(() => { const notice = document.querySelector('.legalNotice'); return !!notice && notice.textContent.includes('gratuita') && notice.textContent.includes('responsabilidad del usuario') && notice.textContent.includes('el autor no asume responsabilidad'); })()");
         awaitCondition("El aviso debe preceder al mapa en el documento",
             "(() => { const notice = document.querySelector('.legalNotice'), map = document.querySelector('#map'); return !!notice && !!map && !!(notice.compareDocumentPosition(map) & Node.DOCUMENT_POSITION_FOLLOWING); })()");
+        clickButton("nav", "mapa");
+        awaitCondition("Pulsar Mapa debe mostrar y enfocar el recuadro en la pantalla del móvil",
+            "(() => { const map = document.querySelector('#map'); if (!map) return false; const r = map.getBoundingClientRect(); const visible = Math.max(0, Math.min(r.bottom, innerHeight) - Math.max(r.top, 0)); return r.height > 0 && visible >= Math.min(r.height, innerHeight) * 0.8 && document.activeElement === map; })()");
     }
 
     @Test(timeout = 90000)

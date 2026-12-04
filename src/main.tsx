@@ -219,7 +219,7 @@ function App(){
    if(names.some(name=>!name.trim()))throw Error('Introduce todos los destinos del viaje');
    const targets:[number,number][]=[];for(const name of names)targets.push(await lookup(name));
    if(!active())return;
-   const provider=createRoadProvider({baseUrl:(import.meta as any).env?.VITE_ROUTING_BASE_URL||'https://routing.openstreetmap.de/routed-car',fallbackUrls:[...String((import.meta as any).env?.VITE_ROUTING_FALLBACK_URLS||'').split(',').map(s=>s.trim()).filter(Boolean),'https://routing.openstreetmap.de/routed-car','https://router.project-osrm.org'],timeoutMs:8000,maxRequests:20,onFallback:()=>progress('El servidor de carretera no confirmó la consulta. Probando acceso alternativo…')}),corridor:[number,number][]=[start];let previous=start,directKm=0;
+   const provider=createRoadProvider({baseUrl:(import.meta as any).env?.VITE_ROUTING_BASE_URL||'https://routing.openstreetmap.de/routed-car',fallbackUrls:[...String((import.meta as any).env?.VITE_ROUTING_FALLBACK_URLS||'').split(',').map(s=>s.trim()).filter(Boolean),'https://routing.openstreetmap.de/routed-car','https://router.project-osrm.org'],timeoutMs:8000,maxRequests:20,snapRadiusMetres:2000,maxAcceptedSnapMetres:1000,onFallback:()=>progress('El servidor de carretera no confirmó la consulta. Probando acceso alternativo…')}),corridor:[number,number][]=[start];let previous=start,directKm=0;
    for(let i=0;i<targets.length;i++){
     progress('Comprobando carretera de la etapa '+(i+1)+'…');
     const baseline=await provider.route(previous,targets[i],true,{signal:request.signal});

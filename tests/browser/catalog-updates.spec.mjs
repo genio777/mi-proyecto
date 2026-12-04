@@ -1,3 +1,4 @@
+import {installHealthyGps,activateHealthyGps} from './helpers/gps.mjs';
 import {test as base,expect} from '@playwright/test';
 import {routeResponse,publicRoadEndpoints} from './helpers/osrm.mjs';
 
@@ -17,6 +18,7 @@ const gate=()=>{let release;const promise=new Promise(resolve=>{release=resolve;
 const test=base.extend({
  page:async({page},use)=>{
   const errors=[];page.on('pageerror',error=>errors.push(error.message));
+  await installHealthyGps(page);
   await page.route('**/data/operator-tariffs.json*',route=>json(route,{updated:'2026-11-16T00:00:00Z',operators:[]}));
   await page.route('**/data/international/index.json*',route=>json(route,{schemaVersion:1,countries:[]}));
   await page.route('**/tile.openstreetmap.org/**',route=>route.abort());
@@ -84,6 +86,7 @@ test('a publication arriving during a route calculation is applied only after ca
  });
  try{
   await page.goto('/');await expect(page.getByRole('heading',{name:old.name,exact:true})).toBeVisible();
+  await activateHealthyGps(page);
   await tab(page,'seguridad');await expect(region(page)).toHaveAttribute('aria-busy','false');
   await update(page).click();await expect.poll(()=>requests).toBe(2);
   await tab(page,'viaje');

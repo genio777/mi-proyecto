@@ -46,5 +46,5 @@ python3 android-tests/assert-results.py
 if [[ -n "${CARGAGRATIS_ANDROID_PREVIOUS_APK:-}" ]]; then
   adb shell pm path es.cargagratis.app | tr -d '\r' | grep -q '^package:'
   [[ "$(adb shell run-as es.cargagratis.app cat files/cargagratis-coexistencia.txt | tr -d '\r')" == "$CARGAGRATIS_PRIVATE_SENTINEL" ]]
-  printf 'CORRECTO: seis pruebas nativas aprobadas con el APK anterior instalado; su instalación y fichero privado permanecen intactos.\n' >> android-test-results/coexistencia-resultado.txt
+  printf 'CORRECTO: suite nativa aprobada con el APK anterior instalado; su instalación y fichero privado permanecen intactos.\n' >> android-test-results/coexistencia-resultado.txt
 fi

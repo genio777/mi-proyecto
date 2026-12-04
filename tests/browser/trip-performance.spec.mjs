@@ -1,3 +1,4 @@
+import {installHealthyGps,activateHealthyGps} from './helpers/gps.mjs';
 import { test as base, expect } from '@playwright/test';
 import { writeFile } from 'node:fs/promises';
 import { publicRoadEndpoints, routeResponse } from './helpers/osrm.mjs';
@@ -26,6 +27,8 @@ const test = base.extend({
   page: async ({ page }, use) => {
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
+    await page.clock.install();
+    await installHealthyGps(page);
     // Every public service used below is intercepted explicitly. A missing
     // fixture must fail locally instead of relying on a real provider failure.
     await page.route('**/*', route => new URL(route.request().url()).hostname === '127.0.0.1'
@@ -37,6 +40,7 @@ const test = base.extend({
       body: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=', 'base64') }));
     await page.goto('/');
     await expect(page.getByRole('heading', { name: stations[0].name, exact: true })).toBeVisible();
+    await activateHealthyGps(page);
     await use(page);
     expect(errors, 'Performance, cancellation and deadlines cause no uncaught browser errors').toEqual([]);
   },
@@ -123,6 +127,8 @@ test('changing trip inputs cancels a pending catalog and discards its late stati
   });
   await page.route(publicRoadEndpoints, route => json(route, routeResponse(route.request().url())));
   await page.reload();
+  // Reload intentionally revokes the previous fix and requires a fresh check.
+  await activateHealthyGps(page);
   await enterTrip(page, ['55.95, 37.6']);
   await page.getByLabel('Origen', { exact: true }).fill('55.75, 37.6');
   await calculation(page).click();
@@ -153,7 +159,6 @@ test('the complete calculation stops at 45 seconds using virtual time', async ({
     roadRequests++;
     return json(route, routeResponse(route.request().url()));
   });
-  await page.clock.install();
   await enterTrip(page, ['Deadline first, Francia', 'Deadline second, Francia', 'Deadline third, Francia']);
   await page.getByLabel('Origen', { exact: true }).fill('Deadline origin, Francia');
   // Capture the same browser clock turn as the click. Absolute checkpoints
@@ -212,7 +217,12 @@ for (const kilometres of [100, 500]) {
       }
       try { await json(route, routeResponse(route.request().url())); } catch { /* The elapsed search budget cancels the request. */ }
     });
-    await page.clock.install();
+    if (kilometres === 500) {
+      // GPS activation also loads the map's country index. Reset its earlier
+      // empty manifest after installing this test's delayed France catalog.
+      await page.reload();
+      await activateHealthyGps(page);
+    }
     await enterTrip(page, [(48.8 + kilometres / 111) + ', 2.3']);
     await calculation(page).click();
     if (kilometres === 100) {

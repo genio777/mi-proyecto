@@ -1,0 +1,8 @@
+.locationGateStatus{border:1px solid #ca983d;border-radius:12px;padding:12px;margin:12px 0;background:#fff9e9;color:#332c19}
+.locationGateStatus[data-gps-ready="true"]{border-color:#42854c;background:#eef8ef;color:#173b1c}
+.locationGateStatus p{margin:0 0 9px}
+.locationGateStatus [role="status"] strong,.locationGateStatus [role="status"] span{display:block}
+.locationGateStatus [role="status"] strong{margin-bottom:4px}
+.locationGateStatus .muted{color:inherit;font-size:.86rem}
+.locationGateActions{display:flex;flex-wrap:wrap;gap:8px}
+.locationGateActions button{margin:0;min-height:44px}

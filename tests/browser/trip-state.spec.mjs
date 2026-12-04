@@ -1,3 +1,4 @@
+import {installHealthyGps,activateHealthyGps} from './helpers/gps.mjs';
 import {test as base,expect} from '@playwright/test';
 import {routeResponse,publicRoadEndpoints} from './helpers/osrm.mjs';
 
@@ -19,6 +20,7 @@ const test=base.extend({
  page:async({page},use)=>{
   const errors=[];
   page.on('pageerror',error=>errors.push(error.message));
+  await installHealthyGps(page);
   await page.route('**/data/chargers-spain.json*',route=>json(route,{updated:'2026-11-14T00:00:00Z',chargers:stations}));
   await page.route('**/data/operator-tariffs.json*',route=>json(route,{updated:'2026-11-14T00:00:00Z',operators:[]}));
   await page.route('**/data/international/index.json*',route=>json(route,{schemaVersion:1,countries:[]}));
@@ -27,6 +29,7 @@ const test=base.extend({
    body:Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=','base64')}));
   await page.goto('/');
   await expect(page.getByRole('heading',{name:stations[0].name,exact:true})).toBeVisible();
+    await activateHealthyGps(page);
   await use(page);
   expect(errors,'trip edits and recalculation cause no uncaught browser errors').toEqual([]);
  },
@@ -95,6 +98,7 @@ test('the mixed station ceiling, AC tariff, stop card and map popup describe the
  ]}));
  await page.reload();
  await expect(page.getByRole('heading',{name:stations[0].name,exact:true})).toBeVisible();
+ await activateHealthyGps(page);
  await enterTrip(page,'Menor coste');
  await page.locator('.powerSelector select').selectOption('50');
  await expect(page.locator('.powerSelector')).toContainText('1 estaciones compatibles');

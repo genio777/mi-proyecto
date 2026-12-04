@@ -78,7 +78,38 @@ public class NativeSmokeTest {
         awaitCondition("Deben mostrarse los tres campos de destino",
             "[1,2,3].every(n => [...document.querySelectorAll('section label')].some(label => label.textContent.trim().startsWith('Destino ' + n) && label.querySelector('input')))");
         awaitCondition("Debe conservarse el presupuesto acordado por distancia",
-            "document.querySelector('section')?.textContent.includes('4 segundos por cada 100 km')");
+            "document.querySelector('h1')?.closest('section')?.textContent.includes('4 segundos por cada 100 km')");
+    }
+
+    @Test(timeout = 90000)
+    public void gpsBlocksRouteWithoutLocation() throws Exception {
+        assertEquals("El arranque no debe abrir automáticamente una solicitud de ubicación",
+            androidx.lifecycle.Lifecycle.State.RESUMED, scenario.getState());
+        clickButton("nav", "viaje");
+        awaitCondition("Debe abrirse el planificador sin solicitar GPS automáticamente",
+            "document.querySelector('h1')?.textContent === 'Ruta 0 €'");
+        awaitCondition("Sin solicitar ubicación el GPS debe permanecer pendiente",
+            "(() => { const status = document.querySelector('[aria-label=\"Estado GPS para rutas\"]'); return status?.getAttribute('data-gps-status') === 'idle' && status.getAttribute('data-gps-ready') === 'false' && [...status.querySelectorAll('button')].some(button => button.textContent.trim() === 'Comprobar GPS'); })()");
+        fillTextInputByLabel("Origen", "Madrid, España");
+        fillTextInputByLabel("Destino 1", "Toledo, España");
+        awaitCondition("Un origen manual no debe permitir calcular sin una ubicación válida",
+            "[...document.querySelectorAll('button')].some(button => button.textContent.trim() === 'Calcular ruta' && button.disabled)");
+        awaitCondition("No debe existir un resultado o navegación externa sin GPS preparado",
+            "!document.querySelector('.routeResult, .routeMapWrap, .cancelRoute') && !document.querySelector('a[href*=\"google.com/maps/dir\"]')");
+        clickButton("nav", "mapa");
+        awaitCondition("Consultar el mapa debe seguir disponible sin una ubicación preparada",
+            "!!document.querySelector('#map.leaflet-container')");
+        clickButton("article", "Navegar");
+        awaitCondition("Navegar a una estación sin GPS debe explicar el bloqueo",
+            "[...document.querySelectorAll('[role=\"alert\"]')].some(alert => alert.textContent.includes('GPS')) && document.querySelector('[aria-label=\"Estado GPS para rutas\"]')?.getAttribute('data-gps-ready') === 'false'");
+        clickButton("nav", "viaje");
+        awaitCondition("Volver al planificador debe conservar el origen manual y su bloqueo GPS",
+            "(() => { const input = name => [...document.querySelectorAll('section label')].find(label => label.textContent.trim().startsWith(name))?.querySelector('input'), status = document.querySelector('[aria-label=\"Estado GPS para rutas\"]'); return input('Origen')?.value === 'Madrid, España' && input('Destino 1')?.value === 'Toledo, España' && [...document.querySelectorAll('button')].some(button => button.textContent.trim() === 'Calcular ruta' && button.disabled) && status?.getAttribute('data-gps-ready') === 'false' && status.getAttribute('data-gps-status') === 'idle'; })()");
+        assertEquals("La comprobación sin GPS no debe abrir diálogos de permisos ni otra aplicación",
+            androidx.lifecycle.Lifecycle.State.RESUMED, scenario.getState());
+        assertTrue("Navegar sin GPS no debe lanzar una aplicación externa por URL",
+            focusedWindow(InstrumentationRegistry.getInstrumentation().getUiAutomation()).contains(
+                InstrumentationRegistry.getInstrumentation().getTargetContext().getPackageName() + "/"));
     }
 
     @Test(timeout = 90000)
@@ -235,6 +266,11 @@ public class NativeSmokeTest {
         String label = JSONObject.quote(name);
         assertEquals("No se encontró el botón " + name, "true", evaluate(
             "(() => { const button = [...document.querySelectorAll(" + selector + ")].find(b => b.textContent.trim() === " + label + "); if (!button || button.disabled) return false; button.click(); return true; })()"));
+    }
+
+    private void fillTextInputByLabel(String name, String value) throws Exception {
+        assertEquals("No se encontró el campo " + name, "true", evaluate(
+            "(() => { const label = [...document.querySelectorAll('section label')].find(label => label.textContent.trim().startsWith(" + JSONObject.quote(name) + ")); const input = label?.querySelector('input'); if (!input) return false; Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(input, " + JSONObject.quote(value) + "); input.dispatchEvent(new Event('input', {bubbles:true})); return true; })()"));
     }
 
     private void awaitCondition(String description, String expression) throws Exception {

@@ -30,6 +30,8 @@ Las paradas del viaje distinguen precio confirmado, estimado o desconocido, fech
 
 ## Planificador y vehículos
 
+Desde la versión 0.1.6, cualquier cálculo requiere una ubicación con una precisión estimada de 50 m o mejor y una antigüedad máxima de 30 segundos, incluso con origen manual. Pulsa **Comprobar GPS** o **Mi ubicación**: no se solicitan permisos automáticamente al abrir. Si falta ubicación, caduca o empeora durante el cálculo, se bloquea o cancela sin aceptar una respuesta tardía. Recuperar la ubicación habilita el botón; no inicia un viaje automáticamente. También se comprueba la ubicación antes de abrir indicaciones externas. La posición permanece en memoria, fuera de las copias personales. El proveedor puede combinar GPS, Wi-Fi y red móvil; esta comprobación no mide satélites. Detalles: [GPS-ROUTE-GATE.md](docs/GPS-ROUTE-GATE.md).
+
 - **Más rápido** exige una toma compatible de al menos 100 kW y omite el máximo opcional de otros modos. Una estación de 350 o 400 kW sigue siendo candidata; la carga efectiva se limita por el coche y su curva de carga estimada.
 - Compara tiempo de carretera, desvíos, carga parcial y conexión. Mantiene batería y reserva entre hasta tres destinos, permite regresar por la misma estación y valida los tramos finales.
 - Tesla Model Y Standard Range europeo: CCS2 y Tipo 2, perfil hasta 170 kW DC y 11 kW AC. Renault Zoe R90: Tipo 2 hasta 22 kW AC, sin DC. Son límites del perfil, no potencias garantizadas ni especificaciones de otras variantes.

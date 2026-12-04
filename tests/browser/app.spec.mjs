@@ -1,3 +1,4 @@
+import {installHealthyGps,activateHealthyGps} from './helpers/gps.mjs';
 import { test as base, expect } from '@playwright/test';
 import { routeResponse, publicRoadEndpoints } from './helpers/osrm.mjs';
 
@@ -26,6 +27,7 @@ const test = base.extend({
   page: async ({ page }, use) => {
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
+    await installHealthyGps(page);
     await page.route('**/data/chargers-spain.json*', route => json(route, {
       updated: '2026-11-13T12:00:00Z', chargers, reveApi: { records: 0 },
     }));
@@ -36,6 +38,7 @@ const test = base.extend({
       body: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=', 'base64') }));
     await page.goto('/');
     await expect(page.getByRole('heading', { name: 'Fixture Paris CCS' })).toBeVisible();
+    await activateHealthyGps(page);
     await use(page);
     expect(errors, 'No uncaught browser errors').toEqual([]);
   },

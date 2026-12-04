@@ -30,8 +30,9 @@ test('community requests recover from a provider error and clear the old message
  await page.route('https://api.github.com/repos/genio777/mi-proyecto/issues*',route=>++attempts===1?json(route,{message:'Fixture unavailable'},503):json(route,[issue(2,proposal)]));
  await page.goto('/');
  await page.locator('nav').getByRole('button',{name:'añadir gratis',exact:true}).click();
- await expect(page.getByRole('status')).toContainText('GitHub 503');
+ const community=page.getByRole('heading',{name:'Cargadores gratuitos de la comunidad',exact:true}).locator('..');
+ await expect(community.getByRole('status')).toContainText('GitHub 503');
  await page.getByRole('button',{name:'Actualizar aportaciones',exact:true}).click();
  await expect(page.getByRole('heading',{name:proposal.name,exact:true})).toBeVisible();
- await expect(page.getByRole('status')).toHaveCount(0);
+ await expect(community.getByRole('status')).toHaveCount(0);
 });

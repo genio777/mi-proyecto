@@ -102,6 +102,7 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
  }
  const validatePoints=points=>{if(!Array.isArray(points)||!points.every(validPoint))throw failure('Coordenadas de carretera no válidas.');};
  const snappedAway=waypoint=>waypoint&&(!Number.isFinite(waypoint.distance)||waypoint.distance<0||waypoint.distance>maxAcceptedSnapMetres);
+ const routeResponseAccepted=data=>data.code==='Ok'&&Array.isArray(data.routes)&&data.routes.length>0&&!(data.waypoints?.some(snappedAway));
  const validateMetric=(distance,duration)=>{
   if(distance===null&&duration===null)return null;
   if(!Number.isFinite(distance)||!Number.isFinite(duration)||distance<0||duration<0)throw failure('La matriz de carreteras contiene valores inválidos.');
@@ -196,7 +197,7 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
    if(!full&&metricCache.has(edgeKey(from,to))){stats.cacheHits++;return metricCache.get(edgeKey(from,to));}
    if(invalidPoints.has(pointKey(from))||invalidPoints.has(pointKey(to)))return null;
    if(pointKey(from)===pointKey(to))return {km:0,minutes:0,coordinates:full?[from,to]:undefined};
-   const data=await request('/route/v1/driving/'+[from,to].map(p=>p[1]+','+p[0]).join(';')+'?overview='+(full?'full':'false')+(full?'&geometries=geojson':'')+'&radiuses='+snapRadiusMetres+';'+snapRadiusMetres,signal,data=>data.code==='Ok'&&!(data.waypoints?.some(snappedAway)));check(signal);
+   const data=await request('/route/v1/driving/'+[from,to].map(p=>p[1]+','+p[0]).join(';')+'?overview='+(full?'full':'false')+(full?'&geometries=geojson':'')+'&radiuses='+snapRadiusMetres+';'+snapRadiusMetres,signal,routeResponseAccepted);check(signal);
    if(['NoRoute','NoSegment'].includes(data.code)){routeCache.set(key,null);return null;}
    if(data.code!=='Ok')throw failure('El servicio no confirmó la ruta por carretera.');
    if(data.waypoints!==undefined&&(!Array.isArray(data.waypoints)||data.waypoints.length!==2))throw failure('Respuesta de carretera incompleta.');
@@ -215,7 +216,7 @@ export function createRoadProvider({fetchImpl=globalThis.fetch,baseUrl='https://
    for(let start=0;start<points.length-1;start+=49){
     const part=points.slice(start,start+50);
     if(part.every(p=>pointKey(p)===pointKey(part[0]))){for(let i=1;i<part.length;i++)legs.push({km:0,minutes:0});coordinates.push(...(coordinates.length?part.slice(1):part));continue;}
-    const data=await request('/route/v1/driving/'+part.map(p=>p[1]+','+p[0]).join(';')+'?overview=full&geometries=geojson&steps=false&continue_straight=false&radiuses='+part.map(()=>snapRadiusMetres).join(';'),signal,data=>data.code==='Ok'&&!(data.waypoints?.some(snappedAway)));check(signal);
+    const data=await request('/route/v1/driving/'+part.map(p=>p[1]+','+p[0]).join(';')+'?overview=full&geometries=geojson&steps=false&continue_straight=false&radiuses='+part.map(()=>snapRadiusMetres).join(';'),signal,routeResponseAccepted);check(signal);
     if(data.code==='NoRoute')return null;
     if(data.code==='NoSegment')throw failure('No se pudo localizar una parada en la carretera; el itinerario no está completo.');
     if(data.code!=='Ok')throw failure('El servicio no confirmó el itinerario por carretera.');

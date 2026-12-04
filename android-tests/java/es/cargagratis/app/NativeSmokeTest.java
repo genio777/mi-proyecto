@@ -7,13 +7,20 @@ import static org.junit.Assert.fail;
 
 import android.content.Context;
 import android.accessibilityservice.AccessibilityService;
+import android.accessibilityservice.AccessibilityServiceInfo;
+import android.app.UiAutomation;
+import android.os.ParcelFileDescriptor;
 import android.os.SystemClock;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.view.accessibility.AccessibilityWindowInfo;
 import android.webkit.WebView;
 import androidx.test.core.app.ActivityScenario;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 import androidx.test.platform.app.InstrumentationRegistry;
 import java.io.File;
 import java.io.FileInputStream;
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
@@ -279,10 +286,54 @@ public class NativeSmokeTest {
         return null;
     }
 
-    private void closeShareChooser() {
-        // The resolver is a system overlay and may not be the active accessibility root.
-        // Android logs and the returning WebView state are more reliable than package probing.
-        assertTrue("No se pudo cerrar el selector nativo de compartir",
-            InstrumentationRegistry.getInstrumentation().getUiAutomation().performGlobalAction(AccessibilityService.GLOBAL_ACTION_BACK));
+    private void closeShareChooser() throws Exception {
+        UiAutomation automation = InstrumentationRegistry.getInstrumentation().getUiAutomation();
+        AccessibilityServiceInfo service = automation.getServiceInfo();
+        int originalFlags = service.flags;
+        service.flags |= AccessibilityServiceInfo.FLAG_RETRIEVE_INTERACTIVE_WINDOWS;
+        automation.setServiceInfo(service);
+        long deadline = SystemClock.elapsedRealtime() + 15000;
+        String lastWindows = "sin ventanas", foreground = "sin actividad";
+        try {
+            do {
+                boolean chooser = false;
+                StringBuilder windows = new StringBuilder();
+                for (AccessibilityWindowInfo window : automation.getWindows()) {
+                    AccessibilityNodeInfo root = window.getRoot();
+                    if (root == null) continue;
+                    String pkg = String.valueOf(root.getPackageName());
+                    if (windows.length() < 500) windows.append(pkg).append(":focused=").append(window.isFocused()).append(';');
+                    chooser |= root.isVisibleToUser() && window.isFocused() && (pkg.equals("com.android.intentresolver") || pkg.equals("com.google.android.intentresolver"));
+                    root.recycle();
+                }
+                lastWindows = windows.toString();
+                if (!chooser) foreground = foregroundActivity(automation);
+                chooser |= foreground.matches(".*\\bcom\\.(?:android|google\\.android)\\.intentresolver/[A-Za-z0-9_.$]*ChooserActivity(?:Launcher)?\\b.*");
+                if (chooser) {
+                    System.out.println("Selector real antes de Atrás: " + lastWindows + " " + foreground);
+                    assertTrue("No se pudo cerrar el selector nativo de compartir", automation.performGlobalAction(AccessibilityService.GLOBAL_ACTION_BACK));
+                    return;
+                }
+                SystemClock.sleep(200);
+            } while (SystemClock.elapsedRealtime() < deadline);
+            fail("No se observó un selector de compartir en primer plano; no se pulsa Atrás. Ventanas: " + lastWindows + "; actividad: " + foreground);
+        } finally {
+            service.flags = originalFlags;
+            automation.setServiceInfo(service);
+        }
+    }
+
+    private String foregroundActivity(UiAutomation automation) throws Exception {
+        String fallback = "sin actividad reanudada", line;
+        int characters = 0;
+        try (BufferedReader reader = new BufferedReader(new InputStreamReader(new ParcelFileDescriptor.AutoCloseInputStream(automation.executeShellCommand("dumpsys activity activities")), StandardCharsets.UTF_8))) {
+            while ((line = reader.readLine()) != null && characters < 131072) {
+                characters += line.length();
+                String bounded = line.trim().substring(0, Math.min(400, line.trim().length()));
+                if (line.contains("topResumedActivity")) return bounded;
+                if (line.contains("mResumedActivity")) fallback = bounded;
+            }
+        }
+        return fallback;
     }
 }

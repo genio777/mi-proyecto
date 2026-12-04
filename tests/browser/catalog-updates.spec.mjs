@@ -1,5 +1,5 @@
 import {test as base,expect} from '@playwright/test';
-import {routeResponse} from './helpers/osrm.mjs';
+import {routeResponse,publicRoadEndpoints} from './helpers/osrm.mjs';
 
 // Synthetic publications exercise update behavior. They never enter production data.
 const station=(id,name)=>({id,name,city:'Fixture Madrid',country:'ES',lat:40.4,lng:-3.7,power:22,connector:'Tipo2',connectors:[{type:'Tipo2',powerKw:22}],price:null,source:'Synthetic browser fixture',verified:'No verificada',availability:'Desconocida'});
@@ -78,7 +78,7 @@ test('a publication arriving during a route calculation is applied only after ca
   const request=++requests;if(request===2)await nationalGate.promise;
   try{await json(route,publication(request===1?1:2));}catch{/* The test may close an aborted request. */}
  });
- await page.route('https://router.project-osrm.org/**',async route=>{
+ await page.route(publicRoadEndpoints,async route=>{
   roadStarted=true;await roadGate.promise;
   try{await json(route,routeResponse(route.request().url()));}catch{/* Cancellation can close this response first. */}
  });

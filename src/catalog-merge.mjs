@@ -5,7 +5,7 @@ export function sameCatalogData(first,second){
   const [a,b]=pending.pop();if(a===b)continue;
   if(a===null||b===null||typeof a!=='object'||typeof b!=='object'||Array.isArray(a)!==Array.isArray(b))return false;
   const keys=Object.keys(a);if(keys.length!==Object.keys(b).length)return false;
-  for(const key of keys){if(!Object.hasOwn(b,key))return false;pending.push([a[key],b[key]]);}
+  for(const key of keys){if(!Object.prototype.hasOwnProperty.call(b,key))return false;pending.push([a[key],b[key]]);}
  }
  return true;
 }

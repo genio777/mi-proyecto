@@ -1,5 +1,5 @@
 import {test as base,expect} from '@playwright/test';
-import {routeResponse} from './helpers/osrm.mjs';
+import {routeResponse,publicRoadEndpoints} from './helpers/osrm.mjs';
 
 // These records and road responses are synthetic browser fixtures, never app data.
 const stations=[
@@ -22,7 +22,7 @@ const test=base.extend({
   await page.route('**/data/chargers-spain.json*',route=>json(route,{updated:'2026-11-14T00:00:00Z',chargers:stations}));
   await page.route('**/data/operator-tariffs.json*',route=>json(route,{updated:'2026-11-14T00:00:00Z',operators:[]}));
   await page.route('**/data/international/index.json*',route=>json(route,{schemaVersion:1,countries:[]}));
-  await page.route('https://router.project-osrm.org/**',route=>json(route,routeResponse(route.request().url())));
+  await page.route(publicRoadEndpoints,route=>json(route,routeResponse(route.request().url())));
   await page.route('**/tile.openstreetmap.org/**',route=>route.fulfill({contentType:'image/png',
    body:Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=','base64')}));
   await page.goto('/');

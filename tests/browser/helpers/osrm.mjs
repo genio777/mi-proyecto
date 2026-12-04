@@ -1,4 +1,7 @@
 // Synthetic, internally consistent road responses for browser behavior tests.
+// Cover both configured public accesses so fixture tests never contact a live
+// road service after the default access changes or a request fails over.
+export const publicRoadEndpoints = /^https:\/\/(?:router\.project-osrm\.org|routing\.openstreetmap\.de\/routed-car)\//;
 const metresBetween = (a, b) => Math.hypot((b[0] - a[0]) * 73, (b[1] - a[1]) * 111) * 1000;
 const snapped = location => ({ location, distance: 0 });
 

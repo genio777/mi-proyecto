@@ -74,17 +74,32 @@ jobs:
           printf '%s  %s\n' "$EXPECTED_SHA256" "$APK_NAME" > delivery/SHA256SUMS.txt
           python3 - <<'PY'
           import os
+          import json
+          import zipfile
           from pathlib import Path
           version = os.environ['VERSION']
           repo = os.environ['GH_REPO']
           run = os.environ['SOURCE_RUN_ID']
           sha = os.environ['SOURCE_SHA']
           digest = os.environ['EXPECTED_SHA256']
+          with zipfile.ZipFile('original/app-debug.apk') as apk:
+              config = json.loads(apk.read('assets/capacitor.config.json'))
+          major, minor, patch = map(int, version.split('.'))
+          version_code = major * 10000 + minor * 100 + patch
+          parallel_id = f'es.cargagratis.app.pruebas.v{version_code}'
+          if config.get('appId') == parallel_id:
+              install_note = f'''Se instala como **CargaGratis Jpaz Pruebas {version}**, con una identidad independiente de la aplicación anterior. No necesitas desinstalarla: su instalación y sus datos permanecen intactos. La nueva copia tiene almacenamiento separado; los favoritos y ajustes anteriores no se transfieren automáticamente. Puedes exportar una copia JSON desde Seguridad en la anterior e importarla en la nueva, revisando el resumen antes de restaurar.'''
+          elif config.get('appId') == 'es.cargagratis.app':
+              install_note = '''Antes de instalar sobre una versión anterior, exporta tu copia JSON desde Seguridad si esa versión ofrece la opción. Si Android indica un conflicto de firma, conserva la instalación anterior y usa la web; no borres datos sin una copia.'''
+          else:
+              raise ValueError('Identificador de APK no reconocido para esta descarga')
           Path('release-notes.md').write_text(f'''Versión de prueba para Android: **{version}**. Descarga el archivo **CargaGratis-Jpaz-{version}-pruebas.apk** adjunto y ábrelo desde tu móvil Android.
 
           Incluye actualización de catálogos desde Seguridad → Actualizar catálogos, copia/restauración de ajustes personales y el planificador con hasta tres destinos. La versión estable OPI permanece intacta.
 
-          Antes de instalar sobre una versión anterior, exporta tu copia JSON desde Seguridad si esa versión ofrece la opción. Si Android indica un conflicto de firma, conserva la instalación anterior y usa la web; no borres datos sin una copia. Se conserva la firma del artefacto original, sin recompilar. Esta descarga utiliza la firma de depuración existente, sin una nueva clave permanente.
+          {install_note}
+
+          «Actualizar catálogos» descarga datos públicos; las correcciones del código requieren instalar el nuevo APK. Se conserva la firma del artefacto original, sin recompilar. Esta descarga utiliza la firma de depuración existente, sin una nueva clave permanente.
 
           Web para probar sin instalar: https://genio777.github.io/mi-proyecto/
 

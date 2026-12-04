@@ -1,6 +1,6 @@
 import { test as base, expect } from '@playwright/test';
 import { writeFile } from 'node:fs/promises';
-import { routeResponse } from './helpers/osrm.mjs';
+import { publicRoadEndpoints, routeResponse } from './helpers/osrm.mjs';
 
 // A synthetic corridor with realistic connector powers. It never enters production data.
 const stations = Array.from({ length: 20 }, (_, index) => ({
@@ -26,6 +26,10 @@ const test = base.extend({
   page: async ({ page }, use) => {
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
+    // Every public service used below is intercepted explicitly. A missing
+    // fixture must fail locally instead of relying on a real provider failure.
+    await page.route('**/*', route => new URL(route.request().url()).hostname === '127.0.0.1'
+      ? route.continue() : route.abort('internetdisconnected'));
     await page.route('**/data/chargers-spain.json*', route => json(route, { updated: '2026-11-13T12:00:00Z', chargers: stations }));
     await page.route('**/data/operator-tariffs.json*', route => json(route, { updated: '2026-11-13T12:00:00Z', operators: [] }));
     await page.route('**/data/international/index.json*', route => json(route, { schemaVersion: 1, countries: [] }));
@@ -51,7 +55,7 @@ async function enterTrip(page, destinations = ['50, 2.3', '51.2, 2.3', '52.4, 2.
 
 test('three destinations with charging finish within the road request budget', async ({ page }, testInfo) => {
   const requests = [];
-  await page.route('https://router.project-osrm.org/**', route => {
+  await page.route(publicRoadEndpoints, route => {
     requests.push(new URL(route.request().url()));
     return json(route, routeResponse(route.request().url()));
   });
@@ -80,7 +84,7 @@ test('three destinations with charging finish within the road request budget', a
 test('cancel releases a pending road request and its late reply cannot overwrite a new trip', async ({ page }) => {
   const captured = deferred(), release = deferred(), delivered = deferred();
   let first = true;
-  await page.route('https://router.project-osrm.org/**', async route => {
+  await page.route(publicRoadEndpoints, async route => {
     if (first) {
       first = false; captured.resolve(); await release.promise;
       try { await json(route, routeResponse(route.request().url())); } catch { /* Client already cancelled this response. */ }
@@ -117,7 +121,7 @@ test('changing trip inputs cancels a pending catalog and discards its late stati
     try { await json(route, { country: 'RU', chargers: [lateStation] }); } catch { /* Client already cancelled this response. */ }
     delivered.resolve();
   });
-  await page.route('https://router.project-osrm.org/**', route => json(route, routeResponse(route.request().url())));
+  await page.route(publicRoadEndpoints, route => json(route, routeResponse(route.request().url())));
   await page.reload();
   await enterTrip(page, ['55.95, 37.6']);
   await page.getByLabel('Origen', { exact: true }).fill('55.75, 37.6');
@@ -133,35 +137,72 @@ test('changing trip inputs cancels a pending catalog and discards its late stati
 });
 
 test('the complete calculation stops at 45 seconds using virtual time', async ({ page }) => {
-  const capturedFirst = deferred(), capturedSecond = deferred(), releaseFirst = deferred(), releaseSecond = deferred();
-  let requests = 0;
-  await page.route('https://router.project-osrm.org/**', async route => {
-    const number = ++requests;
-    if (number === 1) { capturedFirst.resolve(); await releaseFirst.promise; }
-    if (number === 2) { capturedSecond.resolve(); await releaseSecond.promise; }
-    try { await json(route, routeResponse(route.request().url())); } catch { /* The deadline cancels an in-flight response. */ }
+  const captured = Array.from({ length: 4 }, deferred), release = Array.from({ length: 4 }, deferred), delivered = Array.from({ length: 4 }, deferred);
+  const queries = [];let roadRequests = 0;
+  await page.route('**/geocoding-config.json', route => json(route, { photonEndpoint: 'https://photon.performance.example/api/' }));
+  await page.route('https://photon.performance.example/api/**', async route => {
+    const index = queries.length;
+    queries.push(new URL(route.request().url()));
+    if (index >= captured.length) throw Error('Unexpected fifth address lookup');
+    captured[index].resolve();await release[index].promise;
+    try { await json(route, { features: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [2.3, 48.8 + index * 0.1] }, properties: { countrycode: 'FR' } }] }); }
+    catch { /* The complete-calculation deadline cancels the last lookup. */ }
+    delivered[index].resolve();
+  });
+  await page.route(publicRoadEndpoints, route => {
+    roadRequests++;
+    return json(route, routeResponse(route.request().url()));
   });
   await page.clock.install();
-  await enterTrip(page, ['48.9, 2.3', '49, 2.3', '49.1, 2.3']);
-  await calculation(page).click();
-  await waitForGate(capturedFirst);
-  await page.clock.fastForward(20_000);
-  await expect(page.getByLabel('Tiempo transcurrido', { exact: true })).toContainText(/20\s*s/);
-  releaseFirst.resolve();
-  await waitForGate(capturedSecond);
-  await page.clock.fastForward(25_100);
+  await enterTrip(page, ['Deadline first, Francia', 'Deadline second, Francia', 'Deadline third, Francia']);
+  await page.getByLabel('Origen', { exact: true }).fill('Deadline origin, Francia');
+  // Capture the same browser clock turn as the click. Absolute checkpoints
+  // avoid counting test-driver overhead as part of the virtual waiting time.
+  const startedAt = await calculation(page).evaluate(button => { const now = Date.now();button.click();return now; });
+  const advanceTo = async elapsed => {
+    const remaining = startedAt + elapsed - await page.evaluate(() => Date.now());
+    expect(remaining, 'the checkpoint must still be ahead of the browser clock').toBeGreaterThan(0);
+    await page.clock.fastForward(remaining);
+  };
+  for (let index = 0; index < 3; index++) {
+    await waitForGate(captured[index]);
+    await advanceTo((index + 1) * 13_000);
+    await expect(cancel(page)).toBeVisible();
+    release[index].resolve();
+  }
+  await waitForGate(captured[3]);
+  expect(queries).toHaveLength(4);
+  expect(queries.every(url => url.searchParams.get('countrycode') === 'FR')).toBe(true);
+  expect(roadRequests).toBe(0, 'all four addresses precede baseline routing');
+  await advanceTo(44_000);
+  await expect(cancel(page)).toBeVisible();
+  await expect(calculation(page)).toHaveCount(0);
+  await advanceTo(45_100);
   await expect(calculation(page)).toBeEnabled({ timeout: 2000 });
   await expect(page.locator('.routeResult')).toContainText(/45 segundos|tiempo máximo/i);
   await expect(page.getByLabel('Resumen visual del viaje', { exact: true })).toHaveCount(0);
   await expect(cancel(page)).toHaveCount(0);
-  releaseSecond.resolve();
+  release[3].resolve();await delivered[3].promise;await nextPaints(page);
+  await expect(page.getByLabel('Resumen visual del viaje', { exact: true })).toHaveCount(0);
+  expect(roadRequests).toBe(0, 'a late geocoder reply must not start routing after cancellation');
 });
 
 for (const kilometres of [100, 500]) {
   test('searching a ' + kilometres + ' km route uses a ' + kilometres * 0.04 + ' second budget', async ({ page }) => {
     const baselineCaptured = deferred(), releaseBaseline = deferred(), matrixCaptured = deferred(), releaseMatrix = deferred();
+    const countryCaptured = deferred(), releaseCountry = deferred();
     let firstBaseline = true;
-    await page.route('https://router.project-osrm.org/**', async route => {
+    if (kilometres === 500) {
+      const countryStation = { ...stations[0], id: 'ocm-global-FR-search-budget', sourceUrl: 'https://example.org/fixture/search-budget',
+        dataProvider: { name: 'Synthetic fixture', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/' } };
+      await page.route('**/data/international/index.json*', route => json(route, { schemaVersion: 1,
+        countries: [{ code: 'FR', file: 'FR.json', count: 1, bbox: [2, 48, 3, 54] }] }));
+      await page.route('**/data/international/FR.json', async route => {
+        countryCaptured.resolve();await releaseCountry.promise;
+        try { await json(route, { country: 'FR', chargers: [countryStation] }); } catch { /* Cancellation may release this request. */ }
+      });
+    }
+    await page.route(publicRoadEndpoints, async route => {
       const url = new URL(route.request().url());
       if (url.pathname.includes('/table/')) {
         matrixCaptured.resolve(); await releaseMatrix.promise;
@@ -175,21 +216,30 @@ for (const kilometres of [100, 500]) {
     await enterTrip(page, [(48.8 + kilometres / 111) + ', 2.3']);
     await calculation(page).click();
     if (kilometres === 100) {
-      // Preparation is separate: ten seconds finding the base road must not
+      // Preparation is separate: six seconds finding the base road must not
       // consume the four-second search allowance once distance becomes known.
       await waitForGate(baselineCaptured);
-      await page.clock.fastForward(10_000);
+      await page.clock.fastForward(6000);
       await expect(cancel(page)).toBeVisible();
       releaseBaseline.resolve();
     }
-    await waitForGate(matrixCaptured);
+    await waitForGate(kilometres === 500 ? countryCaptured : matrixCaptured);
     const budget = page.getByLabel('Presupuesto de búsqueda', { exact: true });
     await expect(budget).toContainText(kilometres + ' km');
     await expect(budget).toContainText('Límite de búsqueda: ' + kilometres * 0.04 + ' s');
     await page.clock.fastForward(kilometres === 100 ? 2000 : 5000);
     await expect(cancel(page)).toBeVisible();
     await expect(calculation(page)).toHaveCount(0);
-    await page.clock.fastForward(kilometres === 100 ? 2100 : 15_500);
+    if (kilometres === 500) {
+      // The 20-second search spans data loading and road work. Keep each
+      // individual response below its own 15-second/8-second service timeout.
+      await page.clock.fastForward(8000); // Country publication arrives at 13 s.
+      releaseCountry.resolve();await waitForGate(matrixCaptured);
+      await page.clock.fastForward(6000); // Still searching at 19 s.
+      await expect(cancel(page)).toBeVisible();
+      await expect(calculation(page)).toHaveCount(0);
+    }
+    await page.clock.fastForward(kilometres === 100 ? 2100 : 1100);
     await expect(calculation(page)).toBeEnabled({ timeout: 2000 });
     await expect(page.locator('.routeResult')).toContainText('límite de búsqueda de ' + kilometres * 0.04 + ' segundos');
     await expect(page.getByLabel('Resumen visual del viaje', { exact: true })).toHaveCount(0);
@@ -199,7 +249,7 @@ for (const kilometres of [100, 500]) {
 
 test('a 100 km trip with three destinations and charging completes with one shared matrix', async ({ page }) => {
   const requests = [];
-  await page.route('https://router.project-osrm.org/**', route => {
+  await page.route(publicRoadEndpoints, route => {
     requests.push(new URL(route.request().url()));
     return json(route, routeResponse(route.request().url()));
   });

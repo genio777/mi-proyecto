@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-04T10:24:02.052Z",
+  "generatedAt": "2026-12-04T13:33:05.348Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26535,
+  "stationsWithUnknownPrice": 26542,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26535,
+  "catalogStations": 26542,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5877,
+      "total": 5881,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5877,
+      "unknownPrices": 5881,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5546,
+      "total": 5547,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5546,
+      "unknownPrices": 5547,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 249,
+      "total": 250,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 249,
+      "unknownPrices": 250,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -392,15 +392,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "AYUNTAMIENTO DE FELANITX",
-      "total": 26,
+      "operator": "Charging Together Norte SL",
+      "total": 27,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 26,
+      "unknownPrices": 27,
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Charging Together Norte SL",
+      "operator": "AYUNTAMIENTO DE FELANITX",
       "total": 26,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1385,13 +1385,13 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5877,
+      "stationsToVerify": 5881,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5546,
+      "stationsToVerify": 5547,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 249,
+      "stationsToVerify": 250,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -2626,6 +2626,26 @@
       ]
     },
     {
+      "id": "reve:d58e7b83-6596-4dad-97f9-2c3cf9ec9f63",
+      "operator": "ENDESA X WAY, S.L.",
+      "name": "62002061250005",
+      "city": "Agüimes",
+      "province": "35",
+      "address": "C. los Olivos, 10, 35118 Agüimes, Las",
+      "connector": "Tipo2, CCS, CHAdeMO",
+      "powerKw": 50,
+      "latitude": 27.859574,
+      "longitude": -15.408679,
+      "priceStatus": "UNKNOWN_NOT_FREE",
+      "checksRequired": [
+        "current_station_tariff",
+        "connector_identity",
+        "taxes_and_session_fees",
+        "public_access",
+        "verification_date_and_source"
+      ]
+    },
+    {
       "id": "reve:ac95dffc-4fee-4503-aa26-5d5ea5313642",
       "operator": "ENDESA X WAY, S.L.",
       "name": "C6E15BCC22FFNSQXPK",
@@ -3484,33 +3504,13 @@
         "public_access",
         "verification_date_and_source"
       ]
-    },
-    {
-      "id": "reve:23f61021-cafa-474c-9d56-e7c93c5a8cf5",
-      "operator": "ENDESA X WAY, S.L.",
-      "name": "21XP22T3KK4AM00277",
-      "city": "Albarracín",
-      "province": "44",
-      "address": "44126 Albarracín, Teruel, Spain",
-      "connector": "Tipo2",
-      "powerKw": 22,
-      "latitude": 40.409311,
-      "longitude": -1.436621,
-      "priceStatus": "UNKNOWN_NOT_FREE",
-      "checksRequired": [
-        "current_station_tariff",
-        "connector_identity",
-        "taxes_and_session_fees",
-        "public_access",
-        "verification_date_and_source"
-      ]
     }
   ],
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26535,
-    "remainingOutsideQueue": 26435,
+    "totalUnknown": 26542,
+    "remainingOutsideQueue": 26442,
     "operatorsInQueue": 1
   }
 }

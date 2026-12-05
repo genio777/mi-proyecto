@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-04T23:55:32.183Z",
+  "generatedAt": "2026-12-05T06:46:27.833Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26548,
+  "stationsWithUnknownPrice": 26557,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26548,
+  "catalogStations": 26557,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5882,
+      "total": 5885,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5882,
+      "unknownPrices": 5885,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5547,
+      "total": 5548,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5547,
+      "unknownPrices": 5548,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1093,
+      "total": 1094,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1093,
+      "unknownPrices": 1094,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -49,18 +49,18 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 752,
+      "total": 754,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 752,
+      "unknownPrices": 754,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "total": 591,
+      "total": 592,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 591,
+      "unknownPrices": 592,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -369,10 +369,10 @@
     },
     {
       "operator": "The F Charging Espana S.L.U.",
-      "total": 40,
+      "total": 41,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 40,
+      "unknownPrices": 41,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,13 +1385,13 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5882,
+      "stationsToVerify": 5885,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5547,
+      "stationsToVerify": 5548,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1093,
+      "stationsToVerify": 1094,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1415,13 +1415,13 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 752,
+      "stationsToVerify": 754,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "stationsToVerify": 591,
+      "stationsToVerify": 592,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26548,
-    "remainingOutsideQueue": 26448,
+    "totalUnknown": 26557,
+    "remainingOutsideQueue": 26457,
     "operatorsInQueue": 1
   }
 }

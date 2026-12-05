@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-05T15:58:52.336Z",
+  "generatedAt": "2026-12-05T22:41:09.773Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26563,
+  "stationsWithUnknownPrice": 26568,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26563,
+  "catalogStations": 26568,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5889,
+      "total": 5890,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5889,
+      "unknownPrices": 5890,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1095,
+      "total": 1096,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1095,
+      "unknownPrices": 1096,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -73,10 +73,10 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "total": 573,
+      "total": 574,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 573,
+      "unknownPrices": 574,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 250,
+      "total": 251,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 250,
+      "unknownPrices": 251,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -384,15 +384,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "PLENOIL CANARIAS, S.L.U.",
-      "total": 28,
+      "operator": "Charging Together Norte SL",
+      "total": 29,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 28,
+      "unknownPrices": 29,
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Charging Together Norte SL",
+      "operator": "PLENOIL CANARIAS, S.L.U.",
       "total": 28,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5889,
+      "stationsToVerify": 5890,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1095,
+      "stationsToVerify": 1096,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1433,7 +1433,7 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "stationsToVerify": 573,
+      "stationsToVerify": 574,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 250,
+      "stationsToVerify": 251,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26563,
-    "remainingOutsideQueue": 26463,
+    "totalUnknown": 26568,
+    "remainingOutsideQueue": 26468,
     "operatorsInQueue": 1
   }
 }

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T22:41:09.773Z",
+  "generatedAt": "2026-12-06T03:31:08.112Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26568,
+  "stationsWithUnknownPrice": 26571,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26568,
+  "catalogStations": 26571,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -377,10 +377,10 @@
     },
     {
       "operator": "ELECSUM FOTOVOLTAICA, S.L.U.",
-      "total": 31,
+      "total": 32,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 31,
+      "unknownPrices": 32,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -528,6 +528,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "AENA S.M.E., S.A.",
+      "total": 10,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 10,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "COSTCO WHOLESALE SPAIN SLU",
       "total": 9,
       "verifiedPrices": 0,
@@ -553,14 +561,6 @@
     },
     {
       "operator": "AJUNTAMENT DE BUNYOLA",
-      "total": 8,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 8,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "AENA S.M.E., S.A.",
       "total": 8,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26568,
-    "remainingOutsideQueue": 26468,
+    "totalUnknown": 26571,
+    "remainingOutsideQueue": 26471,
     "operatorsInQueue": 1
   }
 }

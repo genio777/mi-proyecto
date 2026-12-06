@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T12:36:39.730Z",
+  "generatedAt": "2026-12-06T20:56:12.515Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26295,
+  "stationsWithUnknownPrice": 26299,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26295,
+  "catalogStations": 26299,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -17,10 +17,10 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5520,
+      "total": 5521,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5520,
+      "unknownPrices": 5521,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1075,
+      "total": 1076,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1075,
+      "unknownPrices": 1076,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 251,
+      "total": 252,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 251,
+      "unknownPrices": 252,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -385,10 +385,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 29,
+      "total": 30,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 29,
+      "unknownPrices": 30,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1391,7 +1391,7 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5520,
+      "stationsToVerify": 5521,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1075,
+      "stationsToVerify": 1076,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 251,
+      "stationsToVerify": 252,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1512,7 +1512,7 @@
       "city": "A Coruña",
       "province": "15",
       "address": "SABA Pza Pontevedra - Rúa Juana de Vega, 7,",
-      "connector": "CCS, CHAdeMO, Tipo2",
+      "connector": "CHAdeMO, CCS, Tipo2",
       "powerKw": 50,
       "latitude": 43.36638,
       "longitude": -8.405551,
@@ -2012,7 +2012,7 @@
       "city": "Adeje",
       "province": "38",
       "address": "Av. de la Galga, 2, 38678 Callao Salvaje,",
-      "connector": "CCS, CHAdeMO, Tipo2",
+      "connector": "Tipo2, CHAdeMO, CCS",
       "powerKw": 50,
       "latitude": 28.12627,
       "longitude": -16.773736,
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26295,
-    "remainingOutsideQueue": 26195,
+    "totalUnknown": 26299,
+    "remainingOutsideQueue": 26199,
     "operatorsInQueue": 1
   }
 }

@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-06T20:56:12.515Z",
+  "generatedAt": "2026-12-07T02:21:32.002Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26299,
+  "stationsWithUnknownPrice": 26303,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26299,
+  "catalogStations": 26303,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5854,
+      "total": 5855,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5854,
+      "unknownPrices": 5855,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -41,18 +41,18 @@
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1063,
+      "total": 1064,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1063,
+      "unknownPrices": 1064,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 698,
+      "total": 699,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 698,
+      "unknownPrices": 699,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 252,
+      "total": 253,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 252,
+      "unknownPrices": 253,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5854,
+      "stationsToVerify": 5855,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1409,13 +1409,13 @@
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1063,
+      "stationsToVerify": 1064,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 698,
+      "stationsToVerify": 699,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 252,
+      "stationsToVerify": 253,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26299,
-    "remainingOutsideQueue": 26199,
+    "totalUnknown": 26303,
+    "remainingOutsideQueue": 26203,
     "operatorsInQueue": 1
   }
 }

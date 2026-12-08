@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T12:25:51.944Z",
+  "generatedAt": "2026-12-08T23:43:50.505Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26318,
+  "stationsWithUnknownPrice": 26323,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26318,
+  "catalogStations": 26323,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -33,26 +33,26 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1077,
+      "total": 1079,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1077,
+      "unknownPrices": 1079,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1064,
+      "total": 1065,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1064,
+      "unknownPrices": 1065,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 701,
+      "total": 702,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 701,
+      "unknownPrices": 702,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -385,10 +385,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 30,
+      "total": 31,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 30,
+      "unknownPrices": 31,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1403,19 +1403,19 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1077,
+      "stationsToVerify": 1079,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1064,
+      "stationsToVerify": 1065,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 701,
+      "stationsToVerify": 702,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26318,
-    "remainingOutsideQueue": 26218,
+    "totalUnknown": 26323,
+    "remainingOutsideQueue": 26223,
     "operatorsInQueue": 1
   }
 }

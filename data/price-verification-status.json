@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T11:57:36.842Z",
+  "generatedAt": "2026-12-08T01:45:59.448Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26306,
+  "stationsWithUnknownPrice": 26309,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26306,
+  "catalogStations": 26309,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -49,10 +49,10 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 699,
+      "total": 700,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 699,
+      "unknownPrices": 700,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 253,
+      "total": 254,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 253,
+      "unknownPrices": 254,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -217,10 +217,10 @@
     },
     {
       "operator": "MOEVE COMMERCIAL, SAU",
-      "total": 128,
+      "total": 129,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 128,
+      "unknownPrices": 129,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1415,7 +1415,7 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 699,
+      "stationsToVerify": 700,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 253,
+      "stationsToVerify": 254,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26306,
-    "remainingOutsideQueue": 26206,
+    "totalUnknown": 26309,
+    "remainingOutsideQueue": 26209,
     "operatorsInQueue": 1
   }
 }

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T23:43:50.505Z",
+  "generatedAt": "2026-12-09T08:00:46.629Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26323,
+  "stationsWithUnknownPrice": 26326,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26323,
+  "catalogStations": 26326,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1079,
+      "total": 1080,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1079,
+      "unknownPrices": 1080,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -249,10 +249,10 @@
     },
     {
       "operator": "IONITY GmbH Sucursal en España",
-      "total": 90,
+      "total": 91,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 90,
+      "unknownPrices": 91,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -385,10 +385,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 31,
+      "total": 32,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 31,
+      "unknownPrices": 32,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1079,
+      "stationsToVerify": 1080,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26323,
-    "remainingOutsideQueue": 26223,
+    "totalUnknown": 26326,
+    "remainingOutsideQueue": 26226,
     "operatorsInQueue": 1
   }
 }

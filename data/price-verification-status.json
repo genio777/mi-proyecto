@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-09T08:00:46.629Z",
+  "generatedAt": "2026-12-09T23:23:00.288Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26326,
+  "stationsWithUnknownPrice": 26329,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26326,
+  "catalogStations": 26329,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5858,
+      "total": 5859,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5858,
+      "unknownPrices": 5859,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1080,
+      "total": 1081,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1080,
+      "unknownPrices": 1081,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -65,10 +65,10 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "total": 574,
+      "total": 575,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 574,
+      "unknownPrices": 575,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5858,
+      "stationsToVerify": 5859,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1080,
+      "stationsToVerify": 1081,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1427,7 +1427,7 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "stationsToVerify": 574,
+      "stationsToVerify": 575,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26326,
-    "remainingOutsideQueue": 26226,
+    "totalUnknown": 26329,
+    "remainingOutsideQueue": 26229,
     "operatorsInQueue": 1
   }
 }

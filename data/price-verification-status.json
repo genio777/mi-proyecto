@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T23:23:00.288Z",
+  "generatedAt": "2026-12-10T11:29:19.942Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26329,
+  "stationsWithUnknownPrice": 26332,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26329,
+  "catalogStations": 26332,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -17,10 +17,10 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5527,
+      "total": 5528,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5527,
+      "unknownPrices": 5528,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -89,18 +89,18 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 528,
+      "total": 529,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 528,
+      "unknownPrices": 529,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 515,
+      "total": 516,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 515,
+      "unknownPrices": 516,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1391,7 +1391,7 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5527,
+      "stationsToVerify": 5528,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1445,13 +1445,13 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 528,
+      "stationsToVerify": 529,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 515,
+      "stationsToVerify": 516,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -2772,7 +2772,7 @@
       "city": "Alacant",
       "province": "03",
       "address": "Avinguda Novelda, 216, 03011 Alacant,",
-      "connector": "Tipo2, CHAdeMO, CCS",
+      "connector": "Tipo2, CCS, CHAdeMO",
       "powerKw": 50,
       "latitude": 38.376415,
       "longitude": -0.498848,
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26329,
-    "remainingOutsideQueue": 26229,
+    "totalUnknown": 26332,
+    "remainingOutsideQueue": 26232,
     "operatorsInQueue": 1
   }
 }

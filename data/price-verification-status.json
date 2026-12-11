@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-10T11:29:19.942Z",
+  "generatedAt": "2026-12-11T04:41:12.490Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26332,
+  "stationsWithUnknownPrice": 26337,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26332,
+  "catalogStations": 26337,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5859,
+      "total": 5860,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5859,
+      "unknownPrices": 5860,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1081,
+      "total": 1082,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1081,
+      "unknownPrices": 1082,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -65,10 +65,10 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "total": 575,
+      "total": 576,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 575,
+      "unknownPrices": 576,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -80,7 +80,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ELECTROMAPS SL",
+      "operator": "ERANOVUM E-MOBILITY, S.L.",
       "total": 530,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -88,11 +88,11 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 529,
+      "operator": "ELECTROMAPS SL",
+      "total": 530,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 529,
+      "unknownPrices": 530,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 254,
+      "total": 255,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 254,
+      "unknownPrices": 255,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5859,
+      "stationsToVerify": 5860,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1081,
+      "stationsToVerify": 1082,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1427,7 +1427,7 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "stationsToVerify": 575,
+      "stationsToVerify": 576,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1438,14 +1438,14 @@
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
-      "operator": "ELECTROMAPS SL",
+      "operator": "ERANOVUM E-MOBILITY, S.L.",
       "stationsToVerify": 530,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
-      "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 529,
+      "operator": "ELECTROMAPS SL",
+      "stationsToVerify": 530,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 254,
+      "stationsToVerify": 255,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1532,7 +1532,7 @@
       "city": "A Coruña",
       "province": "15",
       "address": "Pr. Pontevedra, A Coruña, Spain",
-      "connector": "CCS, CHAdeMO, Tipo2",
+      "connector": "CHAdeMO, CCS, Tipo2",
       "powerKw": 50,
       "latitude": 43.367446,
       "longitude": -8.407915,
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26332,
-    "remainingOutsideQueue": 26232,
+    "totalUnknown": 26337,
+    "remainingOutsideQueue": 26237,
     "operatorsInQueue": 1
   }
 }

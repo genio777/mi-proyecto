@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T04:41:12.490Z",
+  "generatedAt": "2026-12-11T21:30:26.866Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26337,
+  "stationsWithUnknownPrice": 26363,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26337,
+  "catalogStations": 26363,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -17,10 +17,10 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5528,
+      "total": 5544,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5528,
+      "unknownPrices": 5544,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1082,
+      "total": 1083,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1082,
+      "unknownPrices": 1083,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 255,
+      "total": 262,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 255,
+      "unknownPrices": 262,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -225,10 +225,10 @@
     },
     {
       "operator": "Consejo Insular de la Energía de Gran Canaria",
-      "total": 105,
+      "total": 106,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 105,
+      "unknownPrices": 106,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -376,15 +376,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ELECSUM FOTOVOLTAICA, S.L.U.",
-      "total": 32,
+      "operator": "Charging Together Norte SL",
+      "total": 33,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 32,
+      "unknownPrices": 33,
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Charging Together Norte SL",
+      "operator": "ELECSUM FOTOVOLTAICA, S.L.U.",
       "total": 32,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1391,7 +1391,7 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5528,
+      "stationsToVerify": 5544,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1082,
+      "stationsToVerify": 1083,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 255,
+      "stationsToVerify": 262,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1672,7 +1672,7 @@
       "city": "A Espiñeira",
       "province": "27",
       "address": "Ortegal Oil SLU - Parque empresarial de",
-      "connector": "CHAdeMO, CCS, Tipo2",
+      "connector": "CCS, CHAdeMO, Tipo2",
       "powerKw": 50,
       "latitude": 43.539369,
       "longitude": -7.260409,
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26337,
-    "remainingOutsideQueue": 26237,
+    "totalUnknown": 26363,
+    "remainingOutsideQueue": 26263,
     "operatorsInQueue": 1
   }
 }

@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-11T21:30:26.866Z",
+  "generatedAt": "2026-12-12T11:28:01.879Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26363,
+  "stationsWithUnknownPrice": 26369,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26363,
+  "catalogStations": 26369,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5860,
+      "total": 5862,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5860,
+      "unknownPrices": 5862,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1083,
+      "total": 1084,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1083,
+      "unknownPrices": 1084,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -57,10 +57,10 @@
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "total": 591,
+      "total": 592,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 591,
+      "unknownPrices": 592,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -80,15 +80,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 530,
+      "operator": "ELECTROMAPS SL",
+      "total": 531,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 530,
+      "unknownPrices": 531,
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ELECTROMAPS SL",
+      "operator": "ERANOVUM E-MOBILITY, S.L.",
       "total": 530,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -377,10 +377,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 33,
+      "total": 34,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 33,
+      "unknownPrices": 34,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5860,
+      "stationsToVerify": 5862,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1083,
+      "stationsToVerify": 1084,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1421,7 +1421,7 @@
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "stationsToVerify": 591,
+      "stationsToVerify": 592,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1438,13 +1438,13 @@
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
-      "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 530,
+      "operator": "ELECTROMAPS SL",
+      "stationsToVerify": 531,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
-      "operator": "ELECTROMAPS SL",
+      "operator": "ERANOVUM E-MOBILITY, S.L.",
       "stationsToVerify": 530,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26363,
-    "remainingOutsideQueue": 26263,
+    "totalUnknown": 26369,
+    "remainingOutsideQueue": 26269,
     "operatorsInQueue": 1
   }
 }

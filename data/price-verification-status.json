@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-13T03:13:05.725Z",
+  "generatedAt": "2026-12-13T18:02:06.238Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26371,
+  "stationsWithUnknownPrice": 26372,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26371,
+  "catalogStations": 26372,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5863,
+      "total": 5864,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5863,
+      "unknownPrices": 5864,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5863,
+      "stationsToVerify": 5864,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26371,
-    "remainingOutsideQueue": 26271,
+    "totalUnknown": 26372,
+    "remainingOutsideQueue": 26272,
     "operatorsInQueue": 1
   }
 }

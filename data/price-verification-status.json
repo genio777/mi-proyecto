@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-13T18:02:06.238Z",
+  "generatedAt": "2026-12-14T07:48:10.499Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26372,
+  "stationsWithUnknownPrice": 26384,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26372,
+  "catalogStations": 26384,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5864,
+      "total": 5866,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5864,
+      "unknownPrices": 5866,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -25,18 +25,18 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3846,
+      "total": 3847,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3846,
+      "unknownPrices": 3847,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1084,
+      "total": 1086,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1084,
+      "unknownPrices": 1086,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -57,26 +57,26 @@
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "total": 592,
+      "total": 593,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 592,
+      "unknownPrices": 593,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "total": 576,
+      "total": 577,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 576,
+      "unknownPrices": 577,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "ACCIONA Recarga",
-      "total": 552,
+      "total": 553,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 552,
+      "unknownPrices": 553,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 516,
+      "total": 517,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 516,
+      "unknownPrices": 517,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -177,10 +177,10 @@
     },
     {
       "operator": "Tesla Spain SLU",
-      "total": 183,
+      "total": 184,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 183,
+      "unknownPrices": 184,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -377,10 +377,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 34,
+      "total": 36,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 34,
+      "unknownPrices": 36,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5864,
+      "stationsToVerify": 5866,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1397,13 +1397,13 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3846,
+      "stationsToVerify": 3847,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1084,
+      "stationsToVerify": 1086,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1421,19 +1421,19 @@
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "stationsToVerify": 592,
+      "stationsToVerify": 593,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "stationsToVerify": 576,
+      "stationsToVerify": 577,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "ACCIONA Recarga",
-      "stationsToVerify": 552,
+      "stationsToVerify": 553,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1451,7 +1451,7 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 516,
+      "stationsToVerify": 517,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26372,
-    "remainingOutsideQueue": 26272,
+    "totalUnknown": 26384,
+    "remainingOutsideQueue": 26284,
     "operatorsInQueue": 1
   }
 }

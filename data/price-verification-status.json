@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-14T07:48:10.499Z",
+  "generatedAt": "2026-12-15T04:08:12.054Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26384,
+  "stationsWithUnknownPrice": 26387,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26384,
+  "catalogStations": 26387,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5866,
+      "total": 5867,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5866,
+      "unknownPrices": 5867,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -41,10 +41,10 @@
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1066,
+      "total": 1067,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1066,
+      "unknownPrices": 1067,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -73,10 +73,10 @@
     },
     {
       "operator": "ACCIONA Recarga",
-      "total": 553,
+      "total": 554,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 553,
+      "unknownPrices": 554,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5866,
+      "stationsToVerify": 5867,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1409,7 +1409,7 @@
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1066,
+      "stationsToVerify": 1067,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1433,7 +1433,7 @@
     },
     {
       "operator": "ACCIONA Recarga",
-      "stationsToVerify": 553,
+      "stationsToVerify": 554,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26384,
-    "remainingOutsideQueue": 26284,
+    "totalUnknown": 26387,
+    "remainingOutsideQueue": 26287,
     "operatorsInQueue": 1
   }
 }

@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-16T00:20:25.495Z",
+  "generatedAt": "2026-12-16T11:51:40.195Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26391,
+  "stationsWithUnknownPrice": 26406,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26391,
+  "catalogStations": 26406,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5868,
+      "total": 5870,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5868,
+      "unknownPrices": 5870,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,18 +33,18 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1087,
+      "total": 1088,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1087,
+      "unknownPrices": 1088,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1067,
+      "total": 1068,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1067,
+      "unknownPrices": 1068,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 517,
+      "total": 518,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 517,
+      "unknownPrices": 518,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -225,10 +225,10 @@
     },
     {
       "operator": "Consejo Insular de la Energía de Gran Canaria",
-      "total": 105,
+      "total": 115,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 105,
+      "unknownPrices": 115,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5868,
+      "stationsToVerify": 5870,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1403,13 +1403,13 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1087,
+      "stationsToVerify": 1088,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1067,
+      "stationsToVerify": 1068,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1451,7 +1451,7 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 517,
+      "stationsToVerify": 518,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26391,
-    "remainingOutsideQueue": 26291,
+    "totalUnknown": 26406,
+    "remainingOutsideQueue": 26306,
     "operatorsInQueue": 1
   }
 }

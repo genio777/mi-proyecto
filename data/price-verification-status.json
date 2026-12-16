@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-16T11:51:40.195Z",
+  "generatedAt": "2026-12-16T20:31:01.115Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26406,
+  "stationsWithUnknownPrice": 26412,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26406,
+  "catalogStations": 26412,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5870,
+      "total": 5872,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5870,
+      "unknownPrices": 5872,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -25,10 +25,10 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3847,
+      "total": 3848,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3847,
+      "unknownPrices": 3848,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -209,10 +209,10 @@
     },
     {
       "operator": "Atlante Iberia S.L.",
-      "total": 134,
+      "total": 135,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 134,
+      "unknownPrices": 135,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -377,10 +377,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 36,
+      "total": 38,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 36,
+      "unknownPrices": 38,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5870,
+      "stationsToVerify": 5872,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1397,7 +1397,7 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3847,
+      "stationsToVerify": 3848,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26406,
-    "remainingOutsideQueue": 26306,
+    "totalUnknown": 26412,
+    "remainingOutsideQueue": 26312,
     "operatorsInQueue": 1
   }
 }

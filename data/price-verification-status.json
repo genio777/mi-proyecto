@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-15T04:08:12.054Z",
+  "generatedAt": "2026-12-16T00:20:25.495Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26387,
+  "stationsWithUnknownPrice": 26391,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26387,
+  "catalogStations": 26391,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5867,
+      "total": 5868,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5867,
+      "unknownPrices": 5868,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5544,
+      "total": 5546,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5544,
+      "unknownPrices": 5546,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1086,
+      "total": 1087,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1086,
+      "unknownPrices": 1087,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -49,10 +49,10 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 702,
+      "total": 703,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 702,
+      "unknownPrices": 703,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -225,10 +225,10 @@
     },
     {
       "operator": "Consejo Insular de la Energía de Gran Canaria",
-      "total": 106,
+      "total": 105,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 106,
+      "unknownPrices": 105,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,13 +1385,13 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5867,
+      "stationsToVerify": 5868,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5544,
+      "stationsToVerify": 5546,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1086,
+      "stationsToVerify": 1087,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1415,7 +1415,7 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 702,
+      "stationsToVerify": 703,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26387,
-    "remainingOutsideQueue": 26287,
+    "totalUnknown": 26391,
+    "remainingOutsideQueue": 26291,
     "operatorsInQueue": 1
   }
 }

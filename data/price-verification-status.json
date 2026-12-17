@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-17T07:46:46.222Z",
+  "generatedAt": "2026-12-17T14:41:17.979Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26424,
+  "stationsWithUnknownPrice": 26488,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26424,
+  "catalogStations": 26488,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5873,
+      "total": 5887,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5873,
+      "unknownPrices": 5887,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5546,
+      "total": 5560,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5546,
+      "unknownPrices": 5560,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3848,
+      "total": 3853,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3848,
+      "unknownPrices": 3853,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1090,
+      "total": 1095,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1090,
+      "unknownPrices": 1095,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1068,
+      "total": 1073,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1068,
+      "unknownPrices": 1073,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 703,
+      "total": 704,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 703,
+      "unknownPrices": 704,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "total": 593,
+      "total": 594,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 593,
+      "unknownPrices": 594,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -73,18 +73,18 @@
     },
     {
       "operator": "ACCIONA Recarga",
-      "total": 554,
+      "total": 557,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 554,
+      "unknownPrices": 557,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "ELECTROMAPS SL",
-      "total": 531,
+      "total": 532,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 531,
+      "unknownPrices": 532,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,18 +97,18 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 518,
+      "total": 520,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 518,
+      "unknownPrices": 520,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "PLENOIL, S.L.",
-      "total": 376,
+      "total": 379,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 376,
+      "unknownPrices": 379,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -137,10 +137,10 @@
     },
     {
       "operator": "Totalenergies Marketing España, S.A.U.",
-      "total": 231,
+      "total": 234,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 231,
+      "unknownPrices": 234,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -153,10 +153,10 @@
     },
     {
       "operator": "REMO SUSTAINABLE MOBILITY S.L",
-      "total": 206,
+      "total": 207,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 206,
+      "unknownPrices": 207,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -200,6 +200,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "Atlante Iberia S.L.",
+      "total": 136,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 136,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "BONPREU, S.A.U.",
       "total": 136,
       "verifiedPrices": 0,
@@ -208,19 +216,11 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Atlante Iberia S.L.",
-      "total": 135,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 135,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "MOEVE COMMERCIAL, SAU",
-      "total": 129,
+      "total": 130,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 129,
+      "unknownPrices": 130,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -233,10 +233,10 @@
     },
     {
       "operator": "Prio Recharge Sl.",
-      "total": 100,
+      "total": 101,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 100,
+      "unknownPrices": 101,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -344,6 +344,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "Charging Together Norte SL",
+      "total": 46,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 46,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Allego Spain S.L.U",
       "total": 45,
       "verifiedPrices": 0,
@@ -353,14 +361,6 @@
     },
     {
       "operator": "Diputación Foral de Gipuzkoa",
-      "total": 44,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 44,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "Charging Together Norte SL",
       "total": 44,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -393,10 +393,10 @@
     },
     {
       "operator": "PLENOIL CANARIAS, S.L.U.",
-      "total": 27,
+      "total": 28,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 27,
+      "unknownPrices": 28,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,43 +1385,43 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5873,
+      "stationsToVerify": 5887,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5546,
+      "stationsToVerify": 5560,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3848,
+      "stationsToVerify": 3853,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1090,
+      "stationsToVerify": 1095,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1068,
+      "stationsToVerify": 1073,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 703,
+      "stationsToVerify": 704,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "stationsToVerify": 593,
+      "stationsToVerify": 594,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1433,13 +1433,13 @@
     },
     {
       "operator": "ACCIONA Recarga",
-      "stationsToVerify": 554,
+      "stationsToVerify": 557,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "ELECTROMAPS SL",
-      "stationsToVerify": 531,
+      "stationsToVerify": 532,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1451,13 +1451,13 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 518,
+      "stationsToVerify": 520,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "PLENOIL, S.L.",
-      "stationsToVerify": 376,
+      "stationsToVerify": 379,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1481,7 +1481,7 @@
     },
     {
       "operator": "Totalenergies Marketing España, S.A.U.",
-      "stationsToVerify": 231,
+      "stationsToVerify": 234,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1493,7 +1493,7 @@
     },
     {
       "operator": "REMO SUSTAINABLE MOBILITY S.L",
-      "stationsToVerify": 206,
+      "stationsToVerify": 207,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26424,
-    "remainingOutsideQueue": 26324,
+    "totalUnknown": 26488,
+    "remainingOutsideQueue": 26388,
     "operatorsInQueue": 1
   }
 }

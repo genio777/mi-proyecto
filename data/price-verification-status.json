@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-17T01:36:15.381Z",
+  "generatedAt": "2026-12-17T07:46:46.222Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26419,
+  "stationsWithUnknownPrice": 26424,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26419,
+  "catalogStations": 26424,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5872,
+      "total": 5873,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5872,
+      "unknownPrices": 5873,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 262,
+      "total": 263,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 262,
+      "unknownPrices": 263,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -360,19 +360,19 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "Charging Together Norte SL",
+      "total": 44,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 44,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "GESTION INTELIGENTE DE CARGAS S.L.",
       "total": 42,
       "verifiedPrices": 0,
       "verifiedFree": 0,
       "unknownPrices": 42,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "Charging Together Norte SL",
-      "total": 41,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 41,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5872,
+      "stationsToVerify": 5873,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 262,
+      "stationsToVerify": 263,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26419,
-    "remainingOutsideQueue": 26319,
+    "totalUnknown": 26424,
+    "remainingOutsideQueue": 26324,
     "operatorsInQueue": 1
   }
 }

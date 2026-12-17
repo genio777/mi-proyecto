@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T20:31:01.115Z",
+  "generatedAt": "2026-12-17T01:36:15.381Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26412,
+  "stationsWithUnknownPrice": 26419,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26412,
+  "catalogStations": 26419,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1088,
+      "total": 1090,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1088,
+      "unknownPrices": 1090,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -368,19 +368,19 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "The F Charging Espana S.L.U.",
-      "total": 39,
+      "operator": "Charging Together Norte SL",
+      "total": 41,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 39,
+      "unknownPrices": 41,
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Charging Together Norte SL",
-      "total": 38,
+      "operator": "The F Charging Espana S.L.U.",
+      "total": 40,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 38,
+      "unknownPrices": 40,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -808,6 +808,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "PETREM DISTRIBUCIO SA",
+      "total": 3,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 3,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Naturgy Nuevas Energías, SLU",
       "total": 3,
       "verifiedPrices": 0,
@@ -1112,14 +1120,6 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "PETREM DISTRIBUCIO SA",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "ARSA INVERSIONES SAU",
       "total": 2,
       "verifiedPrices": 0,
@@ -1403,7 +1403,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1088,
+      "stationsToVerify": 1090,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26412,
-    "remainingOutsideQueue": 26312,
+    "totalUnknown": 26419,
+    "remainingOutsideQueue": 26319,
     "operatorsInQueue": 1
   }
 }

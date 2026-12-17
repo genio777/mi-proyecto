@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-17T19:23:31.866Z",
+  "generatedAt": "2026-12-17T23:00:37.527Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26493,
+  "stationsWithUnknownPrice": 26502,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26493,
+  "catalogStations": 26502,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5888,
+      "total": 5889,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5888,
+      "unknownPrices": 5889,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -49,10 +49,10 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 704,
+      "total": 705,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 704,
+      "unknownPrices": 705,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "operator": "ELECTROMAPS SL",
-      "total": 532,
+      "total": 533,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 532,
+      "unknownPrices": 533,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 263,
+      "total": 264,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 263,
+      "unknownPrices": 264,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -328,6 +328,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "Charging Together Norte SL",
+      "total": 52,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 52,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "AJUNTAMENT DE CALVIÀ",
       "total": 50,
       "verifiedPrices": 0,
@@ -337,14 +345,6 @@
     },
     {
       "operator": "Energía Distribuida del Norte S.A.",
-      "total": 48,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 48,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "Charging Together Norte SL",
       "total": 48,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -768,6 +768,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "PETREM DISTRIBUCIO SA",
+      "total": 4,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 4,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "INSTAVOLT SL",
       "total": 4,
       "verifiedPrices": 0,
@@ -801,14 +809,6 @@
     },
     {
       "operator": "Emerix Systems S.L.",
-      "total": 3,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 3,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "PETREM DISTRIBUCIO SA",
       "total": 3,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1385,7 +1385,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5888,
+      "stationsToVerify": 5889,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1415,7 +1415,7 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 704,
+      "stationsToVerify": 705,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1439,7 +1439,7 @@
     },
     {
       "operator": "ELECTROMAPS SL",
-      "stationsToVerify": 532,
+      "stationsToVerify": 533,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 263,
+      "stationsToVerify": 264,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26493,
-    "remainingOutsideQueue": 26393,
+    "totalUnknown": 26502,
+    "remainingOutsideQueue": 26402,
     "operatorsInQueue": 1
   }
 }

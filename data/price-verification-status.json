@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-18T15:00:59.338Z",
+  "generatedAt": "2026-12-18T23:08:26.232Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26482,
+  "stationsWithUnknownPrice": 26504,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26482,
+  "catalogStations": 26504,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5893,
+      "total": 5896,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5893,
+      "unknownPrices": 5896,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1097,
+      "total": 1098,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1097,
+      "unknownPrices": 1098,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -49,10 +49,10 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 705,
+      "total": 706,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 705,
+      "unknownPrices": 706,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 534,
+      "total": 540,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 534,
+      "unknownPrices": 540,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 521,
+      "total": 523,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 521,
+      "unknownPrices": 523,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -272,15 +272,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Consejo Insular de la Energía de Gran Canaria",
-      "total": 60,
+      "operator": "Charging Together Norte SL",
+      "total": 64,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 60,
+      "unknownPrices": 64,
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Charging Together Norte SL",
+      "operator": "Consejo Insular de la Energía de Gran Canaria",
       "total": 60,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -560,6 +560,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 8,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 8,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "ZOILO RIOS, S.A.",
       "total": 6,
       "verifiedPrices": 0,
@@ -617,14 +625,6 @@
     },
     {
       "operator": "Chargepoint",
-      "total": 5,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 5,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
       "total": 5,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -841,6 +841,14 @@
     },
     {
       "operator": "Consell Insular de Menorca",
+      "total": 3,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 3,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
       "total": 3,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1216,14 +1224,6 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "Ajuntament de Bellvís",
       "total": 1,
       "verifiedPrices": 0,
@@ -1398,18 +1398,26 @@
       "verifiedFree": 0,
       "unknownPrices": 1,
       "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
+      "total": 1,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 1,
+      "unverifiedCatalogPrices": 0
     }
   ],
   "caution": "Un precio en el catálogo sin fecha y fuente individual verificadas no equivale a una tarifa confirmada.",
   "coverage": {
     "individuallyVerifiedPercent": 0,
     "unknownPricePercent": 100,
-    "operatorsReviewed": 174
+    "operatorsReviewed": 175
   },
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5893,
+      "stationsToVerify": 5896,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1427,7 +1435,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1097,
+      "stationsToVerify": 1098,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1439,7 +1447,7 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 705,
+      "stationsToVerify": 706,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1463,7 +1471,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 534,
+      "stationsToVerify": 540,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1475,7 +1483,7 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 521,
+      "stationsToVerify": 523,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3533,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26482,
-    "remainingOutsideQueue": 26382,
+    "totalUnknown": 26504,
+    "remainingOutsideQueue": 26404,
     "operatorsInQueue": 1
   }
 }

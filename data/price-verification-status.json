@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T02:06:18.592Z",
+  "generatedAt": "2026-12-18T08:09:04.704Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26520,
+  "stationsWithUnknownPrice": 26524,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26520,
+  "catalogStations": 26524,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -41,10 +41,10 @@
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1074,
+      "total": 1075,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1074,
+      "unknownPrices": 1075,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -288,6 +288,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "Charging Together Norte SL",
+      "total": 59,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 59,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "P‑APP & WEB SERVICIOS DIGITALES S.L.U.",
       "total": 59,
       "verifiedPrices": 0,
@@ -301,14 +309,6 @@
       "verifiedPrices": 0,
       "verifiedFree": 0,
       "unknownPrices": 57,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "Charging Together Norte SL",
-      "total": 56,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 56,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1409,7 +1409,7 @@
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1074,
+      "stationsToVerify": 1075,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3509,8 +3509,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26520,
-    "remainingOutsideQueue": 26420,
+    "totalUnknown": 26524,
+    "remainingOutsideQueue": 26424,
     "operatorsInQueue": 1
   }
 }

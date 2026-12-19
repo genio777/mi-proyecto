@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-19T13:41:58.911Z",
+  "generatedAt": "2026-12-19T17:57:34.814Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26632,
+  "stationsWithUnknownPrice": 26644,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26632,
+  "catalogStations": 26644,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5901,
+      "total": 5902,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5901,
+      "unknownPrices": 5902,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -25,18 +25,18 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3853,
+      "total": 3854,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3853,
+      "unknownPrices": 3854,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1103,
+      "total": 1104,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1103,
+      "unknownPrices": 1104,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -65,10 +65,10 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "total": 577,
+      "total": 578,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 577,
+      "unknownPrices": 578,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 555,
+      "total": 558,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 555,
+      "unknownPrices": 558,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -440,19 +440,19 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 23,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 23,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Empresa Municipal de Transportes de Madrid, S. A.",
       "total": 21,
       "verifiedPrices": 0,
       "verifiedFree": 0,
       "unknownPrices": 21,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 20,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 20,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -625,6 +625,14 @@
     },
     {
       "operator": "Chargepoint",
+      "total": 5,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 5,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
       "total": 5,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -808,7 +816,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -849,14 +857,6 @@
     },
     {
       "operator": "Consell Insular de Menorca",
-      "total": 3,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 3,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
       "total": 3,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1417,7 +1417,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5901,
+      "stationsToVerify": 5902,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1429,13 +1429,13 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3853,
+      "stationsToVerify": 3854,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1103,
+      "stationsToVerify": 1104,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1459,7 +1459,7 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "stationsToVerify": 577,
+      "stationsToVerify": 578,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1471,7 +1471,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 555,
+      "stationsToVerify": 558,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3541,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26632,
-    "remainingOutsideQueue": 26532,
+    "totalUnknown": 26644,
+    "remainingOutsideQueue": 26544,
     "operatorsInQueue": 1
   }
 }

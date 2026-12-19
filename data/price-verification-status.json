@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T02:07:04.050Z",
+  "generatedAt": "2026-12-19T07:51:19.713Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26537,
+  "stationsWithUnknownPrice": 26556,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26537,
+  "catalogStations": 26556,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -17,10 +17,10 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5566,
+      "total": 5567,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5566,
+      "unknownPrices": 5567,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1102,
+      "total": 1103,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1102,
+      "unknownPrices": 1103,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 544,
+      "total": 551,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 544,
+      "unknownPrices": 551,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 524,
+      "total": 526,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 524,
+      "unknownPrices": 526,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -265,10 +265,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 66,
+      "total": 69,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 66,
+      "unknownPrices": 69,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -472,6 +472,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 16,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 16,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "EDISON NEXT SPAIN SLU",
       "total": 13,
       "verifiedPrices": 0,
@@ -489,14 +497,6 @@
     },
     {
       "operator": "AJUNTAMENT DE SANTA MARIA DEL CAMI",
-      "total": 12,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 12,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
       "total": 12,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -849,6 +849,14 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "total": 3,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 3,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
       "total": 3,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1224,14 +1232,6 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "Ajuntament de Bellvís",
       "total": 1,
       "verifiedPrices": 0,
@@ -1423,7 +1423,7 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5566,
+      "stationsToVerify": 5567,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1435,7 +1435,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1102,
+      "stationsToVerify": 1103,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1471,7 +1471,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 544,
+      "stationsToVerify": 551,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1483,7 +1483,7 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 524,
+      "stationsToVerify": 526,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -2818,26 +2818,6 @@
       ]
     },
     {
-      "id": "reve:dc500171-1401-4e8d-a71b-a331000a18be",
-      "operator": "ENDESA X WAY, S.L.",
-      "name": "61946049590013",
-      "city": "Alacant",
-      "province": "03",
-      "address": "Ipark S.A. - Calle Poeta Quintana, 33, 3004,",
-      "connector": "Tipo2",
-      "powerKw": 10.53,
-      "latitude": 38.347616,
-      "longitude": -0.489797,
-      "priceStatus": "UNKNOWN_NOT_FREE",
-      "checksRequired": [
-        "current_station_tariff",
-        "connector_identity",
-        "taxes_and_session_fees",
-        "public_access",
-        "verification_date_and_source"
-      ]
-    },
-    {
       "id": "2023002567",
       "operator": "ENDESA X WAY, S.L.",
       "name": "C6E06BCC21XGSZMUUC",
@@ -3536,13 +3516,33 @@
         "public_access",
         "verification_date_and_source"
       ]
+    },
+    {
+      "id": "reve:23f61021-cafa-474c-9d56-e7c93c5a8cf5",
+      "operator": "ENDESA X WAY, S.L.",
+      "name": "21XP22T3KK4AM00277",
+      "city": "Albarracín",
+      "province": "44",
+      "address": "44126 Albarracín, Teruel, Spain",
+      "connector": "Tipo2",
+      "powerKw": 22,
+      "latitude": 40.409311,
+      "longitude": -1.436621,
+      "priceStatus": "UNKNOWN_NOT_FREE",
+      "checksRequired": [
+        "current_station_tariff",
+        "connector_identity",
+        "taxes_and_session_fees",
+        "public_access",
+        "verification_date_and_source"
+      ]
     }
   ],
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26537,
-    "remainingOutsideQueue": 26437,
+    "totalUnknown": 26556,
+    "remainingOutsideQueue": 26456,
     "operatorsInQueue": 1
   }
 }

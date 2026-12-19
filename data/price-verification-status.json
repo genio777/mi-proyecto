@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T21:05:06.285Z",
+  "generatedAt": "2026-12-19T23:52:28.665Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26658,
+  "stationsWithUnknownPrice": 26673,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26658,
+  "catalogStations": 26673,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1105,
+      "total": 1107,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1105,
+      "unknownPrices": 1107,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -73,10 +73,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 562,
+      "total": 566,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 562,
+      "unknownPrices": 566,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -217,10 +217,10 @@
     },
     {
       "operator": "MOEVE COMMERCIAL, SAU",
-      "total": 130,
+      "total": 131,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 130,
+      "unknownPrices": 131,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -273,10 +273,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 74,
+      "total": 75,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 74,
+      "unknownPrices": 75,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -384,6 +384,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 33,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 33,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "ELECSUM FOTOVOLTAICA, S.L.U.",
       "total": 32,
       "verifiedPrices": 0,
@@ -397,14 +405,6 @@
       "verifiedPrices": 0,
       "verifiedFree": 0,
       "unknownPrices": 28,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 26,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 26,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1435,7 +1435,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1105,
+      "stationsToVerify": 1107,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1465,7 +1465,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 562,
+      "stationsToVerify": 566,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3541,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26658,
-    "remainingOutsideQueue": 26558,
+    "totalUnknown": 26673,
+    "remainingOutsideQueue": 26573,
     "operatorsInQueue": 1
   }
 }

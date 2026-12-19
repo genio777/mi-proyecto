@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-18T23:08:26.232Z",
+  "generatedAt": "2026-12-19T02:07:04.050Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26504,
+  "stationsWithUnknownPrice": 26537,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26504,
+  "catalogStations": 26537,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5896,
+      "total": 5901,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5896,
+      "unknownPrices": 5901,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5563,
+      "total": 5566,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5563,
+      "unknownPrices": 5566,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,26 +33,26 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1098,
+      "total": 1102,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1098,
+      "unknownPrices": 1102,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1075,
+      "total": 1079,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1075,
+      "unknownPrices": 1079,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 706,
+      "total": 707,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 706,
+      "unknownPrices": 707,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -73,34 +73,34 @@
     },
     {
       "operator": "ACCIONA Recarga",
-      "total": 559,
+      "total": 560,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 559,
+      "unknownPrices": 560,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 540,
+      "total": 544,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 540,
+      "unknownPrices": 544,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "ELECTROMAPS SL",
-      "total": 533,
+      "total": 534,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 533,
+      "unknownPrices": 534,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 523,
+      "total": 524,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 523,
+      "unknownPrices": 524,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -201,10 +201,10 @@
     },
     {
       "operator": "Atlante Iberia S.L.",
-      "total": 136,
+      "total": 137,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 136,
+      "unknownPrices": 137,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -249,10 +249,10 @@
     },
     {
       "operator": "ZERO CARBON EMOBILITY, S.L.",
-      "total": 86,
+      "total": 87,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 86,
+      "unknownPrices": 87,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -264,15 +264,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ENERGEA CONSULTING Y ASESORES SL",
-      "total": 64,
+      "operator": "Charging Together Norte SL",
+      "total": 66,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 64,
+      "unknownPrices": 66,
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Charging Together Norte SL",
+      "operator": "ENERGEA CONSULTING Y ASESORES SL",
       "total": 64,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -496,6 +496,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 12,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 12,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "AENA S.M.E., S.A.",
       "total": 11,
       "verifiedPrices": 0,
@@ -553,14 +561,6 @@
     },
     {
       "operator": "AJUNTAMENT DE BUNYOLA",
-      "total": 8,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 8,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
       "total": 8,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1224,6 +1224,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Ajuntament de Bellvís",
       "total": 1,
       "verifiedPrices": 0,
@@ -1398,14 +1406,6 @@
       "verifiedFree": 0,
       "unknownPrices": 1,
       "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
-      "total": 1,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 1,
-      "unverifiedCatalogPrices": 0
     }
   ],
   "caution": "Un precio en el catálogo sin fecha y fuente individual verificadas no equivale a una tarifa confirmada.",
@@ -1417,13 +1417,13 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5896,
+      "stationsToVerify": 5901,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5563,
+      "stationsToVerify": 5566,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1435,19 +1435,19 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1098,
+      "stationsToVerify": 1102,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1075,
+      "stationsToVerify": 1079,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 706,
+      "stationsToVerify": 707,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1465,25 +1465,25 @@
     },
     {
       "operator": "ACCIONA Recarga",
-      "stationsToVerify": 559,
+      "stationsToVerify": 560,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 540,
+      "stationsToVerify": 544,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "ELECTROMAPS SL",
-      "stationsToVerify": 533,
+      "stationsToVerify": 534,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 523,
+      "stationsToVerify": 524,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3541,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26504,
-    "remainingOutsideQueue": 26404,
+    "totalUnknown": 26537,
+    "remainingOutsideQueue": 26437,
     "operatorsInQueue": 1
   }
 }

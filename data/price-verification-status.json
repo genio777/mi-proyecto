@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T15:45:26.103Z",
+  "generatedAt": "2026-12-20T19:40:28.018Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26278,
+  "stationsWithUnknownPrice": 26293,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26278,
+  "catalogStations": 26293,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 411,
+      "total": 416,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 411,
+      "unknownPrices": 416,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 262,
+      "total": 263,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 262,
+      "unknownPrices": 263,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -217,10 +217,10 @@
     },
     {
       "operator": "MOEVE COMMERCIAL, SAU",
-      "total": 131,
+      "total": 132,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 131,
+      "unknownPrices": 132,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -273,10 +273,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 75,
+      "total": 78,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 75,
+      "unknownPrices": 78,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -376,19 +376,19 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 39,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 39,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "The F Charging Espana S.L.U.",
       "total": 38,
       "verifiedPrices": 0,
       "verifiedFree": 0,
       "unknownPrices": 38,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 35,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 35,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -640,6 +640,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
+      "total": 5,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 5,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Tuwyncar Sport S.L.",
       "total": 4,
       "verifiedPrices": 0,
@@ -801,14 +809,6 @@
     },
     {
       "operator": "SISTEMAS DE RIEGO SOLAR S.L.",
-      "total": 4,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 4,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1483,7 +1483,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 411,
+      "stationsToVerify": 416,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1501,7 +1501,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 262,
+      "stationsToVerify": 263,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3541,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26278,
-    "remainingOutsideQueue": 26178,
+    "totalUnknown": 26293,
+    "remainingOutsideQueue": 26193,
     "operatorsInQueue": 1
   }
 }

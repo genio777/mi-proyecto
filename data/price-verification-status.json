@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-20T19:40:28.018Z",
+  "generatedAt": "2026-12-20T22:53:02.599Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26293,
+  "stationsWithUnknownPrice": 26309,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26293,
+  "catalogStations": 26309,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5848,
+      "total": 5849,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5848,
+      "unknownPrices": 5849,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,18 +33,18 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1099,
+      "total": 1100,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1099,
+      "unknownPrices": 1100,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1065,
+      "total": 1066,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1065,
+      "unknownPrices": 1066,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 520,
+      "total": 521,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 520,
+      "unknownPrices": 521,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 416,
+      "total": 420,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 416,
+      "unknownPrices": 420,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 263,
+      "total": 265,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 263,
+      "unknownPrices": 265,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -377,18 +377,18 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 39,
+      "total": 42,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 39,
+      "unknownPrices": 42,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "The F Charging Espana S.L.U.",
-      "total": 38,
+      "total": 40,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 38,
+      "unknownPrices": 40,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -568,6 +568,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "total": 7,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 7,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "AYUNTAMIENTO DE GUADALIX DE LA SIERRA",
       "total": 6,
       "verifiedPrices": 0,
@@ -617,14 +625,6 @@
     },
     {
       "operator": "COVES ENERGY SOLUTIONS SL",
-      "total": 6,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 6,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
       "total": 6,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1417,7 +1417,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5848,
+      "stationsToVerify": 5849,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1435,13 +1435,13 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1099,
+      "stationsToVerify": 1100,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1065,
+      "stationsToVerify": 1066,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1471,7 +1471,7 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 520,
+      "stationsToVerify": 521,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1483,7 +1483,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 416,
+      "stationsToVerify": 420,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1501,7 +1501,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 263,
+      "stationsToVerify": 265,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3541,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26293,
-    "remainingOutsideQueue": 26193,
+    "totalUnknown": 26309,
+    "remainingOutsideQueue": 26209,
     "operatorsInQueue": 1
   }
 }

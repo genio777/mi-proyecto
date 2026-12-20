@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T23:52:28.665Z",
+  "generatedAt": "2026-12-20T04:12:57.620Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26673,
+  "stationsWithUnknownPrice": 26674,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26673,
+  "catalogStations": 26674,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -73,10 +73,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 566,
+      "total": 567,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 566,
+      "unknownPrices": 567,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1465,7 +1465,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 566,
+      "stationsToVerify": 567,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3541,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26673,
-    "remainingOutsideQueue": 26573,
+    "totalUnknown": 26674,
+    "remainingOutsideQueue": 26574,
     "operatorsInQueue": 1
   }
 }

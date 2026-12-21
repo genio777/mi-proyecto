@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-21T08:36:14.307Z",
+  "generatedAt": "2026-12-21T18:13:16.552Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26333,
+  "stationsWithUnknownPrice": 26356,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26333,
+  "catalogStations": 26356,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5849,
+      "total": 5852,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5849,
+      "unknownPrices": 5852,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 425,
+      "total": 433,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 425,
+      "unknownPrices": 433,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 266,
+      "total": 267,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 266,
+      "unknownPrices": 267,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -265,10 +265,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 83,
+      "total": 87,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 83,
+      "unknownPrices": 87,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -328,15 +328,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "OESTE SOLUCIONES ENERGETICAS, S.L.",
-      "total": 51,
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 55,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 51,
+      "unknownPrices": 55,
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "operator": "OESTE SOLUCIONES ENERGETICAS, S.L.",
       "total": 51,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -576,6 +576,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
+      "total": 7,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 7,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "AYUNTAMIENTO DE GUADALIX DE LA SIERRA",
       "total": 6,
       "verifiedPrices": 0,
@@ -640,31 +648,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
-      "total": 5,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 5,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "Tuwyncar Sport S.L.",
-      "total": 4,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 4,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "Ibérica de Tecnología y Servicios de Automoción, S.L.",
-      "total": 4,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 4,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "Girona Motor SA",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -696,6 +680,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "Tuwyncar Sport S.L.",
+      "total": 4,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 4,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Marbella Premium SL",
       "total": 4,
       "verifiedPrices": 0,
@@ -704,7 +696,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Porsatecnic S.L.",
+      "operator": "Girona Motor SA",
+      "total": 4,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 4,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "Darsen Motor S.L.",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -720,7 +720,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Darsen Motor S.L.",
+      "operator": "Porsatecnic S.L.",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -752,7 +752,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "EFICIENCIA Y SERVICIOS RENOVABLES SL",
+      "operator": "Ingenieria de Recarga SLU",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -760,7 +760,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Ingenieria de Recarga SLU",
+      "operator": "EFICIENCIA Y SERVICIOS RENOVABLES SL",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -792,6 +792,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "INSTAVOLT SL",
+      "total": 4,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 4,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "ADURIZ ENERGIA SLU",
       "total": 4,
       "verifiedPrices": 0,
@@ -800,7 +808,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "INSTAVOLT SL",
+      "operator": "PETREM DISTRIBUCIO SA",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -825,14 +833,6 @@
     },
     {
       "operator": "Emerix Systems S.L.",
-      "total": 3,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 3,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "PETREM DISTRIBUCIO SA",
       "total": 3,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -872,6 +872,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "AJUNTAMENT DE COSTITX",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "FUNDACIO BALEAR D'INNOVACIÓ I TECNOLOGIA",
       "total": 2,
       "verifiedPrices": 0,
@@ -880,7 +888,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "AJUNTAMENT DE COSTITX",
+      "operator": "INMOMEDIC 09, S.L.U.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -904,47 +912,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "INMOMEDIC 09, S.L.U.",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "EPRESA ENERGIA SA",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "HOTEL CIUDAD DE ALCAÑIZ SA",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "HOTEL PEDRO I DE ARAGON SL",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "SERVEIS FERROVIARIS DE MALLORCA",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "BEASAINGO UDALA",
+      "operator": "ESTACION DE SERVICIO VILLAROSA S.A.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -960,7 +928,39 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ESTACION DE SERVICIO VILLAROSA S.A.",
+      "operator": "HOTEL PEDRO I DE ARAGON SL",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "HOTEL CIUDAD DE ALCAÑIZ SA",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "BEASAINGO UDALA",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "SERVEIS FERROVIARIS DE MALLORCA",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "EPRESA ENERGIA SA",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -977,6 +977,14 @@
     },
     {
       "operator": "SOCIEDAD COOPERATIVA DE PRODUCTORES TAXISTAS DE LAS PALMAS",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "ESTACION DE SERVICIO LOW COST 2015, S.L.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1016,30 +1024,6 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ESTACION DE SERVICIO LOW COST 2015, S.L.",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "SCL AGROPIENSO F22009468",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "INVESMORAZO S.L",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "TRANSPORTES PENADES E HIJOS SL",
       "total": 2,
       "verifiedPrices": 0,
@@ -1056,7 +1040,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "FUNDACION PAIDEIA GALIZA",
+      "operator": "INVESMORAZO S.L",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "SCL AGROPIENSO F22009468",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1072,7 +1064,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "C.C. LAS RAMBLAS CENTRO S.L.",
+      "operator": "PARKING MOGAN SA",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1080,7 +1072,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "PARKING MOGAN SA",
+      "operator": "C.C. LAS RAMBLAS CENTRO S.L.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1096,7 +1088,23 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "FUNDACION PAIDEIA GALIZA",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "LOGISTICA DE CARBURANTES PETROLIFEROS GROUP, S.L.",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "AUTOCARES DIPESA SL",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1120,7 +1128,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "AUTOCARES DIPESA SL",
+      "operator": "ESTACION DE SERVICIO LAPIDO SLU",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1136,23 +1144,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ESTACION DE SERVICIO LAPIDO SLU",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "ANARGO 2002 SL",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "DIRAN S.A.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1168,7 +1160,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ARSA INVERSIONES SAU",
+      "operator": "DIRAN S.A.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1176,7 +1168,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "MED PLAYA MANAGEMENT, SLU",
+      "operator": "ARSA INVERSIONES SAU",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1192,6 +1184,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "HOTELES SOL DEL SUR, SA",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "DORSOL, SAU",
       "total": 2,
       "verifiedPrices": 0,
@@ -1200,7 +1200,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "HOTELES SOL DEL SUR, SA",
+      "operator": "MED PLAYA MANAGEMENT, SLU",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1296,23 +1296,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "PETRO UVE S.L",
+      "total": 1,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 1,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Restaurante Izki Jatetxea SLU",
-      "total": 1,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 1,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ABB E-MOBILITY, S.L.U.",
-      "total": 1,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 1,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "Greenvalis Energy SL",
       "total": 1,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1328,7 +1320,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "BEROIL,S.L",
+      "operator": "Greenvalis Energy SL",
       "total": 1,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1336,7 +1328,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "PETRO UVE S.L",
+      "operator": "ABB E-MOBILITY, S.L.U.",
+      "total": 1,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 1,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "BEROIL,S.L",
       "total": 1,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1417,7 +1417,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5849,
+      "stationsToVerify": 5852,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1483,7 +1483,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 425,
+      "stationsToVerify": 433,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1501,7 +1501,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 266,
+      "stationsToVerify": 267,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3541,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26333,
-    "remainingOutsideQueue": 26233,
+    "totalUnknown": 26356,
+    "remainingOutsideQueue": 26256,
     "operatorsInQueue": 1
   }
 }

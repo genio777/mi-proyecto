@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T22:53:02.599Z",
+  "generatedAt": "2026-12-21T01:55:45.959Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26309,
+  "stationsWithUnknownPrice": 26321,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26309,
+  "catalogStations": 26321,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1100,
+      "total": 1102,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1100,
+      "unknownPrices": 1102,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -49,10 +49,10 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "total": 699,
+      "total": 700,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 699,
+      "unknownPrices": 700,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 420,
+      "total": 421,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 420,
+      "unknownPrices": 421,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -121,10 +121,10 @@
     },
     {
       "operator": "QWELLO España SL",
-      "total": 265,
+      "total": 266,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 265,
+      "unknownPrices": 266,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -273,10 +273,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 78,
+      "total": 80,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 78,
+      "unknownPrices": 80,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -352,6 +352,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 47,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 47,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Allego Spain S.L.U",
       "total": 45,
       "verifiedPrices": 0,
@@ -369,14 +377,6 @@
     },
     {
       "operator": "GESTION INTELIGENTE DE CARGAS S.L.",
-      "total": 42,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 42,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
       "total": 42,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1435,7 +1435,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1100,
+      "stationsToVerify": 1102,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1447,7 +1447,7 @@
     },
     {
       "operator": "EDP CLIENTES SAU",
-      "stationsToVerify": 699,
+      "stationsToVerify": 700,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1483,7 +1483,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 420,
+      "stationsToVerify": 421,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1501,7 +1501,7 @@
     },
     {
       "operator": "QWELLO España SL",
-      "stationsToVerify": 265,
+      "stationsToVerify": 266,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3541,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26309,
-    "remainingOutsideQueue": 26209,
+    "totalUnknown": 26321,
+    "remainingOutsideQueue": 26221,
     "operatorsInQueue": 1
   }
 }

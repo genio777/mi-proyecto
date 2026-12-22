@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T18:13:16.552Z",
+  "generatedAt": "2026-12-22T00:50:37.096Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26356,
+  "stationsWithUnknownPrice": 26372,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26356,
+  "catalogStations": 26372,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -17,10 +17,10 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5524,
+      "total": 5525,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5524,
+      "unknownPrices": 5525,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,18 +33,18 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1102,
+      "total": 1103,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1102,
+      "unknownPrices": 1103,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1066,
+      "total": 1067,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1066,
+      "unknownPrices": 1067,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 521,
+      "total": 522,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 521,
+      "unknownPrices": 522,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 433,
+      "total": 438,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 433,
+      "unknownPrices": 438,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -288,6 +288,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 60,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 60,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "P-APP & WEB SERVICIOS DIGITALES S.L.U.",
       "total": 59,
       "verifiedPrices": 0,
@@ -321,14 +329,6 @@
     },
     {
       "operator": "CENTROS COMERCIALES CARREFOUR SA",
-      "total": 55,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 55,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
       "total": 55,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -544,6 +544,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "total": 9,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 9,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Ditec Hanstein SA",
       "total": 8,
       "verifiedPrices": 0,
@@ -565,14 +573,6 @@
       "verifiedPrices": 0,
       "verifiedFree": 0,
       "unknownPrices": 8,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
-      "total": 7,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 7,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1423,7 +1423,7 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5524,
+      "stationsToVerify": 5525,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1435,13 +1435,13 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1102,
+      "stationsToVerify": 1103,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1066,
+      "stationsToVerify": 1067,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1471,7 +1471,7 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 521,
+      "stationsToVerify": 522,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1483,7 +1483,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 433,
+      "stationsToVerify": 438,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3541,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26356,
-    "remainingOutsideQueue": 26256,
+    "totalUnknown": 26372,
+    "remainingOutsideQueue": 26272,
     "operatorsInQueue": 1
   }
 }

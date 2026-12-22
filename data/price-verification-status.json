@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-22T00:50:37.096Z",
+  "generatedAt": "2026-12-22T07:08:10.092Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26372,
+  "stationsWithUnknownPrice": 26385,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26372,
+  "catalogStations": 26385,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5852,
+      "total": 5853,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5852,
+      "unknownPrices": 5853,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5525,
+      "total": 5526,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5525,
+      "unknownPrices": 5526,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -65,18 +65,18 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "total": 571,
+      "total": 572,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 571,
+      "unknownPrices": 572,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "ACCIONA Recarga",
-      "total": 555,
+      "total": 556,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 555,
+      "unknownPrices": 556,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 438,
+      "total": 442,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 438,
+      "unknownPrices": 442,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -289,10 +289,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 60,
+      "total": 63,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 60,
+      "unknownPrices": 63,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -520,6 +520,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "total": 11,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 11,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Inversiones Pascual",
       "total": 10,
       "verifiedPrices": 0,
@@ -537,14 +545,6 @@
     },
     {
       "operator": "COSTCO WHOLESALE SPAIN SLU",
-      "total": 9,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 9,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
       "total": 9,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1417,13 +1417,13 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5852,
+      "stationsToVerify": 5853,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5525,
+      "stationsToVerify": 5526,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1459,13 +1459,13 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "stationsToVerify": 571,
+      "stationsToVerify": 572,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "ACCIONA Recarga",
-      "stationsToVerify": 555,
+      "stationsToVerify": 556,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1483,7 +1483,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 438,
+      "stationsToVerify": 442,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3541,8 +3541,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26372,
-    "remainingOutsideQueue": 26272,
+    "totalUnknown": 26385,
+    "remainingOutsideQueue": 26285,
     "operatorsInQueue": 1
   }
 }

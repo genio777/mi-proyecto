@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-22T14:59:10.539Z",
+  "generatedAt": "2026-12-22T20:48:21.051Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26420,
+  "stationsWithUnknownPrice": 26430,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26420,
+  "catalogStations": 26430,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5853,
+      "total": 5855,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5853,
+      "unknownPrices": 5855,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -41,10 +41,10 @@
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "total": 1067,
+      "total": 1068,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1067,
+      "unknownPrices": 1068,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 446,
+      "total": 449,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 446,
+      "unknownPrices": 449,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -280,19 +280,19 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 67,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 67,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "ENERGEA CONSULTING Y ASESORES SL",
       "total": 65,
       "verifiedPrices": 0,
       "verifiedFree": 0,
       "unknownPrices": 65,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 64,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 64,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -496,6 +496,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "total": 13,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 13,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "AJUNTAMENT D'INCA",
       "total": 12,
       "verifiedPrices": 0,
@@ -505,14 +513,6 @@
     },
     {
       "operator": "AJUNTAMENT DE SANTA MARIA DEL CAMI",
-      "total": 12,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 12,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
       "total": 12,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1425,7 +1425,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5853,
+      "stationsToVerify": 5855,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1449,7 +1449,7 @@
     },
     {
       "operator": "CHARGING TOGETHER SL",
-      "stationsToVerify": 1067,
+      "stationsToVerify": 1068,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1491,7 +1491,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 446,
+      "stationsToVerify": 449,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26420,
-    "remainingOutsideQueue": 26320,
+    "totalUnknown": 26430,
+    "remainingOutsideQueue": 26330,
     "operatorsInQueue": 1
   }
 }

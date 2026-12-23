@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-22T20:48:21.051Z",
+  "generatedAt": "2026-12-23T00:51:00.307Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26430,
+  "stationsWithUnknownPrice": 26438,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26430,
+  "catalogStations": 26438,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5855,
+      "total": 5856,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5855,
+      "unknownPrices": 5856,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -65,10 +65,10 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "total": 572,
+      "total": 573,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 572,
+      "unknownPrices": 573,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 449,
+      "total": 451,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 449,
+      "unknownPrices": 451,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -257,10 +257,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 90,
+      "total": 91,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 90,
+      "unknownPrices": 91,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -281,10 +281,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 67,
+      "total": 68,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 67,
+      "unknownPrices": 68,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -488,15 +488,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "EDISON NEXT SPAIN SLU",
-      "total": 13,
+      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "total": 14,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 13,
+      "unknownPrices": 14,
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "operator": "EDISON NEXT SPAIN SLU",
       "total": 13,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -585,10 +585,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY 102, S.L.",
-      "total": 7,
+      "total": 8,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 7,
+      "unknownPrices": 8,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1425,7 +1425,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5855,
+      "stationsToVerify": 5856,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1467,7 +1467,7 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "stationsToVerify": 572,
+      "stationsToVerify": 573,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1491,7 +1491,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 449,
+      "stationsToVerify": 451,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1692,7 +1692,7 @@
       "city": "A Espiñeira",
       "province": "27",
       "address": "Ortegal Oil SLU - Parque empresarial de",
-      "connector": "CCS, CHAdeMO, Tipo2",
+      "connector": "CHAdeMO, CCS, Tipo2",
       "powerKw": 50,
       "latitude": 43.539369,
       "longitude": -7.260409,
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26430,
-    "remainingOutsideQueue": 26330,
+    "totalUnknown": 26438,
+    "remainingOutsideQueue": 26338,
     "operatorsInQueue": 1
   }
 }

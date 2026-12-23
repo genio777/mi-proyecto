@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23T00:51:00.307Z",
+  "generatedAt": "2026-12-23T06:41:58.011Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26438,
+  "stationsWithUnknownPrice": 26445,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26438,
+  "catalogStations": 26445,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5856,
+      "total": 5857,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5856,
+      "unknownPrices": 5857,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 451,
+      "total": 455,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 451,
+      "unknownPrices": 455,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -281,10 +281,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 68,
+      "total": 69,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 68,
+      "unknownPrices": 69,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -489,10 +489,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
-      "total": 14,
+      "total": 15,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 14,
+      "unknownPrices": 15,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1425,7 +1425,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5856,
+      "stationsToVerify": 5857,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1491,7 +1491,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 451,
+      "stationsToVerify": 455,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26438,
-    "remainingOutsideQueue": 26338,
+    "totalUnknown": 26445,
+    "remainingOutsideQueue": 26345,
     "operatorsInQueue": 1
   }
 }

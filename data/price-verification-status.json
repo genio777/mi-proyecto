@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23T20:07:52.227Z",
+  "generatedAt": "2026-12-24T00:17:13.022Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26478,
+  "stationsWithUnknownPrice": 26494,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26478,
+  "catalogStations": 26494,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5860,
+      "total": 5862,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5860,
+      "unknownPrices": 5862,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1103,
+      "total": 1104,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1103,
+      "unknownPrices": 1104,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 523,
+      "total": 525,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 523,
+      "unknownPrices": 525,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 463,
+      "total": 467,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 463,
+      "unknownPrices": 467,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -241,10 +241,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 97,
+      "total": 99,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 97,
+      "unknownPrices": 99,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -281,10 +281,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 78,
+      "total": 82,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 78,
+      "unknownPrices": 82,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -464,6 +464,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "total": 18,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 18,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "FERROVIAL CONSTRUCCIÓN S.A.",
       "total": 17,
       "verifiedPrices": 0,
@@ -473,14 +481,6 @@
     },
     {
       "operator": "ION SMART ENERGY 2000 SL",
-      "total": 17,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 17,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
       "total": 17,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1425,7 +1425,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5860,
+      "stationsToVerify": 5862,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1443,7 +1443,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1103,
+      "stationsToVerify": 1104,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1479,7 +1479,7 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 523,
+      "stationsToVerify": 525,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1491,7 +1491,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 463,
+      "stationsToVerify": 467,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26478,
-    "remainingOutsideQueue": 26378,
+    "totalUnknown": 26494,
+    "remainingOutsideQueue": 26394,
     "operatorsInQueue": 1
   }
 }

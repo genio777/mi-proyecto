@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T14:16:54.114Z",
+  "generatedAt": "2026-12-24T20:03:09.161Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26517,
+  "stationsWithUnknownPrice": 26528,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26517,
+  "catalogStations": 26528,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 474,
+      "total": 476,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 474,
+      "unknownPrices": 476,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -209,10 +209,10 @@
     },
     {
       "operator": "Atlante Iberia S.L.",
-      "total": 134,
+      "total": 135,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 134,
+      "unknownPrices": 135,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -248,6 +248,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 95,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 95,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Emovili Fast, S.L.",
       "total": 93,
       "verifiedPrices": 0,
@@ -261,14 +269,6 @@
       "verifiedPrices": 0,
       "verifiedFree": 0,
       "unknownPrices": 91,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 89,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 89,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -465,10 +465,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
-      "total": 19,
+      "total": 20,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 19,
+      "unknownPrices": 20,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -536,6 +536,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
+      "total": 11,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 11,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Inversiones Pascual",
       "total": 10,
       "verifiedPrices": 0,
@@ -545,14 +553,6 @@
     },
     {
       "operator": "Atlante Iberia SL",
-      "total": 10,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 10,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
       "total": 10,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1491,7 +1491,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 474,
+      "stationsToVerify": 476,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26517,
-    "remainingOutsideQueue": 26417,
+    "totalUnknown": 26528,
+    "remainingOutsideQueue": 26428,
     "operatorsInQueue": 1
   }
 }

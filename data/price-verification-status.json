@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T00:10:41.631Z",
+  "generatedAt": "2026-12-25T06:00:55.239Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26542,
+  "stationsWithUnknownPrice": 26548,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26542,
+  "catalogStations": 26548,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 480,
+      "total": 481,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 480,
+      "unknownPrices": 481,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -232,6 +232,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
+      "total": 103,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 103,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Prio Recharge Sl.",
       "total": 101,
       "verifiedPrices": 0,
@@ -245,14 +253,6 @@
       "verifiedPrices": 0,
       "verifiedFree": 0,
       "unknownPrices": 101,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 100,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 100,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -456,19 +456,19 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "total": 22,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 22,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "Empresa Municipal de Transportes de Madrid, S. A.",
       "total": 21,
       "verifiedPrices": 0,
       "verifiedFree": 0,
       "unknownPrices": 21,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
-      "total": 20,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 20,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1491,7 +1491,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 480,
+      "stationsToVerify": 481,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26542,
-    "remainingOutsideQueue": 26442,
+    "totalUnknown": 26548,
+    "remainingOutsideQueue": 26448,
     "operatorsInQueue": 1
   }
 }

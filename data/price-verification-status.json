@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-24T20:03:09.161Z",
+  "generatedAt": "2026-12-25T00:10:41.631Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26528,
+  "stationsWithUnknownPrice": 26542,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26528,
+  "catalogStations": 26542,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5865,
+      "total": 5868,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5865,
+      "unknownPrices": 5868,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 526,
+      "total": 527,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 526,
+      "unknownPrices": 527,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 476,
+      "total": 480,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 476,
+      "unknownPrices": 480,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -168,7 +168,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "FENIE ENERGIA, SA",
+      "operator": "Tesla Spain SLU",
       "total": 185,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -176,11 +176,11 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Tesla Spain SLU",
-      "total": 184,
+      "operator": "FENIE ENERGIA, SA",
+      "total": 185,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 184,
+      "unknownPrices": 185,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -249,10 +249,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 95,
+      "total": 100,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 95,
+      "unknownPrices": 100,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1425,7 +1425,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5865,
+      "stationsToVerify": 5868,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1479,7 +1479,7 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 526,
+      "stationsToVerify": 527,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1491,7 +1491,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 476,
+      "stationsToVerify": 480,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26528,
-    "remainingOutsideQueue": 26428,
+    "totalUnknown": 26542,
+    "remainingOutsideQueue": 26442,
     "operatorsInQueue": 1
   }
 }

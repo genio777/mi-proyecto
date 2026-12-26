@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T23:32:49.561Z",
+  "generatedAt": "2026-12-26T03:22:47.193Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26707,
+  "stationsWithUnknownPrice": 26715,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26707,
+  "catalogStations": 26715,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -81,10 +81,10 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 534,
+      "total": 535,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 534,
+      "unknownPrices": 535,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 494,
+      "total": 497,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 494,
+      "unknownPrices": 497,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -169,10 +169,10 @@
     },
     {
       "operator": "Tesla Spain SLU",
-      "total": 185,
+      "total": 186,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 185,
+      "unknownPrices": 186,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -233,10 +233,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 113,
+      "total": 115,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 113,
+      "unknownPrices": 115,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -520,6 +520,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
+      "total": 12,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 12,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "AENA S.M.E., S.A.",
       "total": 11,
       "verifiedPrices": 0,
@@ -529,14 +537,6 @@
     },
     {
       "operator": "Powergo Public SL",
-      "total": 11,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 11,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
       "total": 11,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1479,7 +1479,7 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 534,
+      "stationsToVerify": 535,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1491,7 +1491,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 494,
+      "stationsToVerify": 497,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26707,
-    "remainingOutsideQueue": 26607,
+    "totalUnknown": 26715,
+    "remainingOutsideQueue": 26615,
     "operatorsInQueue": 1
   }
 }

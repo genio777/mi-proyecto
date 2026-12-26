@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-26T10:31:36.252Z",
+  "generatedAt": "2026-12-26T16:38:44.802Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26724,
+  "stationsWithUnknownPrice": 26741,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26724,
+  "catalogStations": 26741,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5895,
+      "total": 5896,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5895,
+      "unknownPrices": 5896,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5556,
+      "total": 5557,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5556,
+      "unknownPrices": 5557,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1106,
+      "total": 1108,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1106,
+      "unknownPrices": 1108,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -57,10 +57,10 @@
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "total": 591,
+      "total": 592,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 591,
+      "unknownPrices": 592,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -97,10 +97,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 501,
+      "total": 505,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 501,
+      "unknownPrices": 505,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -153,10 +153,10 @@
     },
     {
       "operator": "REMO SUSTAINABLE MOBILITY S.L",
-      "total": 209,
+      "total": 210,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 209,
+      "unknownPrices": 210,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -169,10 +169,10 @@
     },
     {
       "operator": "Tesla Spain SLU",
-      "total": 187,
+      "total": 188,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 187,
+      "unknownPrices": 188,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -201,10 +201,10 @@
     },
     {
       "operator": "Atlante Iberia S.L.",
-      "total": 137,
+      "total": 138,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 137,
+      "unknownPrices": 138,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -233,10 +233,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY 4, S.L.U.",
-      "total": 118,
+      "total": 122,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 118,
+      "unknownPrices": 122,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -504,6 +504,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
+      "total": 13,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 13,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "AJUNTAMENT D'INCA",
       "total": 12,
       "verifiedPrices": 0,
@@ -513,14 +521,6 @@
     },
     {
       "operator": "AJUNTAMENT DE SANTA MARIA DEL CAMI",
-      "total": 12,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 12,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "ERANOVUM E-MOBILITY 102, S.L.",
       "total": 12,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1425,13 +1425,13 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5895,
+      "stationsToVerify": 5896,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5556,
+      "stationsToVerify": 5557,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1443,7 +1443,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1106,
+      "stationsToVerify": 1108,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1461,7 +1461,7 @@
     },
     {
       "operator": "Wenea Services Spain, S.L.",
-      "stationsToVerify": 591,
+      "stationsToVerify": 592,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1491,7 +1491,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 501,
+      "stationsToVerify": 505,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1533,7 +1533,7 @@
     },
     {
       "operator": "REMO SUSTAINABLE MOBILITY S.L",
-      "stationsToVerify": 209,
+      "stationsToVerify": 210,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26724,
-    "remainingOutsideQueue": 26624,
+    "totalUnknown": 26741,
+    "remainingOutsideQueue": 26641,
     "operatorsInQueue": 1
   }
 }

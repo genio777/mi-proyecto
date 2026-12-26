@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T16:38:44.802Z",
+  "generatedAt": "2026-12-26T20:30:07.919Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26741,
+  "stationsWithUnknownPrice": 26742,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26741,
+  "catalogStations": 26742,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -448,15 +448,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "AJUNTAMENT DES CASTELL",
-      "total": 23,
+      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "total": 24,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 23,
+      "unknownPrices": 24,
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ERANOVUM E-MOBILITY LEVANTE, S.L.",
+      "operator": "AJUNTAMENT DES CASTELL",
       "total": 23,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26741,
-    "remainingOutsideQueue": 26641,
+    "totalUnknown": 26742,
+    "remainingOutsideQueue": 26642,
     "operatorsInQueue": 1
   }
 }

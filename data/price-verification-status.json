@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T17:59:22.363Z",
+  "generatedAt": "2026-12-27T22:05:35.907Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26750,
+  "stationsWithUnknownPrice": 26751,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26750,
+  "catalogStations": 26751,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -201,10 +201,10 @@
     },
     {
       "operator": "Atlante Iberia S.L.",
-      "total": 138,
+      "total": 139,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 138,
+      "unknownPrices": 139,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26750,
-    "remainingOutsideQueue": 26650,
+    "totalUnknown": 26751,
+    "remainingOutsideQueue": 26651,
     "operatorsInQueue": 1
   }
 }

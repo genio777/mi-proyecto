@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T23:58:26.006Z",
+  "generatedAt": "2026-12-27T05:26:39.641Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26746,
+  "stationsWithUnknownPrice": 26747,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26746,
+  "catalogStations": 26747,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -65,10 +65,10 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "total": 582,
+      "total": 583,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 582,
+      "unknownPrices": 583,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1467,7 +1467,7 @@
     },
     {
       "operator": "(ZUNDER) Grupo Easychargar SA",
-      "stationsToVerify": 582,
+      "stationsToVerify": 583,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26746,
-    "remainingOutsideQueue": 26646,
+    "totalUnknown": 26747,
+    "remainingOutsideQueue": 26647,
     "operatorsInQueue": 1
   }
 }

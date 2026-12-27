@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T12:00:32.295Z",
+  "generatedAt": "2026-12-27T17:59:22.363Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26748,
+  "stationsWithUnknownPrice": 26750,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26748,
+  "catalogStations": 26750,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -17,18 +17,18 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5557,
+      "total": 5558,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5557,
+      "unknownPrices": 5558,
       "unverifiedCatalogPrices": 0
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3847,
+      "total": 3848,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3847,
+      "unknownPrices": 3848,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1431,13 +1431,13 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5557,
+      "stationsToVerify": 5558,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3847,
+      "stationsToVerify": 3848,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26748,
-    "remainingOutsideQueue": 26648,
+    "totalUnknown": 26750,
+    "remainingOutsideQueue": 26650,
     "operatorsInQueue": 1
   }
 }

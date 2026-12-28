@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T22:05:35.907Z",
+  "generatedAt": "2026-12-28T02:07:23.928Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26751,
+  "stationsWithUnknownPrice": 26753,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26751,
+  "catalogStations": 26753,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -17,10 +17,10 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "total": 5558,
+      "total": 5559,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5558,
+      "unknownPrices": 5559,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -153,10 +153,10 @@
     },
     {
       "operator": "REMO SUSTAINABLE MOBILITY S.L",
-      "total": 210,
+      "total": 211,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 210,
+      "unknownPrices": 211,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1431,7 +1431,7 @@
     },
     {
       "operator": "IBERDROLA CLIENTES S.A.U",
-      "stationsToVerify": 5558,
+      "stationsToVerify": 5559,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1533,7 +1533,7 @@
     },
     {
       "operator": "REMO SUSTAINABLE MOBILITY S.L",
-      "stationsToVerify": 210,
+      "stationsToVerify": 211,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26751,
-    "remainingOutsideQueue": 26651,
+    "totalUnknown": 26753,
+    "remainingOutsideQueue": 26653,
     "operatorsInQueue": 1
   }
 }

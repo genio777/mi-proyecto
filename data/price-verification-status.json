@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T11:00:18.587Z",
+  "generatedAt": "2026-12-29T18:44:21.103Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26538,
+  "stationsWithUnknownPrice": 26540,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26538,
+  "catalogStations": 26540,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -105,10 +105,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 374,
+      "total": 375,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 374,
+      "unknownPrices": 375,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -241,10 +241,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 104,
+      "total": 105,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 104,
+      "unknownPrices": 105,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1497,7 +1497,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 374,
+      "stationsToVerify": 375,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1552,7 +1552,7 @@
       "city": "A Coruña",
       "province": "15",
       "address": "SABA Pza Pontevedra - Rúa Juana de Vega, 7,",
-      "connector": "CHAdeMO, CCS, Tipo2",
+      "connector": "CCS, CHAdeMO, Tipo2",
       "powerKw": 50,
       "latitude": 43.36638,
       "longitude": -8.405551,
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26538,
-    "remainingOutsideQueue": 26438,
+    "totalUnknown": 26540,
+    "remainingOutsideQueue": 26440,
     "operatorsInQueue": 1
   }
 }

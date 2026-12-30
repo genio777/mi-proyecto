@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T14:03:08.169Z",
+  "generatedAt": "2026-12-30T23:51:05.857Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26557,
+  "stationsWithUnknownPrice": 26559,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26557,
+  "catalogStations": 26559,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -25,10 +25,10 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3842,
+      "total": 3843,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3842,
+      "unknownPrices": 3843,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -89,10 +89,10 @@
     },
     {
       "operator": "ELECTROMAPS SL",
-      "total": 506,
+      "total": 507,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 506,
+      "unknownPrices": 507,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1437,7 +1437,7 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3842,
+      "stationsToVerify": 3843,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1485,7 +1485,7 @@
     },
     {
       "operator": "ELECTROMAPS SL",
-      "stationsToVerify": 506,
+      "stationsToVerify": 507,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26557,
-    "remainingOutsideQueue": 26457,
+    "totalUnknown": 26559,
+    "remainingOutsideQueue": 26459,
     "operatorsInQueue": 1
   }
 }

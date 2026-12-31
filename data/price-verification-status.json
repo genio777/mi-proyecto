@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T23:51:05.857Z",
+  "generatedAt": "2026-12-31T01:24:05.629Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26559,
+  "stationsWithUnknownPrice": 26562,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26559,
+  "catalogStations": 26562,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1092,
+      "total": 1093,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1092,
+      "unknownPrices": 1093,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -105,10 +105,10 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "total": 375,
+      "total": 376,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 375,
+      "unknownPrices": 376,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -241,10 +241,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 105,
+      "total": 106,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 105,
+      "unknownPrices": 106,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1443,7 +1443,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1092,
+      "stationsToVerify": 1093,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1497,7 +1497,7 @@
     },
     {
       "operator": "ERANOVUM E-MOBILITY, S.L.",
-      "stationsToVerify": 375,
+      "stationsToVerify": 376,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26559,
-    "remainingOutsideQueue": 26459,
+    "totalUnknown": 26562,
+    "remainingOutsideQueue": 26462,
     "operatorsInQueue": 1
   }
 }

@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-31T01:24:05.629Z",
+  "generatedAt": "2026-12-31T08:27:44.310Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26562,
+  "stationsWithUnknownPrice": 26565,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26562,
+  "catalogStations": 26565,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "total": 5882,
+      "total": 5884,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 5882,
+      "unknownPrices": 5884,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -241,10 +241,10 @@
     },
     {
       "operator": "Charging Together Norte SL",
-      "total": 106,
+      "total": 107,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 106,
+      "unknownPrices": 107,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1425,7 +1425,7 @@
   "priorityOperators": [
     {
       "operator": "ENDESA X WAY, S.L.",
-      "stationsToVerify": 5882,
+      "stationsToVerify": 5884,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26562,
-    "remainingOutsideQueue": 26462,
+    "totalUnknown": 26565,
+    "remainingOutsideQueue": 26465,
     "operatorsInQueue": 1
   }
 }

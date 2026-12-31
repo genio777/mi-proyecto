@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T16:41:24.909Z",
+  "generatedAt": "2026-12-31T22:17:24.097Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26567,
+  "stationsWithUnknownPrice": 26569,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26567,
+  "catalogStations": 26569,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -25,10 +25,10 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "total": 3843,
+      "total": 3844,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 3843,
+      "unknownPrices": 3844,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -81,10 +81,10 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "total": 537,
+      "total": 538,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 537,
+      "unknownPrices": 538,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1437,7 +1437,7 @@
     },
     {
       "operator": "REPSOL SOLUCIONES ENERGÉTICAS SA",
-      "stationsToVerify": 3843,
+      "stationsToVerify": 3844,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1479,7 +1479,7 @@
     },
     {
       "operator": "Galp Energía España, S.A.U.",
-      "stationsToVerify": 537,
+      "stationsToVerify": 538,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26567,
-    "remainingOutsideQueue": 26467,
+    "totalUnknown": 26569,
+    "remainingOutsideQueue": 26469,
     "operatorsInQueue": 1
   }
 }

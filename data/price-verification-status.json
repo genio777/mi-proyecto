@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T10:50:53.557Z",
+  "generatedAt": "2027-01-01T18:37:14.479Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26572,
+  "stationsWithUnknownPrice": 26574,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26572,
+  "catalogStations": 26574,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1095,
+      "total": 1096,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1095,
+      "unknownPrices": 1096,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -89,10 +89,10 @@
     },
     {
       "operator": "ELECTROMAPS SL",
-      "total": 507,
+      "total": 508,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 507,
+      "unknownPrices": 508,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -1443,7 +1443,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1095,
+      "stationsToVerify": 1096,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1485,7 +1485,7 @@
     },
     {
       "operator": "ELECTROMAPS SL",
-      "stationsToVerify": 507,
+      "stationsToVerify": 508,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26572,
-    "remainingOutsideQueue": 26472,
+    "totalUnknown": 26574,
+    "remainingOutsideQueue": 26474,
     "operatorsInQueue": 1
   }
 }

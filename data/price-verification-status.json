@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T02:55:40.335Z",
+  "generatedAt": "2027-01-01T10:50:53.557Z",
   "source": "data/verified-station-prices.json",
   "appliedVerifiedStationPrices": 0,
   "verifiedFreeStations": 0,
-  "stationsWithUnknownPrice": 26571,
+  "stationsWithUnknownPrice": 26572,
   "stationsWithCatalogPriceButNoIndividualVerification": 0,
-  "catalogStations": 26571,
+  "catalogStations": 26572,
   "operatorReview": [
     {
       "operator": "ENDESA X WAY, S.L.",
@@ -33,10 +33,10 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "total": 1094,
+      "total": 1095,
       "verifiedPrices": 0,
       "verifiedFree": 0,
-      "unknownPrices": 1094,
+      "unknownPrices": 1095,
       "unverifiedCatalogPrices": 0
     },
     {
@@ -592,7 +592,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ATENCO ENERGIA, SL",
+      "operator": "AYUNTAMIENTO DE GUADALIX DE LA SIERRA",
       "total": 6,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -600,7 +600,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "AYUNTAMIENTO DE GUADALIX DE LA SIERRA",
+      "operator": "ATENCO ENERGIA, SL",
       "total": 6,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -696,7 +696,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Marbella Premium SL",
+      "operator": "Girona Motor SA",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -704,7 +704,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Girona Motor SA",
+      "operator": "Marbella Premium SL",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -824,7 +824,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "PETREM DISTRIBUCIO SA",
+      "operator": "SISTEMAS DE RIEGO SOLAR S.L.",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -832,7 +832,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "SISTEMAS DE RIEGO SOLAR S.L.",
+      "operator": "PETREM DISTRIBUCIO SA",
       "total": 4,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -896,14 +896,6 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ESTACION DE SERVICIO VILLAROSA S.A.",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "Barter Mobility S.L.",
       "total": 2,
       "verifiedPrices": 0,
@@ -920,7 +912,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "SERVEIS FERROVIARIS DE MALLORCA",
+      "operator": "SERVICIOS PUENTE LIÑARES SL",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -936,23 +928,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "HOTEL CIUDAD DE ALCAÑIZ SA",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "SERVICIOS PUENTE LIÑARES SL",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "HOTEL PEDRO I DE ARAGON SL",
+      "operator": "ESTACION DE SERVICIO VILLAROSA S.A.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -976,6 +952,30 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "HOTEL CIUDAD DE ALCAÑIZ SA",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "HOTEL PEDRO I DE ARAGON SL",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "SERVEIS FERROVIARIS DE MALLORCA",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "ESTACIONAMIENTOS LUCENSES SL",
       "total": 2,
       "verifiedPrices": 0,
@@ -992,7 +992,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "JARDINES LA TEJERA, S.A.U.",
+      "operator": "ESTACION DE SERVICIO LOW COST 2015, S.L.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1001,6 +1001,14 @@
     },
     {
       "operator": "FUNDACION PATRONATO AVEMARIANO DE GRANADA",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "JARDINES LA TEJERA, S.A.U.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1024,14 +1032,6 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ESTACION DE SERVICIO LOW COST 2015, S.L.",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "INVESMORAZO S.L",
       "total": 2,
       "verifiedPrices": 0,
@@ -1048,14 +1048,6 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "FUNDACION PAIDEIA GALIZA",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "ESTACION DE SERVICIO AYALA S.L.",
       "total": 2,
       "verifiedPrices": 0,
@@ -1064,7 +1056,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "LOGISTICA DE CARBURANTES PETROLIFEROS GROUP, S.L.",
+      "operator": "J. REDONDO, S.L.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1072,7 +1064,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "Comunidad de Bienes Aparcamientos Primero de Mayo",
+      "operator": "TRANSPORTES PENADES E HIJOS SL",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1096,7 +1088,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "TRANSPORTES PENADES E HIJOS SL",
+      "operator": "Comunidad de Bienes Aparcamientos Primero de Mayo",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1104,7 +1096,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "J. REDONDO, S.L.",
+      "operator": "FUNDACION PAIDEIA GALIZA",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "LOGISTICA DE CARBURANTES PETROLIFEROS GROUP, S.L.",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1152,7 +1152,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "LAG OLEIROS SLU",
+      "operator": "ESTACION DE SERVICIO LAPIDO SLU",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1168,7 +1168,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "ESTACION DE SERVICIO LAPIDO SLU",
+      "operator": "HERSAN S.L.U.",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "LAG OLEIROS SLU",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1184,7 +1192,7 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "HERSAN S.L.U.",
+      "operator": "Electrotruck Power Services S.L",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1200,23 +1208,15 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "HOTELES SOL DEL SUR, SA",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "Electrotruck Power Services S.L",
-      "total": 2,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 2,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "DORSOL, SAU",
+      "total": 2,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 2,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "HOTELES SOL DEL SUR, SA",
       "total": 2,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1256,6 +1256,14 @@
       "unverifiedCatalogPrices": 0
     },
     {
+      "operator": "Ajuntament de Bellvís",
+      "total": 1,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 1,
+      "unverifiedCatalogPrices": 0
+    },
+    {
       "operator": "INFRAESTRUCTURAS DE MOVILIDAD URBANA Y SOSTENIBLE AQ JV S.L.",
       "total": 1,
       "verifiedPrices": 0,
@@ -1265,14 +1273,6 @@
     },
     {
       "operator": "AYUNTAMIENTO DE ALPICAT",
-      "total": 1,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 1,
-      "unverifiedCatalogPrices": 0
-    },
-    {
-      "operator": "Ajuntament de Bellvís",
       "total": 1,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1328,14 +1328,6 @@
       "unverifiedCatalogPrices": 0
     },
     {
-      "operator": "PETRO UVE S.L",
-      "total": 1,
-      "verifiedPrices": 0,
-      "verifiedFree": 0,
-      "unknownPrices": 1,
-      "unverifiedCatalogPrices": 0
-    },
-    {
       "operator": "ABB E-MOBILITY, S.L.U.",
       "total": 1,
       "verifiedPrices": 0,
@@ -1353,6 +1345,14 @@
     },
     {
       "operator": "BEROIL,S.L",
+      "total": 1,
+      "verifiedPrices": 0,
+      "verifiedFree": 0,
+      "unknownPrices": 1,
+      "unverifiedCatalogPrices": 0
+    },
+    {
+      "operator": "PETRO UVE S.L",
       "total": 1,
       "verifiedPrices": 0,
       "verifiedFree": 0,
@@ -1443,7 +1443,7 @@
     },
     {
       "operator": "Etecnic Movilidad Electrica, SRL",
-      "stationsToVerify": 1094,
+      "stationsToVerify": 1095,
       "catalogCoveragePercent": 0,
       "action": "Confirmar tarifa vigente, conector exacto, impuestos y posibles costes adicionales antes de publicar."
     },
@@ -1692,7 +1692,7 @@
       "city": "A Espiñeira",
       "province": "27",
       "address": "Ortegal Oil SLU - Parque empresarial de",
-      "connector": "CHAdeMO, CCS, Tipo2",
+      "connector": "CCS, CHAdeMO, Tipo2",
       "powerKw": 50,
       "latitude": 43.539369,
       "longitude": -7.260409,
@@ -3549,8 +3549,8 @@
   "stationReviewQueueLimit": 100,
   "stationReviewQueueStats": {
     "selected": 100,
-    "totalUnknown": 26571,
-    "remainingOutsideQueue": 26471,
+    "totalUnknown": 26572,
+    "remainingOutsideQueue": 26472,
     "operatorsInQueue": 1
   }
 }
